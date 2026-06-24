@@ -1,0 +1,10 @@
+{
+  "name": "antigravity",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Static travel website",
+  "scripts": {
+    "dev": "python3 -m http.server 3000",
+    "start": "python3 -m http.server 3000"
+  }
+}

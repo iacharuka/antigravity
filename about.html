@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+ <meta name="description" content="ExploringLanka's story — 12 years of crafting unforgettable Sri Lanka experiences. Meet our team of passionate local guides and travel specialists.">
+ <meta property="og:title" content="Our Story — ExploringLanka Sri Lanka">
+ <title>About Us — ExploringLanka</title>
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <style>:root{--gold:#C9963A;--deep:#0D1B2A;--cream:#F5EDD6;}*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}html{overflow-x:hidden;}body{background:var(--deep);color:var(--cream);font-family:'DM Sans',sans-serif;overflow-x:hidden;}</style>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;1,400;1,700;1,800&family=DM+Sans:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,700;1,400;1,700&display=swap">
+ <link rel="stylesheet" href="css/tokens.css">
+ <link rel="stylesheet" href="css/layout.css">
+ <link rel="stylesheet" href="css/animations.css">
+ <link rel="stylesheet" href="css/components.css">
+ <style>
+ .page-header{padding-top:calc(var(--nav-height) + var(--space-16));padding-bottom:var(--space-16);background:var(--deep-2);position:relative;overflow:hidden;}
+ .page-header__bg{position:absolute;inset:0;} .page-header__bg img{width:100%;height:100%;object-fit:cover;opacity:0.12;}
+ .story-layout{display:grid;grid-template-columns:1fr;gap:var(--space-10);align-items:center;}
+ @media(min-width:1024px){.story-layout{grid-template-columns:1fr 1fr;gap:var(--space-16);}}
+ .story-img{border-radius:var(--radius-xl);overflow:hidden;aspect-ratio:4/3;position:relative;}
+ .story-img img{width:100%;height:100%;object-fit:cover;}
+ .team-grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-5);}
+ @media(min-width:768px){.team-grid{grid-template-columns:repeat(4,1fr);}}
+ .trust-grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4);}
+ @media(min-width:768px){.trust-grid{grid-template-columns:repeat(4,1fr);}}
+ .trust-item{background:var(--deep-3);border-radius:var(--radius-lg);padding:var(--space-5);border:1px solid var(--color-border);text-align:center;}
+ .timeline{display:flex;flex-direction:column;gap:0;}
+ .timeline-item{display:flex;gap:var(--space-5);padding-bottom:var(--space-8);position:relative;}
+ .timeline-item:not(:last-child)::before{content:'';position:absolute;left:19px;top:40px;bottom:0;width:2px;background:linear-gradient(to bottom,var(--gold-40),transparent);}
+ .timeline-dot{width:40px;height:40px;background:var(--gold-10);border:2px solid var(--gold-40);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--gold);font-weight:700;font-size:var(--text-xs);flex-shrink:0;}
+ .value-item{display:flex;flex-direction:column;align-items:center;text-align:center;gap:var(--space-3);padding:var(--space-6);background:var(--deep-3);border-radius:var(--radius-lg);border:1px solid var(--color-border);}
+ .values-grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4);}
+ @media(min-width:768px){.values-grid{grid-template-columns:repeat(3,1fr);}}
+ </style>
+</head>
+<body data-page="about">
+ <div id="navbar-placeholder"></div>
+ <main id="main-content">
+
+ <header class="page-header" aria-labelledby="about-heading">
+ <div class="page-header__bg" aria-hidden="true">
+ <img src="assets/images/hero-5.png" onerror="this.src='https://images.unsplash.com/photo-1588428988355-7b3c4c8b3e08?w=1200&q=70'" alt="" width="1200" height="400">
+ </div>
+ <div class="container" style="position:relative;z-index:1">
+ <nav class="breadcrumb"><span class="breadcrumb__item"><a href="index.html">Home</a></span><span class="breadcrumb__separator">/</span><span class="breadcrumb__item" aria-current="page">About</span></nav>
+ <p class="section-label">Est. 2012</p>
+ <h1 class="section-title" id="about-heading" style="font-size:clamp(2rem,5vw,3.5rem)">
+ Born in Sri Lanka.<br><em style="color:var(--gold);font-style:italic;">Built on Passion.</em>
+ </h1>
+ <p class="section-subtitle">
+ We started as two friends with a Land Rover and a dream. Today, we're Sri Lanka's most loved private tour company.
+ </p>
+ </div>
+ </header>
+
+ <!-- Our Story -->
+ <section class="section" aria-labelledby="story-heading">
+ <div class="container">
+ <div class="story-layout">
+ <div>
+ <p class="section-label reveal">Our Story</p>
+ <h2 class="reveal reveal-delay-1" style="font-family:var(--font-display);font-size:clamp(1.8rem,4vw,3rem);color:var(--cream);line-height:1.2;margin-bottom:var(--space-6)" id="story-heading">
+ From a Land Rover<br>to 2,400+ Journeys
+ </h2>
+ <p class="reveal reveal-delay-2" style="font-size:var(--text-base);color:var(--color-text-muted);line-height:var(--leading-loose);margin-bottom:var(--space-5)">
+ In 2012, Danushka and Ruwan — childhood friends from Kandy — started taking solo travelers on private jeep safaris through Yala. 
+ They had no website, no office, and exactly one vehicle. What they did have was an unmatched knowledge of Sri Lanka's wild places and a gift for making travelers feel like family.
+ </p>
+ <p class="reveal reveal-delay-3" style="font-size:var(--text-base);color:var(--color-text-muted);line-height:var(--leading-loose);margin-bottom:var(--space-6)">
+ Word spread. TripAdvisor ratings soared. Today, ExploringLanka operates a fleet of 12 vehicles, employs 18 full-time guides, 
+ and has welcomed travelers from 65+ countries. We've never had a shared tour. Every single journey is private.
+ </p>
+ <blockquote class="reveal" style="border-left:2px solid var(--gold);padding-left:var(--space-5);margin-bottom:var(--space-8)">
+ <p style="font-family:var(--font-accent);font-style:italic;font-size:var(--text-xl);color:var(--cream);line-height:var(--leading-loose)">
+ "We don't sell tours. We share our home."
+ </p>
+ <footer style="font-size:var(--text-sm);color:var(--color-text-muted);margin-top:var(--space-2)">
+ — Danushka, Founder
+ </footer>
+ </blockquote>
+ <div class="flex gap-4 flex-wrap reveal">
+ <a href="custom-tour.html" class="btn btn--primary btn--pill">Plan Your Trip</a>
+ <a href="contact.html" class="btn btn--secondary btn--pill">Talk to Us</a>
+ </div>
+ </div>
+ <div class="story-img reveal reveal-delay-2">
+ <img src="assets/images/hero-1.png"
+ onerror="this.src='https://images.unsplash.com/photo-1626016001-5e6c0ed2b8e3?w=800&q=80'"
+ alt="ExploringLanka team in Yala National Park"
+ width="800" height="600" loading="lazy">
+ <div style="position:absolute;bottom:var(--space-5);left:var(--space-5);background:rgba(13,27,42,0.88);backdrop-filter:blur(10px);border-radius:var(--radius-lg);padding:var(--space-3) var(--space-5);border:1px solid var(--gold-20)">
+ <div style="color:var(--gold);font-weight:700;font-family:var(--font-display);font-size:var(--text-xl)">12+</div>
+ <div style="color:var(--color-text-muted);font-size:var(--text-xs)">Years of excellence</div>
+ </div>
+ </div>
+ </div>
+ </div>
+ </section>
+
+ <!-- Our Values -->
+ <section class="section" style="background:var(--deep-2)" aria-labelledby="values-heading">
+ <div class="container">
+ <div class="section-header text-center">
+ <p class="section-label reveal" style="justify-content:center">What We Stand For</p>
+ <h2 class="section-title reveal reveal-delay-1" id="values-heading">Our Values</h2>
+ </div>
+ <div class="values-grid">
+ <div class="value-item reveal"><div style="width:48px;height:48px;background:var(--gold-10);border-radius:var(--radius-md);display:flex;align-items:center;justify-content:center;color:var(--gold);margin-bottom:var(--space-1)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2a10 10 0 0 1 0 20A10 10 0 0 1 12 2z"/><path d="M12 6v6l3 3"/></svg></div><h3 style="font-family:var(--font-display);color:var(--cream)">Responsible Tourism</h3><p style="font-size:var(--text-sm);color:var(--color-text-muted);line-height:var(--leading-loose)">We support local communities, use eco-certified lodges, and follow strict wildlife viewing guidelines.</p></div>
+ <div class="value-item reveal reveal-delay-1"><div style="width:48px;height:48px;background:var(--gold-10);border-radius:var(--radius-md);display:flex;align-items:center;justify-content:center;color:var(--gold);margin-bottom:var(--space-1)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div><h3 style="font-family:var(--font-display);color:var(--cream)">Genuine Hospitality</h3><p style="font-size:var(--text-sm);color:var(--color-text-muted);line-height:var(--leading-loose)">Sri Lankan warmth isn't a script — it's who we are. Every guest is treated like a personal guest of our family.</p></div>
+ <div class="value-item reveal reveal-delay-2"><div style="width:48px;height:48px;background:var(--gold-10);border-radius:var(--radius-md);display:flex;align-items:center;justify-content:center;color:var(--gold);margin-bottom:var(--space-1)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div><h3 style="font-family:var(--font-display);color:var(--cream)">Expert Knowledge</h3><p style="font-size:var(--text-sm);color:var(--color-text-muted);line-height:var(--leading-loose)">Our guides are certified naturalists and historians, not just drivers. They transform sightseeing into understanding.</p></div>
+ <div class="value-item reveal"><div style="width:48px;height:48px;background:var(--gold-10);border-radius:var(--radius-md);display:flex;align-items:center;justify-content:center;color:var(--gold);margin-bottom:var(--space-1)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M4.93 4.93a10 10 0 0 0 0 14.14"/></svg></div><h3 style="font-family:var(--font-display);color:var(--cream)">Full Flexibility</h3><p style="font-size:var(--text-sm);color:var(--color-text-muted);line-height:var(--leading-loose)">Changed your mind? Slept in? Want to stop at a random market? We adapt. Always. Without complaint.</p></div>
+ <div class="value-item reveal reveal-delay-1"><div style="width:48px;height:48px;background:var(--gold-10);border-radius:var(--radius-md);display:flex;align-items:center;justify-content:center;color:var(--gold);margin-bottom:var(--space-1)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h3 style="font-family:var(--font-display);color:var(--cream)">Complete Safety</h3><p style="font-size:var(--text-sm);color:var(--color-text-muted);line-height:var(--leading-loose)">All vehicles GPS-tracked, all drivers background-checked, all routes pre-scouted for your safety.</p></div>
+ <div class="value-item reveal reveal-delay-2"><div style="width:48px;height:48px;background:var(--gold-10);border-radius:var(--radius-md);display:flex;align-items:center;justify-content:center;color:var(--gold);margin-bottom:var(--space-1)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div><h3 style="font-family:var(--font-display);color:var(--cream)">Transparent Pricing</h3><p style="font-size:var(--text-sm);color:var(--color-text-muted);line-height:var(--leading-loose)">No hidden fees. No commissions from hotels. No shopping detours. Just honest, all-inclusive quotes.</p></div>
+ </div>
+ </div>
+ </section>
+
+ <!-- Team -->
+ <section class="section" id="team" aria-labelledby="team-heading">
+ <div class="container">
+ <div class="section-header text-center">
+ <p class="section-label reveal" style="justify-content:center">Meet the People</p>
+ <h2 class="section-title reveal reveal-delay-1" id="team-heading">
+ The Faces Behind<br><em style="color:var(--gold);font-style:italic">Your Journey</em>
+ </h2>
+ </div>
+ <div class="team-grid">
+ <div class="team-card reveal">
+ <img class="team-card__avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&q=80" alt="Danushka — Co-Founder" width="100" height="100" loading="lazy">
+ <div class="team-card__name">Danushka</div>
+ <div class="team-card__role">Co-Founder & Lead Guide</div>
+ <p class="team-card__bio">Born in Kandy. Certified wildlife naturalist. Has tracked leopards in Yala for 15 years and still gets excited at every sighting.</p>
+ </div>
+ <div class="team-card reveal reveal-delay-1">
+ <img class="team-card__avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200&q=80" alt="Ruwan — Co-Founder" width="100" height="100" loading="lazy">
+ <div class="team-card__name">Ruwan</div>
+ <div class="team-card__role">Co-Founder & Cultural Expert</div>
+ <p class="team-card__bio">History graduate from Peradeniya. Expert in Sri Lanka's ancient kingdoms and temple traditions. Speaks 4 languages.</p>
+ </div>
+ <div class="team-card reveal reveal-delay-2">
+ <img class="team-card__avatar" src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&q=80" alt="Nishadi — Operations Manager" width="100" height="100" loading="lazy">
+ <div class="team-card__name">Nishadi</div>
+ <div class="team-card__role">Operations Manager</div>
+ <p class="team-card__bio">The backbone of every flawless tour. Coordinates all logistics, driver schedules, and hotel bookings with remarkable precision.</p>
+ </div>
+ <div class="team-card reveal reveal-delay-3">
+ <img class="team-card__avatar" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&q=80" alt="Priyanka — Guest Relations" width="100" height="100" loading="lazy">
+ <div class="team-card__name">Priyanka</div>
+ <div class="team-card__role">Guest Relations</div>
+ <p class="team-card__bio">Your first point of contact. Answers every WhatsApp message with warmth and makes sure no question goes unanswered.</p>
+ </div>
+ </div>
+ </div>
+ </section>
+
+ <!-- Timeline -->
+ <section class="section" style="background:var(--deep-2)" aria-labelledby="timeline-heading">
+ <div class="container container--narrow">
+ <div class="section-header">
+ <p class="section-label reveal">Our Journey</p>
+ <h2 class="section-title reveal reveal-delay-1" id="timeline-heading">
+ 12 Years,<br><em style="color:var(--gold);font-style:italic">One Mission</em>
+ </h2>
+ </div>
+ <div class="timeline">
+ <div class="timeline-item reveal">
+ <div class="timeline-dot">2012</div>
+ <div><h3 style="color:var(--cream);font-family:var(--font-display);margin-bottom:var(--space-1)">Founded</h3><p style="color:var(--color-text-muted);font-size:var(--text-sm);line-height:var(--leading-loose)">Two friends, one Land Rover, and a TripAdvisor listing. First review: "Best safari guide in Sri Lanka."</p></div>
+ </div>
+ <div class="timeline-item reveal reveal-delay-1">
+ <div class="timeline-dot">2015</div>
+ <div><h3 style="color:var(--cream);font-family:var(--font-display);margin-bottom:var(--space-1)">Expanded Fleet</h3><p style="color:var(--color-text-muted);font-size:var(--text-sm);line-height:var(--leading-loose)">Added 4 KDH vans and launched cultural triangle tours. First team of 6 guides hired.</p></div>
+ </div>
+ <div class="timeline-item reveal reveal-delay-2">
+ <div class="timeline-dot">2018</div>
+ <div><h3 style="color:var(--cream);font-family:var(--font-display);margin-bottom:var(--space-1)">TripAdvisor Excellence Award</h3><p style="color:var(--color-text-muted);font-size:var(--text-sm);line-height:var(--leading-loose)">Received Certificate of Excellence. First 1,000 five-star reviews. Featured in Condé Nast Traveler.</p></div>
+ </div>
+ <div class="timeline-item reveal">
+ <div class="timeline-dot">2021</div>
+ <div><h3 style="color:var(--cream);font-family:var(--font-display);margin-bottom:var(--space-1)">Rebuilt Stronger</h3><p style="color:var(--color-text-muted);font-size:var(--text-sm);line-height:var(--leading-loose)">After the pandemic, we reinvented ourselves with luxury fleet upgrades, new digital booking, and WhatsApp support.</p></div>
+ </div>
+ <div class="timeline-item reveal reveal-delay-1">
+ <div class="timeline-dot">Now</div>
+ <div><h3 style="color:var(--cream);font-family:var(--font-display);margin-bottom:var(--space-1)">2,400+ Travelers &amp; Counting</h3><p style="color:var(--color-text-muted);font-size:var(--text-sm);line-height:var(--leading-loose)">18 guides, 12 vehicles, 65+ countries. Still family-run. Still answering WhatsApp at midnight for guests in need.</p></div>
+ </div>
+ </div>
+ </div>
+ </section>
+
+ <!-- Trust -->
+ <section class="section" id="trust" aria-labelledby="trust-heading">
+ <div class="container">
+ <div class="section-header text-center">
+ <p class="section-label reveal" style="justify-content:center">Accreditations</p>
+ <h2 class="section-title reveal reveal-delay-1" id="trust-heading">Why You Can Trust Us</h2>
+ </div>
+ <div class="trust-grid">
+ <div class="trust-item reveal"><div style="width:48px;height:48px;background:var(--gold-10);border-radius:var(--radius-md);display:flex;align-items:center;justify-content:center;color:var(--gold);margin:0 auto var(--space-3)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><h3 style="font-family:var(--font-display);color:var(--cream);margin-bottom:var(--space-2)">TripAdvisor CoE</h3><p style="font-size:var(--text-xs);color:var(--color-text-muted)">Certificate of Excellence — awarded every year since 2016</p></div>
+ <div class="trust-item reveal reveal-delay-1"><div style="width:48px;height:48px;background:var(--gold-10);border-radius:var(--radius-md);display:flex;align-items:center;justify-content:center;color:var(--gold);margin:0 auto var(--space-3)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div><h3 style="font-family:var(--font-display);color:var(--cream);margin-bottom:var(--space-2)">SLTDA Registered</h3><p style="font-size:var(--text-xs);color:var(--color-text-muted)">Fully licensed by the Sri Lanka Tourism Development Authority</p></div>
+ <div class="trust-item reveal reveal-delay-2"><div style="width:48px;height:48px;background:var(--gold-10);border-radius:var(--radius-md);display:flex;align-items:center;justify-content:center;color:var(--gold);margin:0 auto var(--space-3)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div><h3 style="font-family:var(--font-display);color:var(--cream);margin-bottom:var(--space-2)">4.9 / 5 Rating</h3><p style="font-size:var(--text-xs);color:var(--color-text-muted)">Based on 2,400+ verified reviews across all platforms</p></div>
+ <div class="trust-item reveal reveal-delay-3"><div style="width:48px;height:48px;background:var(--gold-10);border-radius:var(--radius-md);display:flex;align-items:center;justify-content:center;color:var(--gold);margin:0 auto var(--space-3)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h3 style="font-family:var(--font-display);color:var(--cream);margin-bottom:var(--space-2)">Fully Insured</h3><p style="font-size:var(--text-xs);color:var(--color-text-muted)">All vehicles insured. All guides professionally trained and certified</p></div>
+ </div>
+ </div>
+ </section>
+
+ <!-- CTA -->
+ <section class="section section--sm" style="background:var(--deep-2)">
+ <div class="container" style="text-align:center">
+ <h2 class="section-title reveal">Ready to Travel with Us?</h2>
+ <p class="section-subtitle reveal reveal-delay-1" style="margin-inline:auto;margin-bottom:var(--space-8)">Join 2,400+ travelers who have trusted us with their Sri Lanka story.</p>
+ <div class="flex gap-4 justify-center flex-wrap reveal reveal-delay-2">
+ <a href="custom-tour.html" class="btn btn--primary btn--lg btn--pill">Plan My Trip</a>
+ <a href="contact.html" class="btn btn--secondary btn--lg btn--pill">Get in Touch</a>
+ </div>
+ </div>
+ </section>
+
+ </main>
+ <div id="footer-placeholder"></div>
+ <script src="js/components.js"></script>
+ <script src="js/script.js"></script>
+</body>
+</html>
