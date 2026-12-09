@@ -1,0 +1,1197 @@
+/* ============================================================
+   ExploringLanka — 2027 Spatial Luxury & 3D Motion System
+   ============================================================ */
+
+/* ─── Scroll Progress Beam ───────────────────────────────── */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 2.5px;
+  width: 0%;
+  z-index: 9998;
+  background: linear-gradient(90deg, #9E7228 0%, #E8B85C 50%, #FFF3CE 100%);
+  box-shadow: 0 0 14px rgba(232, 184, 92, 0.75);
+  pointer-events: none;
+  transition: width 0.08s linear;
+}
+
+/* ─── 2027 Floating Spatial Glass Navbar ─────────────────── */
+@media (min-width: 1024px) {
+  .navbar {
+    transition:
+      top 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+      width 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+      max-width 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+      border-radius 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+      background-color 0.45s ease,
+      box-shadow 0.45s ease,
+      padding 0.45s ease;
+  }
+
+  .navbar.is-scrolled {
+    top: 14px;
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+    width: min(calc(100% - 48px), 1180px);
+    height: 64px;
+    padding-inline: var(--space-6);
+    border-radius: 999px;
+    background: rgba(10, 21, 32, 0.72);
+    backdrop-filter: blur(26px) saturate(180%);
+    -webkit-backdrop-filter: blur(26px) saturate(180%);
+    border: 1px solid rgba(201, 150, 58, 0.28);
+    box-shadow:
+      0 20px 50px rgba(0, 0, 0, 0.55),
+      inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  }
+}
+
+/* ─── 3D Tilt & Specular Glare Engine ────────────────────── */
+.tilt-3d {
+  position: relative;
+  transform:
+    perspective(1100px)
+    rotateX(var(--rx, 0deg))
+    rotateY(var(--ry, 0deg))
+    scale3d(var(--sc, 1), var(--sc, 1), 1);
+  transform-style: preserve-3d;
+  transition:
+    transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+  will-change: transform;
+}
+
+.tilt-3d::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(
+    320px circle at var(--gx, 50%) var(--gy, 50%),
+    rgba(255, 240, 200, 0.14),
+    transparent 70%
+  );
+  opacity: var(--glare-op, 0);
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+  z-index: 4;
+}
+
+.tilt-3d:hover {
+  --glare-op: 1;
+}
+
+.tilt-depth-1 {
+  transform: translateZ(18px);
+}
+
+.tilt-depth-2 {
+  transform: translateZ(32px);
+}
+
+/* ─── Magnetic CTA ───────────────────────────────────────── */
+[data-magnetic] {
+  transition:
+    transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+/* ─── 2027 Spatial Cinema Hero ───────────────────────────── */
+.hero-2027 {
+  position: relative;
+  min-height: 100dvh;
+  padding-top: calc(var(--nav-height) + 20px);
+  padding-bottom: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  background: #07101A;
+}
+
+.hero-2027__media {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.hero-2027__video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.04);
+  filter: saturate(1.1) contrast(1.04) brightness(0.84);
+  transition: opacity 0.6s ease, transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hero-2027__poster-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.78);
+  z-index: -1;
+}
+
+.hero-2027__vignette {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 40%, rgba(13, 27, 42, 0.18) 0%, rgba(7, 16, 26, 0.78) 100%),
+    linear-gradient(180deg, rgba(7, 16, 26, 0.62) 0%, rgba(7, 16, 26, 0.18) 38%, rgba(7, 16, 26, 0.55) 75%, #0D1B2A 100%);
+  pointer-events: none;
+}
+
+.hero-2027__aurora {
+  position: absolute;
+  inset: -20%;
+  z-index: 1;
+  background:
+    radial-gradient(circle at 20% 25%, rgba(201, 150, 58, 0.14), transparent 45%),
+    radial-gradient(circle at 80% 70%, rgba(45, 90, 61, 0.18), transparent 48%);
+  filter: blur(40px);
+  pointer-events: none;
+  animation: auroraDrift 16s ease-in-out infinite alternate;
+}
+
+@keyframes auroraDrift {
+  from { transform: translate3d(-2%, -1%, 0) scale(1); }
+  to   { transform: translate3d(2%, 2%, 0) scale(1.06); }
+}
+
+#hero-particles-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.hero-2027__shell {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  justify-content: space-between;
+  gap: var(--space-6);
+}
+
+@media (min-width: 768px) {
+  .hero-2027__shell { padding-inline: var(--space-8); }
+}
+
+@media (min-width: 1024px) {
+  .hero-2027__shell { padding-inline: var(--space-12); }
+}
+
+.hero-2027__top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-2);
+}
+
+.telemetry-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: rgba(13, 27, 42, 0.62);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(201, 150, 58, 0.3);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--cream);
+}
+
+.telemetry-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #E8B85C;
+  box-shadow: 0 0 12px #E8B85C;
+  animation: telemetryPulse 2s ease-in-out infinite;
+}
+
+@keyframes telemetryPulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50%      { transform: scale(1.35); opacity: 0.55; }
+}
+
+.video-control-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: rgba(13, 27, 42, 0.58);
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(245, 237, 214, 0.22);
+  color: var(--cream);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: border-color 0.25s ease, background 0.25s ease;
+}
+
+.video-control-pill:hover {
+  border-color: var(--gold);
+  background: rgba(201, 150, 58, 0.16);
+}
+
+.hero-2027__center {
+  text-align: center;
+  max-width: 920px;
+  margin-inline: auto;
+  margin-block: auto;
+  padding-block: var(--space-4);
+}
+
+.hero-2027__title {
+  font-family: var(--font-display);
+  font-size: clamp(2.8rem, 7vw, 6.4rem);
+  font-weight: 700;
+  line-height: 0.94;
+  letter-spacing: -0.025em;
+  color: #FAFAF7;
+  text-shadow: 0 14px 48px rgba(0, 0, 0, 0.55);
+  margin-bottom: var(--space-5);
+}
+
+.hero-2027__title-shimmer {
+  font-style: italic;
+  background: linear-gradient(120deg, #F5EDD6 0%, #E8B85C 38%, #FFF4D2 55%, #C9963A 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmerText 6s linear infinite;
+}
+
+@keyframes shimmerText {
+  to { background-position: 200% center; }
+}
+
+.hero-2027__subtitle {
+  font-size: clamp(0.98rem, 1.8vw, 1.2rem);
+  color: rgba(245, 237, 214, 0.88);
+  max-width: 60ch;
+  margin-inline: auto;
+  line-height: 1.65;
+  margin-bottom: var(--space-6);
+  text-shadow: 0 2px 16px rgba(0, 0, 0, 0.45);
+}
+
+.hero-2027__ctas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-5);
+}
+
+/* Scene Switcher Strip */
+.hero-scenes {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  padding: 6px;
+  border-radius: 999px;
+  background: rgba(7, 16, 26, 0.56);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(245, 237, 214, 0.14);
+}
+
+.hero-scene-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 13px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: rgba(245, 237, 214, 0.74);
+  cursor: pointer;
+  transition: all 0.25s ease;
+  border: 1px solid transparent;
+}
+
+.hero-scene-btn img {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.hero-scene-btn:hover {
+  color: var(--cream);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.hero-scene-btn.is-active {
+  color: var(--deep);
+  background: linear-gradient(135deg, #E8B85C, #C9963A);
+  box-shadow: 0 4px 16px rgba(201, 150, 58, 0.4);
+}
+
+/* Floating 3D Spatial Quick-Planner Glass Dock */
+.spatial-dock {
+  background: rgba(10, 21, 32, 0.74);
+  backdrop-filter: blur(28px) saturate(175%);
+  -webkit-backdrop-filter: blur(28px) saturate(175%);
+  border: 1px solid rgba(201, 150, 58, 0.34);
+  border-radius: 22px;
+  padding: 12px 14px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  box-shadow:
+    0 28px 68px rgba(0, 0, 0, 0.6),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+@media (min-width: 768px) {
+  .spatial-dock {
+    grid-template-columns: 1.2fr 1fr auto auto;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 12px 10px 20px;
+    border-radius: 999px;
+  }
+}
+
+.spatial-dock__field {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding-inline: 8px;
+}
+
+@media (min-width: 768px) {
+  .spatial-dock__field + .spatial-dock__field {
+    border-left: 1px solid rgba(245, 237, 214, 0.14);
+    padding-left: 16px;
+  }
+}
+
+.spatial-dock__label {
+  font-size: 0.66rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--gold-light);
+}
+
+.spatial-dock__select {
+  background: transparent;
+  border: none;
+  color: var(--cream);
+  font-size: 0.9rem;
+  font-weight: 500;
+  outline: none;
+  cursor: pointer;
+  padding-block: 4px;
+  width: 100%;
+}
+
+.spatial-dock__select option {
+  background: #0D1B2A;
+  color: #F5EDD6;
+}
+
+.spatial-dock__guests {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 6px 12px;
+}
+
+@media (min-width: 768px) {
+  .spatial-dock__guests {
+    border-left: 1px solid rgba(245, 237, 214, 0.14);
+    padding-left: 16px;
+  }
+}
+
+.dock-stepper {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.dock-step-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid rgba(201, 150, 58, 0.4);
+  background: rgba(201, 150, 58, 0.1);
+  color: var(--cream);
+  font-size: 1rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.dock-step-btn:hover {
+  background: var(--gold);
+  color: var(--deep);
+}
+
+.dock-cta {
+  border-radius: 999px !important;
+  padding: 14px 26px !important;
+  background: linear-gradient(135deg, #E8B85C 0%, #C9963A 100%) !important;
+  color: #0D1B2A !important;
+  font-weight: 700 !important;
+  box-shadow: 0 8px 28px rgba(201, 150, 58, 0.35);
+}
+
+/* ─── Spatial Trust Telemetry Strip ──────────────────────── */
+.trust-ribbon {
+  background: linear-gradient(180deg, #0D1B2A 0%, #0A1520 100%);
+  border-top: 1px solid rgba(201, 150, 58, 0.18);
+  border-bottom: 1px solid rgba(201, 150, 58, 0.18);
+  padding-block: var(--space-5);
+}
+
+.trust-ribbon__grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-4) var(--space-8);
+}
+
+@media (min-width: 1024px) {
+  .trust-ribbon__grid { justify-content: space-between; }
+}
+
+.trust-ribbon__item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: rgba(245, 237, 214, 0.82);
+}
+
+.trust-ribbon__icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: rgba(201, 150, 58, 0.12);
+  border: 1px solid rgba(201, 150, 58, 0.3);
+  color: var(--gold-light);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* ─── Interactive 3D Sri Lanka Spatial Island Explorer ───── */
+.island-3d-section {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse 70% 55% at 25% 45%, rgba(201, 150, 58, 0.09), transparent 70%),
+    radial-gradient(ellipse 65% 55% at 80% 55%, rgba(45, 90, 61, 0.14), transparent 70%),
+    #0A1520;
+}
+
+.island-3d-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-8);
+  align-items: center;
+}
+
+@media (min-width: 1024px) {
+  .island-3d-layout {
+    grid-template-columns: 1.12fr 0.88fr;
+    gap: var(--space-10);
+  }
+}
+
+.island-3d-stage {
+  perspective: 1400px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.island-3d-board {
+  position: relative;
+  width: 100%;
+  max-width: 540px;
+  aspect-ratio: 4 / 4.4;
+  transform-style: preserve-3d;
+  transform: rotateX(var(--map-rx, 16deg)) rotateY(var(--map-ry, -8deg));
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+  border-radius: 28px;
+  background:
+    radial-gradient(circle at 50% 48%, rgba(201, 150, 58, 0.12), transparent 62%),
+    linear-gradient(145deg, rgba(22, 36, 52, 0.86) 0%, rgba(10, 21, 32, 0.94) 100%);
+  border: 1px solid rgba(201, 150, 58, 0.28);
+  box-shadow:
+    0 40px 90px rgba(0, 0, 0, 0.65),
+    0 0 60px rgba(201, 150, 58, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.09);
+  padding: 20px;
+  user-select: none;
+}
+
+.island-3d-grid-bg {
+  position: absolute;
+  inset: 14px;
+  border-radius: 20px;
+  background-image:
+    linear-gradient(rgba(201, 150, 58, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(201, 150, 58, 0.07) 1px, transparent 1px);
+  background-size: 32px 32px;
+  transform: translateZ(4px);
+  pointer-events: none;
+}
+
+.island-3d-hud {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(245, 237, 214, 0.6);
+  transform: translateZ(20px);
+}
+
+.island-3d-map-wrap {
+  position: relative;
+  width: 100%;
+  height: calc(100% - 34px);
+  transform-style: preserve-3d;
+}
+
+.island-svg-layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.island-svg-shadow {
+  transform: translateZ(6px) translateY(10px);
+  opacity: 0.55;
+  filter: blur(8px);
+}
+
+.island-svg-base {
+  transform: translateZ(16px);
+}
+
+.island-svg-routes {
+  transform: translateZ(28px);
+}
+
+.route-path {
+  stroke-dasharray: 6 6;
+  animation: routeFlow 18s linear infinite;
+}
+
+@keyframes routeFlow {
+  to { stroke-dashoffset: -120; }
+}
+
+/* 3D Extruded Map Pins */
+.island-pin {
+  position: absolute;
+  transform: translate(-50%, -50%) translateZ(44px);
+  transform-style: preserve-3d;
+  cursor: pointer;
+  z-index: 10;
+  background: none;
+  border: none;
+  padding: 6px;
+}
+
+.island-pin__pulse {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(232, 184, 92, 0.7);
+  transform: translate(-50%, -50%);
+  animation: pinPulse 2.4s ease-out infinite;
+  pointer-events: none;
+}
+
+@keyframes pinPulse {
+  0%   { transform: translate(-50%, -50%) scale(0.6); opacity: 0.9; }
+  100% { transform: translate(-50%, -50%) scale(1.9); opacity: 0; }
+}
+
+.island-pin__dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #F5EDD6;
+  border: 3px solid #C9963A;
+  box-shadow: 0 0 18px rgba(201, 150, 58, 0.8);
+  transition: transform 0.25s ease, background 0.25s ease;
+  margin-inline: auto;
+}
+
+.island-pin__label {
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 4px);
+  transform: translateX(-50%) translateZ(12px);
+  white-space: nowrap;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(13, 27, 42, 0.9);
+  border: 1px solid rgba(201, 150, 58, 0.35);
+  color: var(--cream);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+  transition: all 0.25s ease;
+}
+
+.island-pin:hover .island-pin__dot,
+.island-pin.is-active .island-pin__dot {
+  transform: scale(1.35);
+  background: #E8B85C;
+  border-color: #FFF;
+}
+
+.island-pin.is-active .island-pin__label {
+  background: linear-gradient(135deg, #E8B85C, #C9963A);
+  color: #0D1B2A;
+  border-color: #FFF4D2;
+  font-weight: 700;
+}
+
+.island-3d-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  width: 100%;
+  max-width: 540px;
+  margin-top: var(--space-4);
+  font-size: 0.76rem;
+  color: var(--color-text-muted);
+}
+
+.island-orbit-btn {
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(201, 150, 58, 0.35);
+  background: rgba(201, 150, 58, 0.1);
+  color: var(--gold-light);
+  font-size: 0.72rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.island-orbit-btn:hover {
+  background: var(--gold);
+  color: var(--deep);
+}
+
+/* Destination Inspector Glass Card */
+.island-inspector {
+  background: linear-gradient(160deg, rgba(22, 36, 52, 0.85) 0%, rgba(13, 27, 42, 0.95) 100%);
+  backdrop-filter: blur(24px);
+  border: 1px solid rgba(201, 150, 58, 0.28);
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.5);
+}
+
+.island-inspector__media {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+}
+
+.island-inspector__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease, opacity 0.35s ease;
+}
+
+.island-inspector__media::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(13, 27, 42, 0.9) 0%, transparent 60%);
+}
+
+.island-inspector__gps {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  z-index: 2;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(7, 16, 26, 0.72);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(201, 150, 58, 0.38);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--gold-light);
+}
+
+.island-inspector__body {
+  padding: var(--space-6);
+}
+
+.island-inspector__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: var(--space-3);
+}
+
+.inspector-chip {
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: rgba(201, 150, 58, 0.12);
+  border: 1px solid rgba(201, 150, 58, 0.24);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--gold-light);
+}
+
+.island-inspector__title {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.8vw, 2.1rem);
+  color: var(--cream);
+  margin-bottom: var(--space-2);
+}
+
+.island-inspector__desc {
+  font-size: 0.94rem;
+  color: var(--color-text-muted);
+  line-height: 1.65;
+  margin-bottom: var(--space-5);
+}
+
+.island-inspector__tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: var(--space-5);
+}
+
+.inspector-tab {
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  border: 1px solid rgba(245, 237, 214, 0.16);
+  color: rgba(245, 237, 214, 0.7);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.inspector-tab.is-active,
+.inspector-tab:hover {
+  border-color: var(--gold);
+  color: var(--deep);
+  background: var(--gold);
+}
+
+.island-inspector__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+/* ─── Sri Lanka in Motion — 4K Cinema Reels ──────────────── */
+.cinema-section {
+  background: linear-gradient(180deg, #0D1B2A 0%, #09131E 100%);
+  position: relative;
+}
+
+.cinema-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+}
+
+@media (min-width: 768px) {
+  .cinema-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.cinema-card {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  border-radius: 22px;
+  overflow: hidden;
+  border: 1px solid rgba(201, 150, 58, 0.25);
+  background: #08121C;
+  cursor: pointer;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+}
+
+.cinema-card video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1), filter 0.4s ease;
+  filter: brightness(0.86) saturate(1.08);
+}
+
+.cinema-card:hover video {
+  transform: scale(1.06);
+  filter: brightness(0.95) saturate(1.15);
+}
+
+.cinema-card__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(7, 16, 26, 0.38) 0%, rgba(7, 16, 26, 0.08) 45%, rgba(7, 16, 26, 0.92) 100%);
+  pointer-events: none;
+}
+
+.cinema-card__top {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  right: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 2;
+  transform: translateZ(20px);
+}
+
+.cinema-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: rgba(7, 16, 26, 0.72);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(201, 150, 58, 0.35);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold-light);
+}
+
+.cinema-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) translateZ(38px);
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: rgba(201, 150, 58, 0.22);
+  backdrop-filter: blur(14px);
+  border: 1.5px solid rgba(232, 184, 92, 0.75);
+  color: #FAFAF7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), background 0.3s ease;
+  z-index: 3;
+}
+
+.cinema-card:hover .cinema-play {
+  transform: translate(-50%, -50%) translateZ(46px) scale(1.12);
+  background: rgba(201, 150, 58, 0.88);
+  color: #0D1B2A;
+}
+
+.cinema-card__bottom {
+  position: absolute;
+  bottom: 18px;
+  left: 20px;
+  right: 20px;
+  z-index: 2;
+  transform: translateZ(24px);
+}
+
+.cinema-card__title {
+  font-family: var(--font-display);
+  font-size: clamp(1.2rem, 2.2vw, 1.55rem);
+  color: #FAFAF7;
+  margin-bottom: 4px;
+}
+
+.cinema-card__sub {
+  font-size: 0.82rem;
+  color: rgba(245, 237, 214, 0.8);
+}
+
+/* Cinema Theater Modal */
+.cinema-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 9500;
+  background: rgba(4, 9, 15, 0.92);
+  backdrop-filter: blur(22px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-5);
+}
+
+.cinema-modal.is-open {
+  display: flex;
+  animation: fadeIn 0.25s ease;
+}
+
+.cinema-modal__dialog {
+  width: min(100%, 980px);
+  background: #0D1B2A;
+  border: 1px solid rgba(201, 150, 58, 0.35);
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 40px 100px rgba(0, 0, 0, 0.8);
+}
+
+.cinema-modal__video-wrap {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background: #000;
+}
+
+.cinema-modal__video-wrap video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cinema-modal__close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  z-index: 4;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: rgba(7, 16, 26, 0.8);
+  border: 1px solid rgba(245, 237, 214, 0.3);
+  color: #FFF;
+  font-size: 1.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.cinema-modal__close:hover {
+  background: var(--gold);
+  color: var(--deep);
+}
+
+.cinema-modal__footer {
+  padding: var(--space-5) var(--space-6);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+/* ─── Spatial Bento Destinations Grid ────────────────────── */
+.bento-2027 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+}
+
+@media (min-width: 640px) {
+  .bento-2027 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .bento-2027 {
+    grid-template-columns: repeat(12, 1fr);
+    grid-auto-rows: 260px;
+    gap: var(--space-5);
+  }
+
+  .bento-span-6-tall { grid-column: span 6; grid-row: span 2; }
+  .bento-span-6      { grid-column: span 6; }
+  .bento-span-3      { grid-column: span 3; }
+  .bento-span-4      { grid-column: span 4; }
+}
+
+.bento-card {
+  position: relative;
+  border-radius: 22px;
+  overflow: hidden;
+  border: 1px solid rgba(201, 150, 58, 0.22);
+  min-height: 250px;
+  background: #0D1B2A;
+}
+
+.bento-card__img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.bento-card:hover .bento-card__img {
+  transform: scale(1.08);
+}
+
+.bento-card__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(7, 16, 26, 0.1) 0%, rgba(7, 16, 26, 0.25) 45%, rgba(7, 16, 26, 0.94) 100%);
+}
+
+.bento-card__gps {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  z-index: 2;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(7, 16, 26, 0.68);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(201, 150, 58, 0.3);
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--gold-light);
+  transform: translateZ(20px);
+}
+
+.bento-card__content {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: var(--space-5);
+  z-index: 2;
+  transform: translateZ(28px);
+}
+
+.bento-card__title {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  color: var(--cream);
+  margin-bottom: 4px;
+}
+
+.bento-card__desc {
+  font-size: 0.84rem;
+  color: rgba(245, 237, 214, 0.82);
+  margin-bottom: 10px;
+  line-height: 1.45;
+}
+
+.bento-card__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold-light);
+}
+
+/* ─── Tour Card & Stat Card 2027 Glass Elevation ─────────── */
+.tour-card,
+.stat-card,
+.testimonial-card {
+  background: linear-gradient(165deg, rgba(22, 36, 52, 0.82) 0%, rgba(13, 27, 42, 0.94) 100%) !important;
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(201, 150, 58, 0.22) !important;
+}
+
+.tour-card:hover,
+.stat-card:hover {
+  border-color: rgba(232, 184, 92, 0.55) !important;
+  box-shadow: 0 28px 64px rgba(0, 0, 0, 0.52), 0 0 32px rgba(201, 150, 58, 0.14);
+}
+
+.stars-gold {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #E8B85C;
+  margin-bottom: var(--space-4);
+}
+
+/* Ensure mobile bottom-nav has clean breathing room */
+@media (max-width: 767px) {
+  .hero-2027 {
+    padding-top: 24px;
+  }
+  .hero-2027__title {
+    font-size: clamp(2.5rem, 11vw, 3.6rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tilt-3d,
+  .island-3d-board {
+    transform: none !important;
+    transition: none !important;
+  }
+  .hero-2027__aurora,
+  .telemetry-dot,
+  .island-pin__pulse,
+  .route-path,
+  .hero-2027__title-shimmer {
+    animation: none !important;
+  }
+}

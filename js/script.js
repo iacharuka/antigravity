@@ -383,18 +383,18 @@
  */
 
  const DESTINATIONS = [
- { name: 'Sigiriya Rock Fortress', type: 'Cultural', emoji: '' },
- { name: 'Yala National Park', type: 'Safari', emoji: '' },
- { name: 'Ella & Nine Arch Bridge', type: 'Adventure', emoji: '' },
- { name: 'Mirissa Beach', type: 'Beach', emoji: '' },
- { name: 'Galle Fort', type: 'Cultural', emoji: '' },
- { name: 'Kandy Temple of the Tooth', type: 'Cultural', emoji: '' },
- { name: 'Udawalawe Safari', type: 'Safari', emoji: '' },
- { name: 'Nuwara Eliya Tea Country', type: 'Scenic', emoji: '' },
- { name: 'Colombo City Tour', type: 'Urban', emoji: '' },
- { name: 'Arugam Bay Surfing', type: 'Beach', emoji: '' },
- { name: 'Horton Plains', type: 'Nature', emoji: '' },
- { name: 'Trincomalee Beaches', type: 'Beach', emoji: '' },
+ { name: 'Sigiriya Rock Fortress', type: 'Cultural', emoji: '🏛️' },
+ { name: 'Yala National Park', type: 'Safari', emoji: '🐆' },
+ { name: 'Ella & Nine Arch Bridge', type: 'Adventure', emoji: '🚂' },
+ { name: 'Mirissa Beach', type: 'Beach', emoji: '🐋' },
+ { name: 'Galle Fort', type: 'Cultural', emoji: '🏰' },
+ { name: 'Kandy Temple of the Tooth', type: 'Cultural', emoji: '🪷' },
+ { name: 'Udawalawe Safari', type: 'Safari', emoji: '🐘' },
+ { name: 'Nuwara Eliya Tea Country', type: 'Scenic', emoji: '🍃' },
+ { name: 'Colombo City Tour', type: 'Urban', emoji: '🌆' },
+ { name: 'Arugam Bay Surfing', type: 'Beach', emoji: '🏄' },
+ { name: 'Horton Plains', type: 'Nature', emoji: '⛰️' },
+ { name: 'Trincomalee Beaches', type: 'Beach', emoji: '🏝️' },
  ];
 
  function initSearchBar() {
@@ -870,7 +870,7 @@
 
  lb.innerHTML = `
  <img src="${src}" alt="${alt}" style="max-width:94vw; max-height:90dvh; object-fit:contain; border-radius:8px;">
- <button aria-label="Close" style="position:absolute;top:20px;right:20px;background:rgba(255,255,255,0.1);border:none;color:white;width:44px;height:44px;border-radius:50%;font-size:1.4rem;cursor:pointer;display:flex;align-items:center;justify-content:center;"></button>
+ <button aria-label="Close" style="position:absolute;top:20px;right:20px;background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.2);color:white;width:44px;height:44px;border-radius:50%;font-size:1.4rem;cursor:pointer;display:flex;align-items:center;justify-content:center;">×</button>
  `;
 
  lb.addEventListener('click', () => lb.remove());
