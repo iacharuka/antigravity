@@ -1,0 +1,26 @@
+{
+  "name": "ExploringLanka — Private Sri Lanka Tours & Safaris",
+  "short_name": "ExploringLanka",
+  "description": "Sri Lanka's premier private tour, wildlife safari, and airport transfer specialist.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0D1B2A",
+  "theme_color": "#0D1B2A",
+  "icons": [
+    {
+      "src": "/assets/images/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/assets/images/favicon-48x48.png",
+      "sizes": "48x48",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/images/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

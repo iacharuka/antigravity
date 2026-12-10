@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://exploringlanka.com/sitemap.xml
+Sitemap: https://www.exploringlanka.com/sitemap.xml

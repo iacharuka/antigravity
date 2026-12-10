@@ -3,406 +3,450 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="description" content="Design your dream Sri Lanka tour with ExploringLanka's custom tour builder. Tell us your interests, dates, and budget — we'll craft a bespoke itinerary.">
+  <meta name="description" content="Design your dream Sri Lanka tour with ExploringLanka's custom tour builder. Tell us your interests, dates, and travel tier — we'll craft a bespoke itinerary.">
   <meta name="keywords" content="tailor-made Sri Lanka tour, custom travel agent Sri Lanka, build your own itinerary Sri Lanka, custom holiday Sri Lanka">
   <meta name="author" content="ExploringLanka">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://exploringlanka.com/custom-tour">
+  <meta name="theme-color" content="#0A0A0C">
+  <link rel="canonical" href="https://www.exploringlanka.com/custom-tour">
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://exploringlanka.com/custom-tour">
+  <meta property="og:url" content="https://www.exploringlanka.com/custom-tour">
   <meta property="og:title" content="Custom Tour Builder — ExploringLanka">
-  <meta property="og:description" content="Design your dream Sri Lanka tour with ExploringLanka's custom tour builder. Tell us your interests, dates, and budget — we'll craft a bespoke itinerary.">
-  <meta property="og:image" content="https://exploringlanka.com/assets/images/hero-3.png">
+  <meta property="og:description" content="Design your dream Sri Lanka tour with ExploringLanka's custom tour builder. Tell us your interests, dates, and travel tier — we'll craft a bespoke itinerary.">
+  <meta property="og:image" content="https://www.exploringlanka.com/assets/images/hero-3.png">
   <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="ExploringLanka">
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:url" content="https://exploringlanka.com/custom-tour">
+  <meta name="twitter:url" content="https://www.exploringlanka.com/custom-tour">
   <meta name="twitter:title" content="Custom Tour Builder — ExploringLanka">
-  <meta name="twitter:description" content="Design your dream Sri Lanka tour with ExploringLanka's custom tour builder. Tell us your interests, dates, and budget — we'll craft a bespoke itinerary.">
-  <meta name="twitter:image" content="https://exploringlanka.com/assets/images/hero-3.png">
+  <meta name="twitter:description" content="Design your dream Sri Lanka tour with ExploringLanka's custom tour builder. Tell us your interests, dates, and travel tier — we'll craft a bespoke itinerary.">
+  <meta name="twitter:image" content="https://www.exploringlanka.com/assets/images/hero-3.png">
+
+  <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/images/favicon-48x48.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
 
   <title>Custom Tour Builder — ExploringLanka</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
- <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
- <style>:root{--gold:#C9963A;--deep:#0D1B2A;--cream:#F5EDD6;}*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}html{overflow-x:hidden;}body{background:var(--deep);color:var(--cream);font-family:'DM Sans',sans-serif;overflow-x:hidden;}</style>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;1,400;1,700;1,800&family=DM+Sans:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,700;1,400;1,700&display=swap">
- <link rel="stylesheet" href="css/tokens.css">
- <link rel="stylesheet" href="css/layout.css">
- <link rel="stylesheet" href="css/animations.css">
- <link rel="stylesheet" href="css/components.css">
- <style>
- .page-header{padding-top:calc(var(--nav-height) + var(--space-16));padding-bottom:var(--space-16);background:var(--deep-2);position:relative;overflow:hidden;}
- .page-header__bg{position:absolute;inset:0;} .page-header__bg img{width:100%;height:100%;object-fit:cover;opacity:0.1;}
- .interest-grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-3);}
- @media(min-width:640px){.interest-grid{grid-template-columns:repeat(3,1fr);}}
- @media(min-width:1024px){.interest-grid{grid-template-columns:repeat(4,1fr);}}
- .interest-card{background:var(--deep-3);border:2px solid var(--color-border);border-radius:var(--radius-lg);padding:var(--space-5);display:flex;flex-direction:column;align-items:center;gap:var(--space-2);text-align:center;cursor:pointer;transition:all var(--transition-normal);-webkit-tap-highlight-color:transparent;min-height:100px;user-select:none;}
- .interest-card:hover{border-color:var(--gold-40);}
- .interest-card.is-selected{border-color:var(--gold);background:var(--gold-10);}
- .interest-card__icon{font-size:2rem;}
- .interest-card__label{font-size:var(--text-sm);font-weight:var(--weight-semibold);color:var(--cream);}
- .form-two-col{display:grid;grid-template-columns:1fr;gap:var(--space-4);}
- @media(min-width:640px){.form-two-col{grid-template-columns:1fr 1fr;}}
- .builder-layout{display:grid;grid-template-columns:1fr;gap:var(--space-8);align-items:start;}
- @media(min-width:1024px){.builder-layout{grid-template-columns:1fr 380px;}}
- .builder-sidebar{background:var(--deep-3);border-radius:var(--radius-xl);border:1px solid var(--color-border);padding:var(--space-6);position:sticky;top:calc(var(--nav-height) + var(--space-4));}
- .process-step{display:flex;gap:var(--space-4);align-items:flex-start;}
- .process-step__icon{width:44px;height:44px;background:var(--gold-10);border-radius:var(--radius-full);border:1px solid var(--gold-40);display:flex;align-items:center;justify-content:center;color:var(--gold);font-weight:700;flex-shrink:0;}
- </style>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { overflow-x: hidden; scroll-behavior: smooth; }
+    body { background: #0A0A0C; color: #F6F2EA; font-family: 'Plus Jakarta Sans', 'DM Sans', system-ui, sans-serif; overflow-x: hidden; }
+  </style>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/editorial-luxury.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Service",
+        "name": "Custom Private Sri Lanka Tour Builder",
+        "serviceType": "Custom Travel Planning",
+        "provider": { "@type": "TravelAgency", "name": "ExploringLanka", "url": "https://www.exploringlanka.com/" },
+        "areaServed": { "@type": "Country", "name": "Sri Lanka" },
+        "url": "https://www.exploringlanka.com/custom-tour"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exploringlanka.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Custom Tour", "item": "https://www.exploringlanka.com/custom-tour" }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
-<body data-page="custom">
- <div id="navbar-placeholder"></div>
- <main id="main-content">
+<body data-page="custom" class="theme-editorial">
+  <div class="ed-scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <div id="navbar-placeholder"></div>
 
- <header class="page-header" aria-labelledby="custom-heading">
- <div class="page-header__bg" aria-hidden="true">
- <img src="assets/images/hero-3.png" onerror="this.src='https://images.unsplash.com/photo-1614107151491-6876eecbff89?w=1200&q=70'" alt="" width="1200" height="400">
- </div>
- <div class="container" style="position:relative;z-index:1">
- <nav class="breadcrumb"><span class="breadcrumb__item"><a href="index.html">Home</a></span><span class="breadcrumb__separator">/</span><span class="breadcrumb__item" aria-current="page">Custom Tour</span></nav>
- <p class="section-label">Bespoke Experience</p>
- <h1 class="section-title" id="custom-heading" style="font-size:clamp(2rem,5vw,3.5rem)">
- Design Your<br><em style="color:var(--gold);font-style:italic;">Perfect Sri Lanka Trip</em>
- </h1>
- <p class="section-subtitle">
- No two trips are the same. Tell us your vision and we'll craft a private itinerary just for you — in 24 hours.
- </p>
- </div>
- </header>
+  <main id="main-content">
 
- <section class="section" aria-label="Custom tour inquiry form">
- <div class="container">
- <div class="builder-layout">
+    <!-- Obsidian Subpage Hero -->
+    <header class="ed-page-hero" aria-labelledby="custom-heading">
+      <img class="ed-page-hero__bg" src="assets/images/cinema/ella-cinema.webp" alt="" width="1600" height="900">
+      <div class="ed-page-hero__scrim" aria-hidden="true"></div>
+      <div class="ed-container ed-page-hero__inner">
+        <nav class="ed-breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="ed-breadcrumb__sep" aria-hidden="true">/</span>
+          <span aria-current="page">Bespoke Atelier</span>
+        </nav>
+        <span class="ed-eyebrow">Tailor-Made Private Planning</span>
+        <h1 class="ed-page-hero__title" id="custom-heading">
+          Compose Your<br><em>Private Journey</em>
+        </h1>
+        <p class="ed-lead">
+          No two expeditions are ever repeated. Share your travel dates, passions, and pace — our island specialists will author a bespoke itinerary within 24 hours.
+        </p>
+      </div>
+    </header>
 
- <!-- Form -->
- <div>
- <form id="custom-tour-form" data-validate novalidate aria-label="Custom tour inquiry">
+    <!-- Atelier Builder Section (Warm Ivory) -->
+    <section class="ed-section ed-section--ivory" aria-label="Custom tour inquiry form">
+      <div class="ed-container">
+        <div class="ed-builder-layout">
 
- <!-- Step 1: Interests -->
- <div style="margin-bottom:var(--space-10)">
- <p class="section-label reveal">Step 1</p>
- <h2 class="reveal reveal-delay-1" style="font-family:var(--font-display);font-size:var(--text-2xl);color:var(--cream);margin-bottom:var(--space-2)">What Excites You?</h2>
- <p class="reveal reveal-delay-2" style="font-size:var(--text-sm);color:var(--color-text-muted);margin-bottom:var(--space-6)">Select all that apply</p>
- <div class="interest-grid" role="group" aria-label="Select your interests">
- <div class="interest-card reveal" role="checkbox" aria-checked="false" tabindex="0" data-interest="safari"><div class="interest-card__icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M8 12c0-2.2 1.8-4 4-4s4 1.8 4 4-1.8 4-4 4"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg></div><div class="interest-card__label">Wildlife Safari</div></div>
- <div class="interest-card reveal reveal-delay-1" role="checkbox" aria-checked="false" tabindex="0" data-interest="cultural"><div class="interest-card__icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 21h18M3 10h18M5 10V6l7-3 7 3v4M9 21v-6h6v6"/></svg></div><div class="interest-card__label">Ancient Culture</div></div>
- <div class="interest-card reveal reveal-delay-2" role="checkbox" aria-checked="false" tabindex="0" data-interest="beach"><div class="interest-card__icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 20c3-3 7-5 10-5s7 2 10 5"/><path d="M12 15V9"/><path d="M9 9c0-3 1.5-6 3-7 1.5 1 3 4 3 7"/><path d="M6 12c1.5-2 4-3 6-3"/></svg></div><div class="interest-card__label">Beach &amp; Ocean</div></div>
- <div class="interest-card reveal" role="checkbox" aria-checked="false" tabindex="0" data-interest="adventure"><div class="interest-card__icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><polygon points="3 17 9 3 15 17"/><path d="M21 17l-6-14"/><path d="M3 17h18"/></svg></div><div class="interest-card__label">Adventure</div></div>
- <div class="interest-card reveal reveal-delay-1" role="checkbox" aria-checked="false" tabindex="0" data-interest="food"><div class="interest-card__icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg></div><div class="interest-card__label">Food &amp; Cooking</div></div>
- <div class="interest-card reveal reveal-delay-2" role="checkbox" aria-checked="false" tabindex="0" data-interest="wellness"><div class="interest-card__icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22c5.5-3 8-6 8-10a8 8 0 0 0-16 0c0 4 2.5 7 8 10z"/><path d="M12 6v6l3 3"/></svg></div><div class="interest-card__label">Wellness &amp; Yoga</div></div>
- <div class="interest-card reveal" role="checkbox" aria-checked="false" tabindex="0" data-interest="photography"><div class="interest-card__icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg></div><div class="interest-card__label">Photography</div></div>
- <div class="interest-card reveal reveal-delay-1" role="checkbox" aria-checked="false" tabindex="0" data-interest="tea"><div class="interest-card__icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M17 8h1a4 4 0 0 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4z"/><line x1="8" y1="8" x2="8" y2="4"/><line x1="12" y1="8" x2="12" y2="5"/></svg></div><div class="interest-card__label">Tea Country</div></div>
- </div>
- <input type="hidden" id="selected-interests" name="interests">
- </div>
+          <!-- Left: Form -->
+          <div>
+            <form id="custom-tour-form" data-validate novalidate aria-label="Custom tour inquiry">
 
- <!-- Step 2: Trip Details -->
- <div style="margin-bottom:var(--space-10)">
- <p class="section-label reveal">Step 2</p>
- <h2 class="reveal reveal-delay-1" style="font-family:var(--font-display);font-size:var(--text-2xl);color:var(--cream);margin-bottom:var(--space-6)">Trip Details</h2>
- <div class="form-two-col">
- <div class="form-group reveal">
- <label class="form-label" for="trip-arrival">Arrival Date *</label>
- <input type="date" class="form-input" id="trip-arrival" name="arrival" required aria-required="true">
- <span class="form-error" role="alert"></span>
- </div>
- <div class="form-group reveal reveal-delay-1">
- <label class="form-label" for="trip-departure">Departure Date *</label>
- <input type="date" class="form-input" id="trip-departure" name="departure" required aria-required="true">
- <span class="form-error" role="alert"></span>
- </div>
- </div>
- <div class="form-two-col">
- <div class="form-group reveal">
- <label class="form-label" for="trip-adults">Adults *</label>
- <select class="form-select" id="trip-adults" name="adults" required>
- <option value="">Select...</option>
- <option value="1">1 Adult</option>
- <option value="2" selected>2 Adults</option>
- <option value="3">3 Adults</option>
- <option value="4">4 Adults</option>
- <option value="5">5–8 Adults</option>
- <option value="9">9+ Adults (group)</option>
- </select>
- <span class="form-error" role="alert"></span>
- </div>
- <div class="form-group reveal reveal-delay-1">
- <label class="form-label" for="trip-children">Children</label>
- <select class="form-select" id="trip-children" name="children">
- <option value="0">No children</option>
- <option value="1">1 Child</option>
- <option value="2">2 Children</option>
- <option value="3">3+ Children</option>
- </select>
- </div>
- </div>
- <div class="form-group reveal">
- <label class="form-label" for="trip-budget">Travel Tier</label>
- <select class="form-select" id="trip-budget" name="budget">
- <option>Essential / Value</option>
- <option selected>Mid-Range</option>
- <option>Comfort</option>
- <option>Luxury</option>
- </select>
- </div>
- <div class="form-group reveal">
- <label class="form-label" for="trip-accommodation">Accommodation Style</label>
- <select class="form-select" id="trip-accommodation" name="accommodation">
- <option>Guesthouses &amp; Hostels</option>
- <option selected>3–4 Boutique Hotels</option>
- <option>5 Luxury Resorts</option>
- <option>Eco Lodges &amp; Treehouses</option>
- <option>Mix of all</option>
- </select>
- </div>
- </div>
+              <!-- Step 1: Interests -->
+              <div class="ed-form-step">
+                <span class="ed-eyebrow">Chapter I</span>
+                <h2 class="ed-form-step__title">What Draws You to the Island?</h2>
+                <p class="ed-form-step__sub">Select all experiences you wish to weave into your route.</p>
+                <div class="interest-grid" role="group" aria-label="Select your interests">
+                  <div class="interest-card" role="checkbox" aria-checked="false" tabindex="0" data-interest="safari">
+                    <div class="interest-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M8 12c0-2.2 1.8-4 4-4s4 1.8 4 4-1.8 4-4 4"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg></div>
+                    <div class="interest-card__label">Wildlife Safari</div>
+                  </div>
+                  <div class="interest-card" role="checkbox" aria-checked="false" tabindex="0" data-interest="cultural">
+                    <div class="interest-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 21h18M3 10h18M5 10V6l7-3 7 3v4M9 21v-6h6v6"/></svg></div>
+                    <div class="interest-card__label">Ancient Culture</div>
+                  </div>
+                  <div class="interest-card" role="checkbox" aria-checked="false" tabindex="0" data-interest="beach">
+                    <div class="interest-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 20c3-3 7-5 10-5s7 2 10 5"/><path d="M12 15V9"/><path d="M9 9c0-3 1.5-6 3-7 1.5 1 3 4 3 7"/><path d="M6 12c1.5-2 4-3 6-3"/></svg></div>
+                    <div class="interest-card__label">Beach &amp; Ocean</div>
+                  </div>
+                  <div class="interest-card" role="checkbox" aria-checked="false" tabindex="0" data-interest="adventure">
+                    <div class="interest-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><polygon points="3 17 9 3 15 17"/><path d="M21 17l-6-14"/><path d="M3 17h18"/></svg></div>
+                    <div class="interest-card__label">Adventure</div>
+                  </div>
+                  <div class="interest-card" role="checkbox" aria-checked="false" tabindex="0" data-interest="food">
+                    <div class="interest-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg></div>
+                    <div class="interest-card__label">Culinary Arts</div>
+                  </div>
+                  <div class="interest-card" role="checkbox" aria-checked="false" tabindex="0" data-interest="wellness">
+                    <div class="interest-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22c5.5-3 8-6 8-10a8 8 0 0 0-16 0c0 4 2.5 7 8 10z"/><path d="M12 6v6l3 3"/></svg></div>
+                    <div class="interest-card__label">Ayurveda &amp; Calm</div>
+                  </div>
+                  <div class="interest-card" role="checkbox" aria-checked="false" tabindex="0" data-interest="photography">
+                    <div class="interest-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg></div>
+                    <div class="interest-card__label">Photography</div>
+                  </div>
+                  <div class="interest-card" role="checkbox" aria-checked="false" tabindex="0" data-interest="tea">
+                    <div class="interest-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M17 8h1a4 4 0 0 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4z"/><line x1="8" y1="8" x2="8" y2="4"/><line x1="12" y1="8" x2="12" y2="5"/></svg></div>
+                    <div class="interest-card__label">Tea Country</div>
+                  </div>
+                </div>
+                <input type="hidden" id="selected-interests" name="interests">
+              </div>
 
- <!-- Step 3: Your Vision -->
- <div style="margin-bottom:var(--space-10)">
- <p class="section-label reveal">Step 3</p>
- <h2 class="reveal reveal-delay-1" style="font-family:var(--font-display);font-size:var(--text-2xl);color:var(--cream);margin-bottom:var(--space-6)">Tell Us Your Dream</h2>
- <div class="form-group reveal">
- <label class="form-label" for="trip-vision">Your ideal Sri Lanka experience *</label>
- <textarea class="form-textarea" id="trip-vision" name="vision" required rows="5"
- placeholder="E.g. We want to see elephants in the wild, visit ancient temples, try local cooking, and end with a few days on the beach. We prefer mornings free and afternoons for activities..."></textarea>
- <span class="form-hint">The more detail you share, the more tailored your itinerary will be.</span>
- <span class="form-error" role="alert"></span>
- </div>
- <div class="form-group reveal reveal-delay-1">
- <label class="form-label" for="trip-avoid">Anything you'd like to avoid?</label>
- <input type="text" class="form-input" id="trip-avoid" name="avoid" placeholder="E.g. crowded tourist spots, early mornings, seafood...">
- </div>
- </div>
+              <!-- Step 2: Trip Details -->
+              <div class="ed-form-step">
+                <span class="ed-eyebrow">Chapter II</span>
+                <h2 class="ed-form-step__title">Dates, Guests &amp; Tier</h2>
+                <p class="ed-form-step__sub">Approximate dates help our specialists align seasonal wildlife and coastal conditions.</p>
+                <div class="ed-form-row">
+                  <div class="form-group">
+                    <label class="form-label" for="trip-arrival">Arrival Date *</label>
+                    <input type="date" class="form-input" id="trip-arrival" name="arrival" required aria-required="true">
+                    <span class="form-error" role="alert"></span>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="trip-departure">Departure Date *</label>
+                    <input type="date" class="form-input" id="trip-departure" name="departure" required aria-required="true">
+                    <span class="form-error" role="alert"></span>
+                  </div>
+                </div>
+                <div class="ed-form-row">
+                  <div class="form-group">
+                    <label class="form-label" for="trip-adults">Adults *</label>
+                    <select class="form-select" id="trip-adults" name="adults" required>
+                      <option value="">Select...</option>
+                      <option value="1">1 Adult</option>
+                      <option value="2" selected>2 Adults</option>
+                      <option value="3">3 Adults</option>
+                      <option value="4">4 Adults</option>
+                      <option value="5">5–8 Adults</option>
+                      <option value="9">9+ Adults (group)</option>
+                    </select>
+                    <span class="form-error" role="alert"></span>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="trip-children">Children</label>
+                    <select class="form-select" id="trip-children" name="children">
+                      <option value="0">No children</option>
+                      <option value="1">1 Child</option>
+                      <option value="2">2 Children</option>
+                      <option value="3">3+ Children</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="ed-form-row">
+                  <div class="form-group">
+                    <label class="form-label" for="trip-budget">Travel Tier</label>
+                    <select class="form-select" id="trip-budget" name="budget">
+                      <option>Essential / Value</option>
+                      <option selected>Mid-Range</option>
+                      <option>Comfort</option>
+                      <option>Luxury</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="trip-accommodation">Sanctuary Style</label>
+                    <select class="form-select" id="trip-accommodation" name="accommodation">
+                      <option>Guesthouses &amp; Hostels</option>
+                      <option selected>3–4 Boutique Hotels</option>
+                      <option>5 Luxury Resorts</option>
+                      <option>Eco Lodges &amp; Treehouses</option>
+                      <option>Mix of all</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
 
- <!-- Step 4: Contact -->
- <div style="margin-bottom:var(--space-8)">
- <p class="section-label reveal">Step 4</p>
- <h2 class="reveal reveal-delay-1" style="font-family:var(--font-display);font-size:var(--text-2xl);color:var(--cream);margin-bottom:var(--space-6)">Your Details</h2>
- <div class="form-two-col">
- <div class="form-group reveal">
- <label class="form-label" for="trip-firstname">First Name *</label>
- <input type="text" class="form-input" id="trip-firstname" name="firstname" required placeholder="Sarah" autocomplete="given-name">
- <span class="form-error" role="alert"></span>
- </div>
- <div class="form-group reveal reveal-delay-1">
- <label class="form-label" for="trip-lastname">Last Name *</label>
- <input type="text" class="form-input" id="trip-lastname" name="lastname" required placeholder="Morrison" autocomplete="family-name">
- <span class="form-error" role="alert"></span>
- </div>
- </div>
- <div class="form-group reveal">
- <label class="form-label" for="trip-email">Email Address *</label>
- <input type="email" class="form-input" id="trip-email" name="email" required placeholder="sarah@email.com" autocomplete="email">
- <span class="form-error" role="alert"></span>
- </div>
- <div class="form-group reveal reveal-delay-1">
- <label class="form-label" for="trip-whatsapp">WhatsApp Number</label>
- <input type="tel" class="form-input" id="trip-whatsapp" name="whatsapp" placeholder="+1 234 567 8900" autocomplete="tel">
- <span class="form-hint">We'll use this for quick communication. Optional but recommended.</span>
- </div>
- <div class="form-group reveal reveal-delay-2">
- <label class="form-label" for="trip-country">Country of Residence</label>
- <input type="text" class="form-input" id="trip-country" name="country" placeholder="e.g. United States" autocomplete="country-name">
- </div>
+              <!-- Step 3: Your Vision -->
+              <div class="ed-form-step">
+                <span class="ed-eyebrow">Chapter III</span>
+                <h2 class="ed-form-step__title">Your Vision &amp; Rhythm</h2>
+                <p class="ed-form-step__sub">The finer your notes, the more personal your itinerary reads.</p>
+                <div class="form-group">
+                  <label class="form-label" for="trip-vision">Your Ideal Sri Lanka Experience *</label>
+                  <textarea class="form-textarea" id="trip-vision" name="vision" required rows="5"
+                    placeholder="E.g. Dawn safaris in Yala, colonial tea bungalows in Nuwara Eliya, scenic train over Nine Arch Bridge, and unhurried coastal evenings in Galle..."></textarea>
+                  <span class="form-hint">Mention preferred mornings, pace, photography, culinary interests, or milestone celebrations.</span>
+                  <span class="form-error" role="alert"></span>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="trip-avoid">Anything You Prefer to Avoid?</label>
+                  <input type="text" class="form-input" id="trip-avoid" name="avoid" placeholder="E.g. crowded stops, rushing hotels daily, very early starts...">
+                </div>
+              </div>
 
- <div class="reveal">
-  <div style="display:flex;flex-direction:column;gap:var(--space-3)">
-  <button type="button" class="btn btn--whatsapp btn--lg btn--full" id="ct-send-wa" aria-label="Send via WhatsApp">
-  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-  Send via WhatsApp
-  </button>
-  <button type="button" class="btn btn--ghost btn--lg btn--full" id="ct-send-email" aria-label="Send via Email">
-  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-  Send via Email
-  </button>
-  </div>
- <p style="font-size:var(--text-xs);color:var(--color-text-faint);text-align:center;margin-top:var(--space-3)">
- No payment required. Free consultation. We respond within 24 hours.
- </p>
- </div>
- </div>
+              <!-- Step 4: Contact -->
+              <div class="ed-form-step">
+                <span class="ed-eyebrow">Chapter IV</span>
+                <h2 class="ed-form-step__title">Your Details</h2>
+                <p class="ed-form-step__sub">Send directly to our lead curators via WhatsApp or email.</p>
+                <div class="ed-form-row">
+                  <div class="form-group">
+                    <label class="form-label" for="trip-firstname">First Name *</label>
+                    <input type="text" class="form-input" id="trip-firstname" name="firstname" required placeholder="Sarah" autocomplete="given-name">
+                    <span class="form-error" role="alert"></span>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="trip-lastname">Last Name *</label>
+                    <input type="text" class="form-input" id="trip-lastname" name="lastname" required placeholder="Morrison" autocomplete="family-name">
+                    <span class="form-error" role="alert"></span>
+                  </div>
+                </div>
+                <div class="ed-form-row">
+                  <div class="form-group">
+                    <label class="form-label" for="trip-email">Email Address *</label>
+                    <input type="email" class="form-input" id="trip-email" name="email" required placeholder="sarah@email.com" autocomplete="email">
+                    <span class="form-error" role="alert"></span>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="trip-whatsapp">WhatsApp Number</label>
+                    <input type="tel" class="form-input" id="trip-whatsapp" name="whatsapp" placeholder="+1 234 567 8900" autocomplete="tel">
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="trip-country">Country of Residence</label>
+                  <input type="text" class="form-input" id="trip-country" name="country" placeholder="e.g. United Kingdom" autocomplete="country-name">
+                </div>
 
- </form>
- </div>
+                <div style="display:flex;flex-direction:column;gap:12px;margin-top:24px;">
+                  <button type="button" class="btn btn--whatsapp btn--lg btn--full" id="ct-send-wa" aria-label="Send via WhatsApp">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    Send Brief via WhatsApp
+                  </button>
+                  <button type="button" class="ed-btn ed-btn--dark" style="width:100%" id="ct-send-email" aria-label="Send via Email">
+                    Send Brief via Email
+                  </button>
+                </div>
+                <p style="font-size:0.78rem;color:var(--ed-muted-light);text-align:center;margin-top:14px;">
+                  No obligation &middot; Complimentary consultation &middot; Reply within 24 hours
+                </p>
+              </div>
 
- <!-- Sidebar -->
- <aside>
- <div class="builder-sidebar reveal">
- <h3 style="font-family:var(--font-display);font-size:var(--text-xl);color:var(--cream);margin-bottom:var(--space-6)">
- What Happens Next?
- </h3>
- <div style="display:flex;flex-direction:column;gap:var(--space-5)">
- <div class="process-step">
- <div class="process-step__icon">1</div>
- <div>
- <div style="font-weight:600;color:var(--cream);margin-bottom:var(--space-1)">You submit this form</div>
- <p style="font-size:var(--text-sm);color:var(--color-text-muted);line-height:var(--leading-normal)">Takes about 5 minutes. The more detail, the better.</p>
- </div>
- </div>
- <div class="process-step">
- <div class="process-step__icon">2</div>
- <div>
- <div style="font-weight:600;color:var(--cream);margin-bottom:var(--space-1)">We design your itinerary</div>
- <p style="font-size:var(--text-sm);color:var(--color-text-muted);line-height:var(--leading-normal)">Our team crafts a day-by-day plan within 24 hours.</p>
- </div>
- </div>
- <div class="process-step">
- <div class="process-step__icon">3</div>
- <div>
- <div style="font-weight:600;color:var(--cream);margin-bottom:var(--space-1)">We refine together</div>
- <p style="font-size:var(--text-sm);color:var(--color-text-muted);line-height:var(--leading-normal)">Adjust anything until you're 100% happy. No rush.</p>
- </div>
- </div>
- <div class="process-step">
- <div class="process-step__icon">4</div>
- <div>
- <div style="font-weight:600;color:var(--cream);margin-bottom:var(--space-1)">Confirm &amp; explore</div>
- <p style="font-size:var(--text-sm);color:var(--color-text-muted);line-height:var(--leading-normal)">Secure your trip and leave the rest to us. Literally everything.</p>
- </div>
- </div>
- </div>
- <div style="margin-top:var(--space-6);padding-top:var(--space-5);border-top:1px solid var(--color-border)">
- <p style="font-size:var(--text-xs);color:var(--color-text-muted);margin-bottom:var(--space-4);line-height:var(--leading-loose)">
- 100% free to inquire<br>
- No credit card needed<br>
- Unlimited revisions<br>
- Speak directly to your planner
- </p>
- <a href="https://wa.me/94779892268?text=Hi!%20I%20want%20to%20build%20a%20custom%20tour."
- class="btn btn--whatsapp btn--full"
- target="_blank" rel="noopener noreferrer">
- <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-  Prefer WhatsApp? Chat now →
- </a>
- </div>
- </div>
+            </form>
+          </div>
 
- <!-- Trust -->
- <div style="background:var(--deep-3);border-radius:var(--radius-lg);border:1px solid var(--color-border);padding:var(--space-5);margin-top:var(--space-4)">
- <p style="font-family:var(--font-accent);font-style:italic;font-size:var(--text-lg);color:var(--cream);line-height:var(--leading-loose);margin-bottom:var(--space-4)">
- "ExploringLanka turned my rough idea into the most extraordinary 12 days of my life."
- </p>
- <div style="display:flex;align-items:center;gap:var(--space-3)">
- <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=60&q=80" alt="Priya N." width="40" height="40" style="border-radius:50%;object-fit:cover;border:2px solid var(--gold-40)">
- <div>
- <div style="font-size:var(--text-sm);font-weight:600;color:var(--cream)">Priya N.</div>
- <div style="font-size:var(--text-xs);color:var(--color-text-muted)"> Melbourne · 10-day custom tour</div>
- </div>
- </div>
- </div>
- </aside>
+          <!-- Right: Sticky Obsidian Dossier Sidebar -->
+          <aside>
+            <div class="ed-dossier ed-dossier--sticky ed-reveal">
+              <span class="ed-eyebrow">The Atelier Process</span>
+              <h3 class="ed-dossier__title">What Happens Next</h3>
+              <div class="ed-dossier__list">
+                <div class="ed-dossier__step">
+                  <span class="ed-dossier__num">01</span>
+                  <div>
+                    <h4>Share Your Brief</h4>
+                    <p>Takes five minutes. The more nuance you share about pace and interests, the sharper the route.</p>
+                  </div>
+                </div>
+                <div class="ed-dossier__step">
+                  <span class="ed-dossier__num">02</span>
+                  <div>
+                    <h4>Day-by-Day Composition</h4>
+                    <p>Our lead planners write a tailored day-by-day route &amp; sanctuary shortlist within 24 hours.</p>
+                  </div>
+                </div>
+                <div class="ed-dossier__step">
+                  <span class="ed-dossier__num">03</span>
+                  <div>
+                    <h4>Collaborative Refinement</h4>
+                    <p>We adjust every hotel, driving leg, and dawn safari until it matches your exact rhythm.</p>
+                  </div>
+                </div>
+                <div class="ed-dossier__step">
+                  <span class="ed-dossier__num">04</span>
+                  <div>
+                    <h4>Effortless Arrival</h4>
+                    <p>From runway meet-and-greet to your final evening, a dedicated concierge stays with you.</p>
+                  </div>
+                </div>
+              </div>
 
- </div>
- </div>
- </section>
+              <div style="margin-top:26px;padding-top:22px;border-top:1px solid var(--ed-hairline-dark)">
+                <p style="font-size:0.8rem;color:var(--ed-muted-dark);line-height:1.9;margin-bottom:18px;">
+                  Complimentary bespoke planning<br>
+                  Unlimited route revisions<br>
+                  Direct WhatsApp access to your specialist
+                </p>
+                <a href="https://wa.me/94779892268?text=Hi!%20I%20want%20to%20build%20a%20custom%20tour." class="ed-btn ed-btn--ivory" style="width:100%" target="_blank" rel="noopener noreferrer">
+                  Speak Directly Now →
+                </a>
+              </div>
+            </div>
 
- </main>
- <div id="footer-placeholder"></div>
- <script src="js/components.js"></script>
- <script src="js/script.js"></script>
- <script>
- // Interest card toggle
- document.querySelectorAll('.interest-card').forEach(card => {
- function toggle() {
- const sel = card.classList.toggle('is-selected');
- card.setAttribute('aria-checked', String(sel));
- const selected = [...document.querySelectorAll('.interest-card.is-selected')].map(c => c.dataset.interest).join(', ');
- document.getElementById('selected-interests').value = selected;
- }
- card.addEventListener('click', toggle);
- card.addEventListener('keydown', e => { if(e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); } });
- });
+            <div class="ed-dossier__quote ed-reveal">
+              <p style="font-family:var(--ed-serif);font-style:italic;font-size:1.35rem;color:#FAF7F0;line-height:1.45;margin-bottom:18px;">
+                “ExploringLanka turned our rough sketch into the most extraordinary twelve days across the island.”
+              </p>
+              <div style="display:flex;align-items:center;gap:12px">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=60&q=80" alt="Priya N." width="42" height="42" style="border-radius:50%;object-fit:cover;border:1px solid rgba(198,164,108,0.4)">
+                <div>
+                  <div style="font-size:0.82rem;font-weight:600;color:#FAF7F0;">Priya N.</div>
+                  <div style="font-size:0.74rem;color:var(--ed-muted-dark);">Melbourne &middot; 10-Day Custom Odyssey</div>
+                </div>
+              </div>
+            </div>
+          </aside>
 
- // Collect all custom tour form fields
- function getCustomTourData() {
- const v = id => (document.getElementById(id)?.value || '').trim();
- return {
- interests:  document.getElementById('selected-interests')?.value || 'Not specified',
- arrival:    v('trip-arrival')     || 'Not specified',
- departure:  v('trip-departure')   || 'Not specified',
- adults:     v('trip-adults')      || '2',
- children:   v('trip-children')    || '0',
- budget:     v('trip-budget')      || '',
- accom:      v('trip-accommodation') || '',
- vision:     v('trip-vision')      || '',
- avoid:      v('trip-avoid')       || '',
- firstname:  v('trip-firstname')   || '',
- lastname:   v('trip-lastname')    || '',
- email:      v('trip-email')       || '',
- whatsapp:   v('trip-whatsapp')    || '',
- country:    v('trip-country')     || '',
- };
- }
+        </div>
+      </div>
+    </section>
 
- function validateCustom(d) {
- if (!d.firstname) { showToast('Please enter your first name.', 'error'); return false; }
- if (!d.email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email)) {
- showToast('Please enter a valid email address.', 'error'); return false;
- }
- if (!d.vision) { showToast('Please describe your dream trip.', 'error'); return false; }
- return true;
- }
+  </main>
 
- function buildCustomMessage(d, format) {
- const name = [d.firstname, d.lastname].filter(Boolean).join(' ');
- const bold = s => format === 'wa' ? `*${s}*` : s.toUpperCase();
- const lines = [
- format === 'wa' ? `Hi ExploringLanka! I'd like to build a custom tour.` : `Hi ExploringLanka,`,
- ``,
- bold('Trip Interests'),
- d.interests,
- ``,
- bold('Travel Dates'),
- `Arrival:   ${d.arrival}`,
- `Departure: ${d.departure}`,
- ``,
- bold('Group Size'),
- `Adults: ${d.adults}  |  Children: ${d.children}`,
- ``,
- bold('Preferences'),
- d.budget  ? `Budget: ${d.budget}`       : null,
- d.accom   ? `Accommodation: ${d.accom}` : null,
- ``,
- bold('My Dream Trip'),
- d.vision,
- d.avoid   ? `\nThings to avoid: ${d.avoid}` : null,
- ``,
- bold('My Details'),
- `Name:  ${name}`,
- `Email: ${d.email}`,
- d.whatsapp ? `WhatsApp: ${d.whatsapp}` : null,
- d.country  ? `Country: ${d.country}`   : null,
- ``,
- `Please send me a bespoke itinerary. Thank you!`,
- ].filter(l => l !== null).join('\n');
- return lines;
- }
+  <div id="footer-placeholder"></div>
 
- document.getElementById('ct-send-wa')?.addEventListener('click', () => {
- const d = getCustomTourData();
- if (!validateCustom(d)) return;
- const msg = buildCustomMessage(d, 'wa');
- window.open(`https://wa.me/94779892268?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
- showToast('Opening WhatsApp with your trip details...', 'success', 5000);
- document.getElementById('custom-tour-form').reset();
- document.querySelectorAll('.interest-card').forEach(c => { c.classList.remove('is-selected'); c.setAttribute('aria-checked','false'); });
- });
+  <script src="js/components.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/editorial-luxury.js" defer></script>
+  <script>
+    // Interest card toggle (exact logic preserved)
+    document.querySelectorAll('.interest-card').forEach(card => {
+      function toggle() {
+        const sel = card.classList.toggle('is-selected');
+        card.setAttribute('aria-checked', String(sel));
+        const selected = [...document.querySelectorAll('.interest-card.is-selected')].map(c => c.dataset.interest).join(', ');
+        document.getElementById('selected-interests').value = selected;
+      }
+      card.addEventListener('click', toggle);
+      card.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); } });
+    });
 
- document.getElementById('ct-send-email')?.addEventListener('click', () => {
- const d = getCustomTourData();
- if (!validateCustom(d)) return;
- const name = [d.firstname, d.lastname].filter(Boolean).join(' ');
- const body = buildCustomMessage(d, 'email');
- const subject = `Custom Tour Request — ${name}`;
- window.location.href = `mailto:dhanushka8997@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
- showToast('Opening your email client...', 'info', 4000);
- document.getElementById('custom-tour-form').reset();
- document.querySelectorAll('.interest-card').forEach(c => { c.classList.remove('is-selected'); c.setAttribute('aria-checked','false'); });
- });
- </script>
+    function getCustomTourData() {
+      const v = id => (document.getElementById(id)?.value || '').trim();
+      return {
+        interests:  document.getElementById('selected-interests')?.value || 'Not specified',
+        arrival:    v('trip-arrival')       || 'Not specified',
+        departure:  v('trip-departure')     || 'Not specified',
+        adults:     v('trip-adults')        || '2',
+        children:   v('trip-children')      || '0',
+        budget:     v('trip-budget')        || '',
+        accom:      v('trip-accommodation') || '',
+        vision:     v('trip-vision')        || '',
+        avoid:      v('trip-avoid')         || '',
+        firstname:  v('trip-firstname')     || '',
+        lastname:   v('trip-lastname')      || '',
+        email:      v('trip-email')         || '',
+        whatsapp:   v('trip-whatsapp')      || '',
+        country:    v('trip-country')       || '',
+      };
+    }
+
+    function validateCustom(d) {
+      if (!d.firstname) { showToast('Please enter your first name.', 'error'); return false; }
+      if (!d.email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email)) {
+        showToast('Please enter a valid email address.', 'error'); return false;
+      }
+      if (!d.vision) { showToast('Please describe your dream trip.', 'error'); return false; }
+      return true;
+    }
+
+    function buildCustomMessage(d, format) {
+      const name = [d.firstname, d.lastname].filter(Boolean).join(' ');
+      const bold = s => format === 'wa' ? `*${s}*` : s.toUpperCase();
+      return [
+        format === 'wa' ? `Hi ExploringLanka! I'd like to build a custom tour.` : `Hi ExploringLanka,`,
+        ``,
+        bold('Trip Interests'),
+        d.interests,
+        ``,
+        bold('Travel Dates'),
+        `Arrival:   ${d.arrival}`,
+        `Departure: ${d.departure}`,
+        ``,
+        bold('Group Size'),
+        `Adults: ${d.adults}  |  Children: ${d.children}`,
+        ``,
+        bold('Preferences'),
+        d.budget  ? `Tier: ${d.budget}`         : null,
+        d.accom   ? `Accommodation: ${d.accom}` : null,
+        ``,
+        bold('My Dream Trip'),
+        d.vision,
+        d.avoid   ? `\nThings to avoid: ${d.avoid}` : null,
+        ``,
+        bold('My Details'),
+        `Name:  ${name}`,
+        `Email: ${d.email}`,
+        d.whatsapp ? `WhatsApp: ${d.whatsapp}` : null,
+        d.country  ? `Country: ${d.country}`   : null,
+        ``,
+        `Please send me a bespoke itinerary. Thank you!`,
+      ].filter(l => l !== null).join('\n');
+    }
+
+    document.getElementById('ct-send-wa')?.addEventListener('click', () => {
+      const d = getCustomTourData();
+      if (!validateCustom(d)) return;
+      const msg = buildCustomMessage(d, 'wa');
+      window.open(`https://wa.me/94779892268?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+      showToast('Opening WhatsApp with your trip details...', 'success', 5000);
+      document.getElementById('custom-tour-form').reset();
+      document.querySelectorAll('.interest-card').forEach(c => { c.classList.remove('is-selected'); c.setAttribute('aria-checked', 'false'); });
+    });
+
+    document.getElementById('ct-send-email')?.addEventListener('click', () => {
+      const d = getCustomTourData();
+      if (!validateCustom(d)) return;
+      const name = [d.firstname, d.lastname].filter(Boolean).join(' ');
+      const body = buildCustomMessage(d, 'email');
+      const subject = `Custom Tour Request — ${name}`;
+      window.location.href = `mailto:dhanushka8997@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      showToast('Opening your email client...', 'info', 4000);
+      document.getElementById('custom-tour-form').reset();
+      document.querySelectorAll('.interest-card').forEach(c => { c.classList.remove('is-selected'); c.setAttribute('aria-checked', 'false'); });
+    });
+  </script>
 </body>
 </html>

@@ -1,81 +1,93 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://exploringlanka.com/</loc>
-    <lastmod>2026-06-24</lastmod>
+    <loc>https://www.exploringlanka.com/</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://exploringlanka.com/about</loc>
-    <lastmod>2026-06-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://exploringlanka.com/contact</loc>
-    <lastmod>2026-06-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://exploringlanka.com/transfers</loc>
-    <lastmod>2026-06-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://exploringlanka.com/custom-tour</loc>
-    <lastmod>2026-06-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://exploringlanka.com/tours</loc>
-    <lastmod>2026-06-24</lastmod>
+    <loc>https://www.exploringlanka.com/tours</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://exploringlanka.com/tour-details</loc>
-    <lastmod>2026-06-24</lastmod>
+    <loc>https://www.exploringlanka.com/transfers</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.exploringlanka.com/custom-tour</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.exploringlanka.com/about</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.exploringlanka.com/contact</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.exploringlanka.com/tour-details</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://exploringlanka.com/tour-cultural-triangle</loc>
-    <lastmod>2026-06-24</lastmod>
+    <loc>https://www.exploringlanka.com/tour-cultural-triangle</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://exploringlanka.com/tour-ella-train</loc>
-    <lastmod>2026-06-24</lastmod>
+    <loc>https://www.exploringlanka.com/tour-ella-train</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://exploringlanka.com/tour-south-coast</loc>
-    <lastmod>2026-06-24</lastmod>
+    <loc>https://www.exploringlanka.com/tour-south-coast</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://exploringlanka.com/tour-grand-odyssey</loc>
-    <lastmod>2026-06-24</lastmod>
+    <loc>https://www.exploringlanka.com/tour-grand-odyssey</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://exploringlanka.com/tour-udawalawe-safari</loc>
-    <lastmod>2026-06-24</lastmod>
+    <loc>https://www.exploringlanka.com/tour-udawalawe-safari</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://exploringlanka.com/tour-nuwara-eliya-tea</loc>
-    <lastmod>2026-06-24</lastmod>
+    <loc>https://www.exploringlanka.com/tour-nuwara-eliya-tea</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.exploringlanka.com/privacy-policy</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.exploringlanka.com/terms</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
   </url>
 </urlset>

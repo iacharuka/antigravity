@@ -264,7 +264,7 @@
       gps: '7.9570° N · 80.7603° E',
       elevation: '349m Monolith',
       drive: '3.5 hrs from Colombo',
-      image: 'assets/images/cinema/sigiriya-cinema.jpg',
+      image: 'assets/images/cinema/sigiriya-cinema.webp',
       desc: 'Rise above emerald mist at dawn onto King Kashyapa’s 5th-century sky citadel, water gardens, and ancient fresco galleries.',
       tags: ['UNESCO Heritage', 'Sunrise Ascent', 'Private Naturalist'],
       tour: 'Cultural Triangle Discovery',
@@ -276,7 +276,7 @@
       gps: '7.2906° N · 80.6337° E',
       elevation: '500m Hill Basin',
       drive: '3 hrs from Colombo',
-      image: 'assets/images/destinations/kandy.jpg',
+      image: 'assets/images/destinations/kandy.webp',
       desc: 'Sri Lanka’s royal cultural capital — twilight drumming at the Temple of the Sacred Tooth Relic, misty lakefronts, and botanical gardens.',
       tags: ['Royal Capital', 'Kandyan Arts', 'Spice Estates'],
       tour: 'Cultural Triangle Discovery',
@@ -288,7 +288,7 @@
       gps: '6.8667° N · 81.0466° E',
       elevation: '1,041m Cloud Ridge',
       drive: 'Scenic Blue Train',
-      image: 'assets/images/cinema/ella-cinema.jpg',
+      image: 'assets/images/cinema/ella-cinema.webp',
       desc: 'Glide across colonial stone viaducts wrapped in velvet tea slopes, hike Little Adam’s Peak, and dine overlooking mountain waterfalls.',
       tags: ['First-Class Train', 'Tea Estates', 'Mist Peaks'],
       tour: 'Ella Highlands & Train Journey',
@@ -300,7 +300,7 @@
       gps: '6.3728° N · 81.5169° E',
       elevation: 'Coastal Savannah',
       drive: '4.5 hrs via Southern Expressway',
-      image: 'assets/images/cinema/yala-cinema.jpg',
+      image: 'assets/images/cinema/yala-cinema.webp',
       desc: 'Track wild Sri Lankan leopards, sloth bears, and tusker herds at golden hour in a custom 4×4 safari jeep with an expert naturalist.',
       tags: ['Leopard Territory', 'Private 4×4 Jeep', 'Golden Hour Drive'],
       tour: 'Sigiriya & Yala Safari Escape',
@@ -312,7 +312,7 @@
       gps: '5.9483° N · 80.4716° E',
       elevation: 'Indian Ocean Bay',
       drive: '2.5 hrs from Colombo',
-      image: 'assets/images/cinema/mirissa-cinema.jpg',
+      image: 'assets/images/cinema/mirissa-cinema.webp',
       desc: 'Private dawn catamaran expeditions for blue whales, palm-crowned headlands at Coconut Tree Hill, and golden barefoot sunsets.',
       tags: ['Blue Whales', 'Coconut Tree Hill', 'Boutique Villas'],
       tour: 'South Coast Beach Bliss',
@@ -324,7 +324,7 @@
       gps: '6.0267° N · 80.2170° E',
       elevation: '16th-Century Bastion',
       drive: '2 hrs via Southern Expressway',
-      image: 'assets/images/destinations/galle.jpg',
+      image: 'assets/images/destinations/galle.webp',
       desc: 'Cobblestone ramparts overlooking turquoise surf, artisan galleries, Dutch-era courtyards, and sunset walks by the white lighthouse.',
       tags: ['UNESCO Ramparts', 'Luxury Heritage', 'Ocean Sunsets'],
       tour: 'South Coast Beach Bliss',
@@ -352,17 +352,33 @@
     const bookEl = document.getElementById('inspector-book');
     const watchEl = document.getElementById('inspector-watch');
 
+    const SPOT_TILTS = {
+      sigiriya: [18, -4],
+      kandy:    [14, 4],
+      ella:     [11, -10],
+      yala:     [9, -15],
+      mirissa:  [6, 6],
+      galle:    [8, 13],
+    };
+
     let currentKey = 'sigiriya';
     let autoOrbit = !prefersReducedMotion;
     let orbitAngle = 0;
 
-    function selectSpot(key) {
+    function selectSpot(key, fromUser = false) {
       const data = ISLAND_SPOTS[key];
       if (!data) return;
       currentKey = key;
 
       pins.forEach((p) => p.classList.toggle('is-active', p.dataset.spot === key));
       tabs.forEach((t) => t.classList.toggle('is-active', t.dataset.spot === key));
+
+      if (fromUser && isTouchOnly && !prefersReducedMotion && SPOT_TILTS[key]) {
+        autoOrbit = false;
+        if (orbitBtn) orbitBtn.textContent = 'Auto-Orbit: Paused';
+        board.style.setProperty('--map-rx', `${SPOT_TILTS[key][0]}deg`);
+        board.style.setProperty('--map-ry', `${SPOT_TILTS[key][1]}deg`);
+      }
 
       if (imgEl) {
         imgEl.style.opacity = '0.4';
@@ -386,12 +402,12 @@
     }
 
     pins.forEach((pin) => {
-      pin.addEventListener('click', () => selectSpot(pin.dataset.spot));
-      pin.addEventListener('mouseenter', () => selectSpot(pin.dataset.spot));
+      pin.addEventListener('click', () => selectSpot(pin.dataset.spot, true));
+      pin.addEventListener('mouseenter', () => selectSpot(pin.dataset.spot, false));
     });
 
     tabs.forEach((tab) => {
-      tab.addEventListener('click', () => selectSpot(tab.dataset.spot));
+      tab.addEventListener('click', () => selectSpot(tab.dataset.spot, true));
     });
 
     watchEl?.addEventListener('click', () => {
@@ -516,6 +532,55 @@
     });
   }
 
+  /* ─── 8. Mobile Carousel Scroll Dots ──────────────────── */
+  function initMobileCarouselDots() {
+    const configs = [
+      { trackSel: '.cinema-grid', dotsId: 'cinema-mobile-dots' },
+      { trackSel: '.tours-shelf', dotsId: 'tours-mobile-dots' },
+    ];
+
+    configs.forEach(({ trackSel, dotsId }) => {
+      const track = document.querySelector(trackSel);
+      const dotsWrap = document.getElementById(dotsId);
+      if (!track || !dotsWrap) return;
+
+      const items = Array.from(track.children);
+      if (!items.length) return;
+
+      dotsWrap.innerHTML = items.map((_, i) =>
+        `<button type="button" class="mobile-carousel-dot${i === 0 ? ' is-active' : ''}" aria-label="Slide ${i + 1}"></button>`
+      ).join('');
+
+      const dots = Array.from(dotsWrap.querySelectorAll('.mobile-carousel-dot'));
+
+      dots.forEach((dot, i) => {
+        dot.addEventListener('click', () => {
+          items[i].scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+        });
+      });
+
+      let scrollTimer = null;
+      track.addEventListener('scroll', () => {
+        if (scrollTimer) return;
+        scrollTimer = requestAnimationFrame(() => {
+          const trackCenter = track.scrollLeft + track.clientWidth / 2;
+          let bestIdx = 0;
+          let bestDist = Infinity;
+          items.forEach((item, i) => {
+            const itemCenter = item.offsetLeft + item.offsetWidth / 2;
+            const dist = Math.abs(itemCenter - trackCenter);
+            if (dist < bestDist) {
+              bestDist = dist;
+              bestIdx = i;
+            }
+          });
+          dots.forEach((d, i) => d.classList.toggle('is-active', i === bestIdx));
+          scrollTimer = null;
+        });
+      }, { passive: true });
+    });
+  }
+
   /* ─── Boot ────────────────────────────────────────────── */
   function boot2027() {
     initScrollProgress();
@@ -525,6 +590,7 @@
     initHeroCinema();
     initIsland3D();
     initCinemaReels();
+    initMobileCarouselDots();
   }
 
   if (document.readyState === 'loading') {

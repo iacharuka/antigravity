@@ -95,8 +95,8 @@
  }
  });
 
- // Bottom nav
- document.querySelectorAll('.bottom-nav__item[data-page]').forEach(item => {
+ // Bottom nav & Mobile drawer
+ document.querySelectorAll('.bottom-nav__item[data-page], .mobile-drawer__link[data-page]').forEach(item => {
  const itemPage = item.dataset.page;
  const itemHref = item.getAttribute('href') || '';
  if (

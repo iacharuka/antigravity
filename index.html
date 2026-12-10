@@ -3,1354 +3,687 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="description" content="ExploringLanka — Sri Lanka's premier private tour, safari, and transfer specialist. Discover Sigiriya, Yala, Ella and beyond in 2027 spatial luxury. Book your dream Sri Lanka adventure today.">
-  <meta name="keywords" content="Sri Lanka tours, private tours, safari, Yala, Sigiriya, Ella, Kandy, travel agency, airport transfers">
+  <meta name="description" content="ExploringLanka — Sri Lanka's premier private tour, safari, and transfer specialist. Discover Sigiriya, Yala, Ella, Kandy, and Galle in private editorial luxury.">
+  <meta name="keywords" content="Sri Lanka luxury private tours, ExploringLanka, Yala leopard safari, Sigiriya private tour, Ella train, Galle Fort, Colombo airport transfers">
   <meta name="author" content="ExploringLanka">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://exploringlanka.com/">
+  <meta name="theme-color" content="#0A0A0C">
+  <link rel="canonical" href="https://www.exploringlanka.com/">
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://exploringlanka.com/">
-  <meta property="og:title" content="ExploringLanka — 2027 Luxury Sri Lanka Tours, Safaris & Cinema">
-  <meta property="og:description" content="ExploringLanka — Sri Lanka's premier private tour, safari, and transfer specialist. Discover Sigiriya, Yala, Ella and beyond with expert local guides.">
-  <meta property="og:image" content="https://exploringlanka.com/assets/images/cinema/sigiriya-cinema.jpg">
+  <meta property="og:url" content="https://www.exploringlanka.com/">
+  <meta property="og:title" content="ExploringLanka — Private Sri Lanka Journeys, Safaris &amp; Concierge">
+  <meta property="og:description" content="Bespoke private tours, golden-hour leopard safaris, scenic highland rail escapes, and luxury chauffeur-guides across Sri Lanka.">
+  <meta property="og:image" content="https://www.exploringlanka.com/assets/images/cinema/sigiriya-cinema.jpg">
   <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="ExploringLanka">
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:url" content="https://exploringlanka.com/">
-  <meta name="twitter:title" content="ExploringLanka — 2027 Luxury Sri Lanka Tours, Safaris & Cinema">
-  <meta name="twitter:description" content="ExploringLanka — Sri Lanka's premier private tour, safari, and transfer specialist. Discover Sigiriya, Yala, Ella and beyond.">
-  <meta name="twitter:image" content="https://exploringlanka.com/assets/images/cinema/sigiriya-cinema.jpg">
+  <meta name="twitter:url" content="https://www.exploringlanka.com/">
+  <meta name="twitter:title" content="ExploringLanka — Private Sri Lanka Journeys, Safaris &amp; Concierge">
+  <meta name="twitter:description" content="Bespoke private tours, golden-hour leopard safaris, scenic highland rail escapes, and luxury chauffeur-guides across Sri Lanka.">
+  <meta name="twitter:image" content="https://www.exploringlanka.com/assets/images/cinema/sigiriya-cinema.jpg">
 
-  <title>ExploringLanka — Premium Sri Lanka Tours, Safaris & Transfers</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/images/favicon-48x48.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <title>ExploringLanka — Private Sri Lanka Journeys, Safaris &amp; Concierge</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-  <!-- Critical CSS (inlined for first paint) -->
+  <!-- Critical CSS (first paint) -->
   <style>
-    :root {
-      --gold: #C9963A; --deep: #0D1B2A; --cream: #F5EDD6;
-      --font-display: 'Playfair Display', Georgia, serif;
-      --font-body: 'DM Sans', system-ui, sans-serif;
-    }
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { overflow-x: hidden; scroll-behavior: smooth; }
-    body { background: var(--deep); color: var(--cream); font-family: var(--font-body); overflow-x: hidden; }
+    body { background: #0A0A0C; color: #F6F2EA; font-family: 'Plus Jakarta Sans', 'DM Sans', system-ui, sans-serif; overflow-x: hidden; }
+    .booking-step { display: none; }
+    .date-picker-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    .guest-counter { display: flex; align-items: center; gap: 1rem; }
+    .guest-counter__btn {
+      width: 44px; height: 44px; border-radius: 9999px;
+      background: #18181C; border: 1px solid rgba(198, 164, 108, 0.25);
+      color: #F6F2EA; font-size: 1.25rem;
+      display: flex; align-items: center; justify-content: center; cursor: pointer;
+    }
+    .guest-counter__num { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.75rem; color: #F6F2EA; min-width: 40px; text-align: center; }
   </style>
 
   <!-- Google Fonts -->
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;1,400;1,700;1,800&family=DM+Sans:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,700;1,400;1,700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap">
 
-  <!-- Core & 2027 Spatial CSS -->
+  <!-- Core & Editorial Luxury CSS -->
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/layout.css">
   <link rel="stylesheet" href="css/animations.css">
   <link rel="stylesheet" href="css/components.css">
-  <link rel="stylesheet" href="css/spatial-2027.css">
+  <link rel="stylesheet" href="css/editorial-luxury.css">
 
-  <!-- Page-specific helpers -->
-  <style>
-    .tours-shelf {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: var(--space-4);
-    }
-    @media (min-width: 768px) {
-      .tours-shelf { grid-template-columns: repeat(3, 1fr); }
-    }
-    @media (min-width: 1200px) {
-      .tours-shelf { grid-template-columns: repeat(4, 1fr); }
-    }
-    @media (max-width: 639px) {
-      .tours-shelf {
-        display: flex;
-        overflow-x: auto;
-        scroll-snap-type: x mandatory;
-        gap: var(--space-4);
-        padding-bottom: var(--space-2);
-        scrollbar-width: none;
-        -webkit-overflow-scrolling: touch;
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TravelAgency",
+        "@id": "https://www.exploringlanka.com/#organization",
+        "name": "ExploringLanka",
+        "url": "https://www.exploringlanka.com/",
+        "logo": "https://www.exploringlanka.com/assets/images/apple-touch-icon.png",
+        "image": "https://www.exploringlanka.com/assets/images/cinema/sigiriya-cinema.jpg",
+        "description": "Sri Lanka's premier private tour, wildlife safari, and airport transfer specialist crafting custom journeys across Sigiriya, Kandy, Ella, Yala, Mirissa, and Galle.",
+        "telephone": "+94-77-989-2268",
+        "email": "dhanushka8997@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "LK",
+          "addressRegion": "Western Province",
+          "addressLocality": "Colombo"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "Sri Lanka"
+        },
+        "sameAs": [
+          "https://instagram.com/exploringlanka",
+          "https://facebook.com/exploringlanka",
+          "https://tiktok.com/@exploringlanka",
+          "https://youtube.com/@exploringlanka"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.exploringlanka.com/#website",
+        "url": "https://www.exploringlanka.com/",
+        "name": "ExploringLanka",
+        "publisher": { "@id": "https://www.exploringlanka.com/#organization" },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://www.exploringlanka.com/tours?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://www.exploringlanka.com/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "When is the best time to visit Sri Lanka?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sri Lanka is a year-round destination thanks to two opposing monsoons. December to April is ideal for the south and west coasts (Galle, Mirissa, Yala) and the Cultural Triangle, while May to September offers sunny weather along the east coast (Trincomalee, Arugam Bay) and great elephant gatherings in Minneriya."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are all ExploringLanka tours 100% private?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Every ExploringLanka itinerary includes a dedicated air-conditioned vehicle and an English-speaking local chauffeur-guide exclusively for your group—no shared vans or rigid schedules."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you offer Bandaranaike International Airport (CMB) pickups?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We provide 24/7 private airport meet-and-greet transfers from Colombo Bandaranaike International Airport (CMB) directly to Negombo, Colombo, Sigiriya, Kandy, Galle, or any destination across Sri Lanka."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which safari park is best for spotting wild leopards in Sri Lanka?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yala National Park holds one of the highest densities of wild leopards in the world, especially during early-morning and golden-hour private 4x4 game drives. For large wild elephant herds, Udawalawe and Minneriya National Parks are unbeatable."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How quickly will I receive a custom tour itinerary?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Submit your dates and travel style via our website or WhatsApp and our Sri Lanka travel specialists will send a tailored, no-obligation itinerary within 24 hours."
+            }
+          }
+        ]
       }
-      .tours-shelf::-webkit-scrollbar { display: none; }
-      .tours-shelf .tour-card { flex: 0 0 280px; scroll-snap-align: start; }
-    }
-
-    .why-us { background: var(--deep-3); }
-    .why-us-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: var(--space-4);
-    }
-    @media (min-width: 768px) {
-      .why-us-grid { grid-template-columns: repeat(4, 1fr); }
-    }
-
-    .cta-banner {
-      position: relative;
-      overflow: hidden;
-      border-radius: var(--radius-xl);
-      background: linear-gradient(135deg, var(--jungle-dark) 0%, var(--deep-2) 60%, rgba(201,150,58,0.18) 100%);
-      border: 1px solid var(--gold-20);
-      padding: var(--space-12) var(--space-8);
-      text-align: center;
-    }
-    .cta-banner::before {
-      content: '';
-      position: absolute;
-      top: -50%;
-      right: -20%;
-      width: 60%;
-      height: 200%;
-      background: radial-gradient(ellipse, rgba(201,150,58,0.12) 0%, transparent 70%);
-      pointer-events: none;
-    }
-
-    .booking-step { display: none; }
-    .date-picker-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-4); }
-    .guest-counter { display: flex; align-items: center; gap: var(--space-4); }
-    .guest-counter__btn {
-      width: 44px; height: 44px; border-radius: var(--radius-full);
-      background: var(--deep-3); border: 1px solid var(--color-border);
-      color: var(--cream); font-size: var(--text-xl);
-      display: flex; align-items: center; justify-content: center;
-      cursor: pointer; transition: background var(--transition-fast), border-color var(--transition-fast);
-      -webkit-tap-highlight-color: transparent;
-    }
-    .guest-counter__btn:hover { background: var(--gold-10); border-color: var(--gold); }
-    .guest-counter__num {
-      font-family: var(--font-display); font-size: var(--text-2xl);
-      color: var(--cream); min-width: 40px; text-align: center;
-    }
-    .big-number {
-      font-family: var(--font-display);
-      font-size: clamp(3rem, 6vw, 5rem);
-      font-weight: 800; color: var(--gold); opacity: 0.12;
-      position: absolute; top: var(--space-4); right: var(--space-6);
-      line-height: 1; pointer-events: none; user-select: none;
-    }
-  </style>
+    ]
+  }
+  </script>
 </head>
 
-<body data-page="home">
-  <!-- Liquid Gold Scroll Progress Beam -->
-  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
-
-  <!-- Navbar Component Placeholder -->
+<body data-page="home" class="theme-editorial">
+  <div class="ed-scroll-progress" id="scroll-progress" aria-hidden="true"></div>
   <div id="navbar-placeholder"></div>
 
   <main id="main-content">
 
     <!-- ═══════════════════════════════════════════════════
-         2027 SPATIAL CINEMA HERO
+         1. FULL-BLEED CINEMA HERO
     ═══════════════════════════════════════════════════ -->
-    <section class="hero-2027" aria-label="Hero — ExploringLanka 2027">
-      <!-- Ambient Video & Poster Background -->
-      <div class="hero-2027__media" aria-hidden="true">
-        <img id="hero-poster-bg" class="hero-2027__poster-bg" src="assets/images/cinema/sigiriya-cinema.jpg" alt="Sigiriya Rock Fortress sunrise in Sri Lanka">
-        <video id="hero-video" class="hero-2027__video" autoplay muted loop playsinline preload="auto" poster="assets/images/cinema/sigiriya-cinema.jpg">
+    <section class="ed-hero" aria-label="ExploringLanka — Private Sri Lanka Journeys">
+      <div class="ed-hero__media" aria-hidden="true">
+        <img class="ed-hero__poster" src="assets/images/cinema/sigiriya-cinema.webp" alt="Sigiriya sunrise over misty Sri Lanka jungle">
+        <video class="ed-hero__video" id="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/images/cinema/sigiriya-cinema.webp">
           <source src="assets/videos/hero-reel.mp4" type="video/mp4">
         </video>
       </div>
+      <div class="ed-hero__scrim" aria-hidden="true"></div>
 
-      <div class="hero-2027__aurora" aria-hidden="true"></div>
-      <div class="hero-2027__vignette" aria-hidden="true"></div>
-      <canvas id="hero-particles-canvas" aria-hidden="true"></canvas>
+      <div class="ed-container ed-hero__inner">
+        <h1 class="ed-hero__title">
+          The Art of<br><em>Sri Lanka</em>
+        </h1>
 
-      <div class="hero-2027__shell">
-        <!-- Center Editorial Statement -->
-        <div class="hero-2027__center">
-          <h1 class="hero-2027__title">
-            Sri <span class="hero-2027__title-shimmer">Lanka.</span>
-            <br>
-            Beyond <span class="hero-2027__title-shimmer">Ordinary.</span>
-          </h1>
+        <div class="ed-hero__actions">
+          <button type="button" class="ed-btn ed-btn--ivory" onclick="openBookingModal()">Begin Your Journey</button>
+          <a href="#featured-tours" class="ed-link-line">Explore Journeys ↓</a>
+        </div>
 
-          <div class="hero-2027__ctas">
-            <button class="btn btn--primary btn--lg btn--pill" data-magnetic onclick="openBookingModal()" aria-label="Plan your Sri Lanka trip now">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true">
-                <path d="M12 2L15 8.5L22 9.3L17 14L18.2 21L12 17.6L5.8 21L7 14L2 9.3L9 8.5L12 2Z"/>
-              </svg>
-              Plan My Trip
-            </button>
-            <a href="#island-3d" class="btn btn--ghost btn--lg btn--pill" data-magnetic aria-label="Explore Sri Lanka in 3D">
-              Explore 3D Island
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true">
-                <circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
-              </svg>
-            </a>
+        <div class="ed-hero__foot">
+          <span aria-hidden="true"></span>
+          <div class="ed-hero__scroll-line" aria-hidden="true"></div>
+          <span class="ed-hero__coords">7°57' N · 80°45' E</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════
+         2. MANIFESTO & ARCHITECTURAL SPREAD (WARM IVORY)
+    ═══════════════════════════════════════════════════ -->
+    <section class="ed-section ed-section--ivory" aria-labelledby="manifesto-heading">
+      <div class="ed-container">
+        <div class="ed-manifesto-grid">
+          <div class="ed-reveal">
+            <span class="ed-eyebrow">Our Philosophy</span>
+            <h2 class="ed-heading" id="manifesto-heading">
+              Crafted Slowly,<br><em>Deeply Local</em>
+            </h2>
+            <p class="ed-lead" style="margin-bottom: 28px;">
+              For over a decade, ExploringLanka has opened private doors across Ceylon—from mist-veiled tea bungalows and dawn leopard tracks to quiet monastery courtyards rarely seen by outsiders.
+            </p>
+            <a href="about.html" class="ed-link-line">Read Our Story →</a>
+          </div>
+
+          <div class="ed-manifesto-photos">
+            <div class="ed-img-reveal ed-manifesto-photo-main" data-parallax="0.06">
+              <img src="assets/images/cinema/boutique-villa.webp" alt="Geoffrey Bawa inspired cliffside villa overlooking misty Sri Lankan highlands" loading="lazy">
+            </div>
+            <div class="ed-img-reveal ed-manifesto-photo-sub" data-parallax="-0.08">
+              <img src="assets/images/cinema/sigiriya-cinema.webp" alt="Sigiriya Rock Fortress rising out of morning mist" loading="lazy">
+            </div>
           </div>
         </div>
 
-        <!-- Floating 3D Spatial Quick-Planner Glass Dock -->
-        <div class="spatial-dock" role="region" aria-label="Quick journey planner">
-          <div class="spatial-dock__field">
-            <label class="spatial-dock__label" for="dock-destination">Destination Route</label>
-            <select class="spatial-dock__select" id="dock-destination">
-              <option value="Sigiriya & Yala Safari Escape">Sigiriya &amp; Yala Safari</option>
-              <option value="Cultural Triangle Discovery">Cultural Triangle (Kandy &amp; Sigiriya)</option>
-              <option value="Ella Highlands & Train Journey">Ella Highlands &amp; Blue Train</option>
-              <option value="South Coast Beach Bliss">Mirissa &amp; Galle South Coast</option>
-              <option value="Grand Sri Lanka Odyssey">Grand Island Odyssey (10–14 Days)</option>
-            </select>
+        <div class="ed-figures ed-reveal">
+          <div>
+            <div class="ed-figure__num">2,400+</div>
+            <div class="ed-figure__label">Private Guests Hosted</div>
+          </div>
+          <div>
+            <div class="ed-figure__num">12 Years</div>
+            <div class="ed-figure__label">Ceylon Craftsmanship</div>
+          </div>
+          <div>
+            <div class="ed-figure__num">100%</div>
+            <div class="ed-figure__label">Tailored &amp; Private</div>
+          </div>
+          <div>
+            <div class="ed-figure__num">24 Hours</div>
+            <div class="ed-figure__label">Bespoke Itinerary Turnaround</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════
+         3. CURATED JOURNEYS LOOKBOOK (OBSIDIAN)
+    ═══════════════════════════════════════════════════ -->
+    <section class="ed-section ed-section--obsidian" id="featured-tours" aria-labelledby="tours-heading">
+      <div class="ed-container">
+        <div class="ed-section-head ed-reveal">
+          <div>
+            <span class="ed-eyebrow">Curated Collection</span>
+            <h2 class="ed-heading" id="tours-heading" style="margin-bottom:0;">
+              Signature <em>Journeys</em>
+            </h2>
+          </div>
+          <a href="tours.html" class="ed-link-line">View All Itineraries →</a>
+        </div>
+
+        <div class="ed-lookbook-grid">
+          <!-- Journey I -->
+          <article class="ed-journey ed-reveal" data-tour-id="sigiriya-yala-3d">
+            <div class="ed-journey__frame">
+              <img src="assets/images/cinema/yala-cinema.webp" alt="Yala National Park wild leopard at golden hour" loading="lazy">
+              <span class="ed-journey__num">I</span>
+              <button class="tour-card__wishlist" aria-label="Save Sigiriya &amp; Yala Safari Escape">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                </svg>
+              </button>
+            </div>
+            <span class="ed-journey__meta">3 Days · Safari &amp; Ancient Citadel · 2–8 Private</span>
+            <h3 class="ed-journey__title">Sigiriya &amp; Yala Safari Escape</h3>
+            <p class="ed-journey__desc">Ascend the fifth-century Lion Rock at dawn, then track wild leopards across Yala’s golden savannahs with a private naturalist.</p>
+            <div class="ed-journey__actions">
+              <a href="tour-details.html" class="ed-link-line">View Itinerary →</a>
+              <button type="button" class="ed-btn ed-btn--hairline-light" style="padding:10px 20px;min-height:40px;" data-open-booking="Sigiriya & Yala Safari Escape">Inquire</button>
+            </div>
+          </article>
+
+          <!-- Journey II -->
+          <article class="ed-journey ed-reveal ed-delay-1" data-tour-id="cultural-triangle">
+            <div class="ed-journey__frame">
+              <img src="assets/images/cinema/sigiriya-cinema.webp" alt="Sigiriya Lion Rock and Cultural Triangle" loading="lazy">
+              <span class="ed-journey__num">II</span>
+              <button class="tour-card__wishlist" aria-label="Save Cultural Triangle Discovery">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                </svg>
+              </button>
+            </div>
+            <span class="ed-journey__meta">5 Days · UNESCO Heritage · 2–6 Private</span>
+            <h3 class="ed-journey__title">Cultural Triangle Discovery</h3>
+            <p class="ed-journey__desc">Journey across 2,500 years of sacred kingdoms—Sigiriya, Dambulla’s gilded caves, Polonnaruwa ruins, and royal Kandy.</p>
+            <div class="ed-journey__actions">
+              <a href="tour-cultural-triangle.html" class="ed-link-line">View Itinerary →</a>
+              <button type="button" class="ed-btn ed-btn--hairline-light" style="padding:10px 20px;min-height:40px;" data-open-booking="Cultural Triangle Discovery">Inquire</button>
+            </div>
+          </article>
+
+          <!-- Journey III -->
+          <article class="ed-journey ed-reveal" data-tour-id="ella-train-tea">
+            <div class="ed-journey__frame">
+              <img src="assets/images/cinema/ella-cinema.webp" alt="Ella Nine Arch Bridge blue train in misty highlands" loading="lazy">
+              <span class="ed-journey__num">III</span>
+              <button class="tour-card__wishlist" aria-label="Save Ella Highlands &amp; Train Journey">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                </svg>
+              </button>
+            </div>
+            <span class="ed-journey__meta">4 Days · Highlands &amp; Scenic Rail · 2–4 Private</span>
+            <h3 class="ed-journey__title">Ella Highlands &amp; Train Journey</h3>
+            <p class="ed-journey__desc">Board the iconic mountain train gliding above emerald Ceylon tea ridges, cloud waterfalls, and the stone arches of Ella.</p>
+            <div class="ed-journey__actions">
+              <a href="tour-ella-train.html" class="ed-link-line">View Itinerary →</a>
+              <button type="button" class="ed-btn ed-btn--hairline-light" style="padding:10px 20px;min-height:40px;" data-open-booking="Ella Highlands & Train Journey">Inquire</button>
+            </div>
+          </article>
+
+          <!-- Journey IV -->
+          <article class="ed-journey ed-reveal ed-delay-1" data-tour-id="south-coast-beach">
+            <div class="ed-journey__frame">
+              <img src="assets/images/cinema/mirissa-cinema.webp" alt="Mirissa Coconut Tree Hill and Indian Ocean sunset" loading="lazy">
+              <span class="ed-journey__num">IV</span>
+              <button class="tour-card__wishlist" aria-label="Save South Coast Beach Bliss">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                </svg>
+              </button>
+            </div>
+            <span class="ed-journey__meta">3 Days · Coast &amp; Whales · 2–10 Private</span>
+            <h3 class="ed-journey__title">South Coast Beach Bliss</h3>
+            <p class="ed-journey__desc">Wander sixteenth-century ramparts in Galle Fort, witness blue whales off Mirissa, and unwind beside turquoise palm bays.</p>
+            <div class="ed-journey__actions">
+              <a href="tour-south-coast.html" class="ed-link-line">View Itinerary →</a>
+              <button type="button" class="ed-btn ed-btn--hairline-light" style="padding:10px 20px;min-height:40px;" data-open-booking="South Coast Beach Bliss">Inquire</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════
+         4. SIX REALMS OF CEYLON — EDITORIAL ATLAS (WARM IVORY)
+    ═══════════════════════════════════════════════════ -->
+    <section class="ed-section ed-section--ivory" id="destinations" aria-labelledby="atlas-heading">
+      <div class="ed-container">
+        <div class="ed-section-head ed-reveal">
+          <div>
+            <span class="ed-eyebrow">Editorial Atlas</span>
+            <h2 class="ed-heading" id="atlas-heading" style="margin-bottom:0;">
+              Six Realms of <em>Ceylon</em>
+            </h2>
+          </div>
+          <p class="ed-lead" style="max-width: 40ch;">
+            Select a region to explore its atmosphere, coordinates, film reel, and private route.
+          </p>
+        </div>
+
+        <div class="ed-atlas-grid">
+          <div class="ed-atlas-list" role="tablist" aria-label="Sri Lanka realms">
+            <button type="button" class="ed-atlas-row is-active" data-realm="sigiriya" role="tab">
+              <span class="ed-atlas-row__left">
+                <span class="ed-atlas-row__num">01</span>
+                <span class="ed-atlas-row__name">Sigiriya</span>
+              </span>
+              <span class="ed-atlas-row__region">Cultural North</span>
+            </button>
+            <button type="button" class="ed-atlas-row" data-realm="kandy" role="tab">
+              <span class="ed-atlas-row__left">
+                <span class="ed-atlas-row__num">02</span>
+                <span class="ed-atlas-row__name">Kandy</span>
+              </span>
+              <span class="ed-atlas-row__region">Sacred Highlands</span>
+            </button>
+            <button type="button" class="ed-atlas-row" data-realm="ella" role="tab">
+              <span class="ed-atlas-row__left">
+                <span class="ed-atlas-row__num">03</span>
+                <span class="ed-atlas-row__name">Ella</span>
+              </span>
+              <span class="ed-atlas-row__region">Tea Country</span>
+            </button>
+            <button type="button" class="ed-atlas-row" data-realm="yala" role="tab">
+              <span class="ed-atlas-row__left">
+                <span class="ed-atlas-row__num">04</span>
+                <span class="ed-atlas-row__name">Yala</span>
+              </span>
+              <span class="ed-atlas-row__region">Wild Savannah</span>
+            </button>
+            <button type="button" class="ed-atlas-row" data-realm="mirissa" role="tab">
+              <span class="ed-atlas-row__left">
+                <span class="ed-atlas-row__num">05</span>
+                <span class="ed-atlas-row__name">Mirissa</span>
+              </span>
+              <span class="ed-atlas-row__region">Southern Bay</span>
+            </button>
+            <button type="button" class="ed-atlas-row" data-realm="galle" role="tab">
+              <span class="ed-atlas-row__left">
+                <span class="ed-atlas-row__num">06</span>
+                <span class="ed-atlas-row__name">Galle Fort</span>
+              </span>
+              <span class="ed-atlas-row__region">Colonial Coast</span>
+            </button>
           </div>
 
-          <div class="spatial-dock__field">
-            <label class="spatial-dock__label" for="dock-style">Travel Style</label>
-            <select class="spatial-dock__select" id="dock-style">
-              <option value="Private Luxury">Private Luxury</option>
-              <option value="Wildlife & Safari">Wildlife &amp; Safari</option>
-              <option value="Cultural & Heritage">Cultural &amp; Heritage</option>
-              <option value="Scenic Highlands">Scenic Highlands</option>
-              <option value="Coastal & Whales">Coastal &amp; Whales</option>
-            </select>
-          </div>
-
-          <div class="spatial-dock__guests">
+          <div class="ed-atlas-stage ed-reveal">
+            <div class="ed-atlas-frame">
+              <img id="atlas-img" src="assets/images/cinema/sigiriya-cinema.webp" alt="Sigiriya Lion Rock">
+              <span class="ed-atlas-gps" id="atlas-gps">7.9570° N · 80.7603° E</span>
+            </div>
             <div>
-              <div class="spatial-dock__label">Travelers</div>
-              <div style="font-size:0.9rem;font-weight:600;color:var(--cream);">
-                <span id="dock-guests-count">2</span> Guests
+              <div class="ed-atlas-info__meta" id="atlas-meta">349m Monolith · 3.5 hrs from Colombo</div>
+              <h3 class="ed-atlas-info__title" id="atlas-title">Sigiriya Lion Rock</h3>
+              <p class="ed-atlas-info__desc" id="atlas-desc">
+                Ascend King Kashyapa’s fifth-century sky citadel at first light, passing symmetrical royal water gardens and ancient frescoes while jungle mist clears below.
+              </p>
+              <div class="ed-atlas-actions">
+                <button type="button" class="ed-btn ed-btn--dark" id="atlas-book" data-open-booking="Cultural Triangle Discovery">Inquire This Route</button>
+                <button type="button" class="ed-btn ed-btn--hairline-dark" id="atlas-watch">Watch Film</button>
+                <a href="tour-cultural-triangle.html" class="ed-link-line" id="atlas-explore">Explore →</a>
               </div>
             </div>
-            <div class="dock-stepper">
-              <button type="button" class="dock-step-btn" id="dock-guests-minus" aria-label="Decrease guests">−</button>
-              <button type="button" class="dock-step-btn" id="dock-guests-plus" aria-label="Increase guests">+</button>
-            </div>
           </div>
+        </div>
+      </div>
+    </section>
 
-          <button type="button" class="btn dock-cta" id="dock-plan-btn" data-magnetic>
-            Craft My Journey →
+    <!-- ═══════════════════════════════════════════════════
+         5. SRI LANKA IN MOTION — FILM THEATER (OBSIDIAN)
+    ═══════════════════════════════════════════════════ -->
+    <section class="ed-section ed-section--obsidian" id="cinema-reels" aria-labelledby="cinema-heading">
+      <div class="ed-container">
+        <div class="ed-section-head ed-reveal">
+          <div>
+            <span class="ed-eyebrow">Moving Portraits</span>
+            <h2 class="ed-heading" id="cinema-heading" style="margin-bottom:0;">
+              Sri Lanka <em>in Motion</em>
+            </h2>
+          </div>
+          <p class="ed-lead" style="max-width: 38ch;">
+            Select a chapter below or click the screen to open the full cinema theater.
+          </p>
+        </div>
+
+        <div class="ed-theater ed-reveal" id="ed-theater" role="button" tabindex="0" aria-label="Open full-screen Sri Lanka cinema theater">
+          <video id="ed-theater-video" src="assets/videos/sigiriya-film.mp4" poster="assets/images/cinema/sigiriya-cinema.webp" autoplay muted loop playsinline preload="none"></video>
+          <div class="ed-theater__scrim" aria-hidden="true"></div>
+          <div class="ed-theater__play" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><polygon points="7 4 20 12 7 20 7 4"/></svg>
+          </div>
+          <div class="ed-theater__caption">
+            <h3 id="ed-theater-title">Sigiriya Dawn Flight</h3>
+            <p id="ed-theater-sub">7.9570° N · Ancient Sky Citadel</p>
+          </div>
+        </div>
+
+        <div class="ed-chapters" role="tablist" aria-label="Select cinema chapter">
+          <button type="button" class="ed-chapter-btn is-active" role="tab"
+            data-video="assets/videos/sigiriya-film.mp4"
+            data-poster="assets/images/cinema/sigiriya-cinema.webp"
+            data-title="Sigiriya Dawn Flight"
+            data-sub="7.9570° N · Ancient Sky Citadel"
+            data-tour="Cultural Triangle Discovery">
+            <span>Chapter I</span>
+            <strong>Sigiriya Dawn</strong>
+          </button>
+          <button type="button" class="ed-chapter-btn" role="tab"
+            data-video="assets/videos/ella-film.mp4"
+            data-poster="assets/images/cinema/ella-cinema.webp"
+            data-title="Ella Highland Express"
+            data-sub="6.8667° N · Nine Arch Cloud Viaduct"
+            data-tour="Ella Highlands & Train Journey">
+            <span>Chapter II</span>
+            <strong>Ella Express</strong>
+          </button>
+          <button type="button" class="ed-chapter-btn" role="tab"
+            data-video="assets/videos/yala-film.mp4"
+            data-poster="assets/images/cinema/yala-cinema.webp"
+            data-title="Yala Wild Sanctuary"
+            data-sub="6.3728° N · Golden Hour Leopard Realm"
+            data-tour="Sigiriya & Yala Safari Escape">
+            <span>Chapter III</span>
+            <strong>Yala Leopard</strong>
+          </button>
+          <button type="button" class="ed-chapter-btn" role="tab"
+            data-video="assets/videos/mirissa-film.mp4"
+            data-poster="assets/images/cinema/mirissa-cinema.webp"
+            data-title="Mirissa Sunset Coast"
+            data-sub="5.9483° N · Indian Ocean Crescent Bay"
+            data-tour="South Coast Beach Bliss">
+            <span>Chapter IV</span>
+            <strong>Mirissa Coast</strong>
           </button>
         </div>
       </div>
     </section>
 
     <!-- ═══════════════════════════════════════════════════
-         SPATIAL TRUST TELEMETRY RIBBON
+         6. BESPOKE CONCIERGE & PRIVATE FLEET (WARM IVORY)
     ═══════════════════════════════════════════════════ -->
-    <section class="trust-ribbon" aria-label="ExploringLanka guarantees">
-      <div class="container">
-        <div class="trust-ribbon__grid">
-          <div class="trust-ribbon__item">
-            <span class="trust-ribbon__icon" aria-hidden="true">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
-            </span>
-            <span>SLTDA Licensed &amp; Insured</span>
-          </div>
-          <div class="trust-ribbon__item">
-            <span class="trust-ribbon__icon" aria-hidden="true">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-            </span>
-            <span>98% Five-Star Guest Reviews</span>
-          </div>
-          <div class="trust-ribbon__item">
-            <span class="trust-ribbon__icon" aria-hidden="true">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13" rx="2"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
-            </span>
-            <span>100% Private Chauffeur-Guides</span>
-          </div>
-          <div class="trust-ribbon__item">
-            <span class="trust-ribbon__icon" aria-hidden="true">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-            </span>
-            <span>Custom Quotes Within 24h</span>
-          </div>
-          <div class="trust-ribbon__item">
-            <span class="trust-ribbon__icon" aria-hidden="true">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-            </span>
-            <span>24/7 WhatsApp Concierge</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══════════════════════════════════════════════════
-         INTERACTIVE 3D SRI LANKA SPATIAL ISLAND EXPLORER
-    ═══════════════════════════════════════════════════ -->
-    <section class="section island-3d-section" id="island-3d" aria-labelledby="island-3d-heading">
-      <div class="container">
-        <div class="section-header">
-          <p class="section-label reveal">Interactive 3D Island</p>
-          <h2 class="section-title reveal reveal-delay-1" id="island-3d-heading">
-            Explore Sri Lanka<br>
-            <em style="color:var(--gold); font-style:italic;">In Three Dimensions</em>
-          </h2>
-          <p class="section-subtitle reveal reveal-delay-2">
-            Hover or click any beacon across our sculpted 3D island map to preview real coordinates, travel times, film reels, and bespoke routes.
-          </p>
-        </div>
-
-        <div class="island-3d-layout">
-          <!-- Left: 3D Perspective Map Stage -->
-          <div class="island-3d-stage" id="island-3d-stage">
-            <div class="island-3d-board" id="island-3d-board">
-              <div class="island-3d-grid-bg" aria-hidden="true"></div>
-
-              <div class="island-3d-hud">
-                <span>3D Spatial Topography · Sri Lanka</span>
-                <span style="color:var(--gold-light);">7° N · 80° E</span>
-              </div>
-
-              <div class="island-3d-map-wrap">
-                <!-- Extruded Shadow Layer -->
-                <svg class="island-svg-layer island-svg-shadow" viewBox="0 0 400 440" aria-hidden="true">
-                  <path d="M168 38 C184 36 197 56 206 78 C228 104 252 135 270 175 C288 218 296 266 286 312 C275 352 246 382 212 394 C180 404 148 398 128 378 C108 356 105 318 108 278 C110 238 112 195 124 152 C132 115 138 72 152 48 Z" fill="#000"/>
-                </svg>
-
-                <!-- Sculpted Island Base SVG -->
-                <svg class="island-svg-layer island-svg-base" viewBox="0 0 400 440" aria-hidden="true">
-                  <defs>
-                    <linearGradient id="islandFill" x1="0%" y1="0%" x2="100%" y2="100%">
-                      <stop offset="0%" stop-color="#223B4E"/>
-                      <stop offset="50%" stop-color="#1A332A"/>
-                      <stop offset="100%" stop-color="#132638"/>
-                    </linearGradient>
-                    <linearGradient id="islandStroke" x1="0%" y1="0%" x2="100%" y2="100%">
-                      <stop offset="0%" stop-color="#E8B85C"/>
-                      <stop offset="100%" stop-color="#C9963A" stop-opacity="0.4"/>
-                    </linearGradient>
-                  </defs>
-                  <path d="M168 38 C184 36 197 56 206 78 C228 104 252 135 270 175 C288 218 296 266 286 312 C275 352 246 382 212 394 C180 404 148 398 128 378 C108 356 105 318 108 278 C110 238 112 195 124 152 C132 115 138 72 152 48 Z"
-                    fill="url(#islandFill)" stroke="url(#islandStroke)" stroke-width="2.2"/>
-                  <!-- Elevation Contours -->
-                  <path d="M166 130 C205 145 245 190 250 250 C254 300 220 342 178 345 C144 347 132 300 135 248 C138 196 144 146 166 130 Z"
-                    fill="rgba(201,150,58,0.06)" stroke="rgba(201,150,58,0.22)" stroke-width="1"/>
-                  <path d="M180 185 C208 195 228 228 225 268 C222 300 198 318 176 314 C156 310 152 276 156 242 C160 212 166 188 180 185 Z"
-                    fill="rgba(201,150,58,0.09)" stroke="rgba(232,184,92,0.32)" stroke-width="1"/>
-                </svg>
-
-                <!-- Glowing Golden Route Circuit -->
-                <svg class="island-svg-layer island-svg-routes" viewBox="0 0 400 440" aria-hidden="true">
-                  <path class="route-path"
-                    d="M204 158 Q190 198 184 233 Q205 266 228 295 Q260 318 288 339 Q240 375 188 391 Q162 385 144 378"
-                    fill="none" stroke="#E8B85C" stroke-width="2.2" stroke-linecap="round" opacity="0.82"/>
-                </svg>
-
-                <!-- 6 Interactive 3D Destination Pins -->
-                <button type="button" class="island-pin is-active" data-spot="sigiriya" style="left: 51%; top: 36%;" aria-label="Inspect Sigiriya">
-                  <span class="island-pin__pulse" aria-hidden="true"></span>
-                  <span class="island-pin__label">Sigiriya</span>
-                  <div class="island-pin__dot"></div>
-                </button>
-
-                <button type="button" class="island-pin" data-spot="kandy" style="left: 46%; top: 53%;" aria-label="Inspect Kandy">
-                  <span class="island-pin__pulse" aria-hidden="true"></span>
-                  <span class="island-pin__label">Kandy</span>
-                  <div class="island-pin__dot"></div>
-                </button>
-
-                <button type="button" class="island-pin" data-spot="ella" style="left: 57%; top: 67%;" aria-label="Inspect Ella">
-                  <span class="island-pin__pulse" aria-hidden="true"></span>
-                  <span class="island-pin__label">Ella</span>
-                  <div class="island-pin__dot"></div>
-                </button>
-
-                <button type="button" class="island-pin" data-spot="yala" style="left: 72%; top: 77%;" aria-label="Inspect Yala Safari">
-                  <span class="island-pin__pulse" aria-hidden="true"></span>
-                  <span class="island-pin__label">Yala Safari</span>
-                  <div class="island-pin__dot"></div>
-                </button>
-
-                <button type="button" class="island-pin" data-spot="mirissa" style="left: 47%; top: 89%;" aria-label="Inspect Mirissa">
-                  <span class="island-pin__pulse" aria-hidden="true"></span>
-                  <span class="island-pin__label">Mirissa</span>
-                  <div class="island-pin__dot"></div>
-                </button>
-
-                <button type="button" class="island-pin" data-spot="galle" style="left: 36%; top: 86%;" aria-label="Inspect Galle Fort">
-                  <span class="island-pin__pulse" aria-hidden="true"></span>
-                  <span class="island-pin__label">Galle Fort</span>
-                  <div class="island-pin__dot"></div>
-                </button>
-              </div>
-            </div>
-
-            <div class="island-3d-controls">
-              <span>Move cursor to tilt in 3D · Click any pin</span>
-              <button type="button" class="island-orbit-btn" id="island-orbit-toggle">Auto-Orbit: On</button>
-            </div>
+    <section class="ed-section ed-section--ivory" id="why-us" aria-labelledby="concierge-heading">
+      <div class="ed-container">
+        <div class="ed-split">
+          <div class="ed-img-reveal ed-split__img" data-parallax="0.05">
+            <img src="assets/images/cinema/galle-twilight.webp" alt="Galle Fort stone ramparts and lighthouse at golden sunset" loading="lazy">
           </div>
 
-          <!-- Right: Live Destination Glass Inspector -->
-          <div class="island-inspector reveal" id="island-inspector">
-            <div class="island-inspector__media">
-              <img id="inspector-img" src="assets/images/cinema/sigiriya-cinema.jpg" alt="Sigiriya Lion Rock">
-              <span class="island-inspector__gps" id="inspector-gps">7.9570° N · 80.7603° E</span>
-            </div>
-
-            <div class="island-inspector__body">
-              <div class="island-inspector__tabs" role="tablist" aria-label="Quick destination selector">
-                <button type="button" class="inspector-tab is-active" data-spot="sigiriya">Sigiriya</button>
-                <button type="button" class="inspector-tab" data-spot="kandy">Kandy</button>
-                <button type="button" class="inspector-tab" data-spot="ella">Ella</button>
-                <button type="button" class="inspector-tab" data-spot="yala">Yala</button>
-                <button type="button" class="inspector-tab" data-spot="mirissa">Mirissa</button>
-                <button type="button" class="inspector-tab" data-spot="galle">Galle</button>
-              </div>
-
-              <div class="island-inspector__meta">
-                <span class="inspector-chip" id="inspector-elev">349m Monolith</span>
-                <span class="inspector-chip" id="inspector-drive">3.5 hrs from Colombo</span>
-              </div>
-
-              <h3 class="island-inspector__title" id="inspector-title">Sigiriya Lion Rock</h3>
-              <p class="island-inspector__desc" id="inspector-desc">
-                Rise above emerald mist at dawn onto King Kashyapa’s 5th-century sky citadel, water gardens, and ancient fresco galleries.
-              </p>
-
-              <div class="island-inspector__meta" id="inspector-tags" style="margin-bottom: var(--space-5);">
-                <span class="inspector-chip">UNESCO Heritage</span>
-                <span class="inspector-chip">Sunrise Ascent</span>
-                <span class="inspector-chip">Private Naturalist</span>
-              </div>
-
-              <div class="island-inspector__actions">
-                <button type="button" class="btn btn--primary btn--sm" id="inspector-book" data-open-booking="Cultural Triangle Discovery">
-                  Book This Route
-                </button>
-                <button type="button" class="btn btn--secondary btn--sm" id="inspector-watch">
-                  Watch Film Reel
-                </button>
-                <a href="tour-cultural-triangle.html" class="btn btn--ghost btn--sm" id="inspector-explore">
-                  Details →
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══════════════════════════════════════════════════
-         SRI LANKA IN MOTION — 4K CINEMA FILM REELS
-    ═══════════════════════════════════════════════════ -->
-    <section class="section cinema-section" id="cinema-reels" aria-labelledby="cinema-heading">
-      <div class="container">
-        <div class="section-header">
-          <p class="section-label reveal">Sri Lanka in Motion</p>
-          <h2 class="section-title reveal reveal-delay-1" id="cinema-heading">
-            Cinematic <em style="color:var(--gold); font-style:italic;">Island Reels</em>
-          </h2>
-          <p class="section-subtitle reveal reveal-delay-2">
-            Hover to preview live motion or open any reel in full-screen theater mode before you set foot on the island.
-          </p>
-        </div>
-
-        <div class="cinema-grid reveal">
-          <!-- Reel 1: Sigiriya -->
-          <article class="cinema-card tilt-3d" data-tilt-3d data-tilt-max="6"
-            data-video="assets/videos/sigiriya-film.mp4"
-            data-poster="assets/images/cinema/sigiriya-cinema.jpg"
-            data-title="Sigiriya — Sky Citadel at Sunrise"
-            data-gps="7.9570° N · 80.7603° E"
-            data-desc="Golden morning light piercing misty royal water gardens and the 5th-century Lion Rock monolith."
-            data-tour="Cultural Triangle Discovery"
-            tabindex="0" role="button" aria-label="Play Sigiriya cinema film">
-            <video src="assets/videos/sigiriya-film.mp4" poster="assets/images/cinema/sigiriya-cinema.jpg" muted loop playsinline preload="metadata"></video>
-            <div class="cinema-card__overlay"></div>
-            <div class="cinema-card__top">
-              <span class="cinema-pill">● Cinema Reel</span>
-              <span class="cinema-pill">7.95° N · Sigiriya</span>
-            </div>
-            <div class="cinema-play" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><polygon points="7 4 20 12 7 20 7 4"/></svg>
-            </div>
-            <div class="cinema-card__bottom">
-              <h3 class="cinema-card__title">Sigiriya Dawn Flight</h3>
-              <p class="cinema-card__sub">Ancient 5th-century fortress above emerald jungle mist</p>
-            </div>
-          </article>
-
-          <!-- Reel 2: Ella -->
-          <article class="cinema-card tilt-3d" data-tilt-3d data-tilt-max="6"
-            data-video="assets/videos/ella-film.mp4"
-            data-poster="assets/images/cinema/ella-cinema.jpg"
-            data-title="Ella — Nine Arch Cloud Viaduct"
-            data-gps="6.8667° N · 81.0466° E"
-            data-desc="The iconic blue highland train gliding across stone arches framed by velvet Ceylon tea ridges."
-            data-tour="Ella Highlands & Train Journey"
-            tabindex="0" role="button" aria-label="Play Ella cinema film">
-            <video src="assets/videos/ella-film.mp4" poster="assets/images/cinema/ella-cinema.jpg" muted loop playsinline preload="metadata"></video>
-            <div class="cinema-card__overlay"></div>
-            <div class="cinema-card__top">
-              <span class="cinema-pill">● Cinema Reel</span>
-              <span class="cinema-pill">6.86° N · Ella</span>
-            </div>
-            <div class="cinema-play" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><polygon points="7 4 20 12 7 20 7 4"/></svg>
-            </div>
-            <div class="cinema-card__bottom">
-              <h3 class="cinema-card__title">Ella Highland Express</h3>
-              <p class="cinema-card__sub">World’s most scenic rail voyage through misty tea estates</p>
-            </div>
-          </article>
-
-          <!-- Reel 3: Yala -->
-          <article class="cinema-card tilt-3d" data-tilt-3d data-tilt-max="6"
-            data-video="assets/videos/yala-film.mp4"
-            data-poster="assets/images/cinema/yala-cinema.jpg"
-            data-title="Yala — Golden Hour Leopard Realm"
-            data-gps="6.3728° N · 81.5169° E"
-            data-desc="Private 4×4 naturalist drives tracking wild Sri Lankan leopards and tuskers across golden savannah."
-            data-tour="Sigiriya & Yala Safari Escape"
-            tabindex="0" role="button" aria-label="Play Yala safari cinema film">
-            <video src="assets/videos/yala-film.mp4" poster="assets/images/cinema/yala-cinema.jpg" muted loop playsinline preload="metadata"></video>
-            <div class="cinema-card__overlay"></div>
-            <div class="cinema-card__top">
-              <span class="cinema-pill">● Cinema Reel</span>
-              <span class="cinema-pill">6.37° N · Yala</span>
-            </div>
-            <div class="cinema-play" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><polygon points="7 4 20 12 7 20 7 4"/></svg>
-            </div>
-            <div class="cinema-card__bottom">
-              <h3 class="cinema-card__title">Yala Wild Sanctuary</h3>
-              <p class="cinema-card__sub">Highest wild leopard density on Earth at golden hour</p>
-            </div>
-          </article>
-
-          <!-- Reel 4: Mirissa -->
-          <article class="cinema-card tilt-3d" data-tilt-3d data-tilt-max="6"
-            data-video="assets/videos/mirissa-film.mp4"
-            data-poster="assets/images/cinema/mirissa-cinema.jpg"
-            data-title="Mirissa — Indian Ocean Twilight"
-            data-gps="5.9483° N · 80.4716° E"
-            data-desc="Palm-crowned headlands, private whale-watching catamarans, and glowing southern sunsets."
-            data-tour="South Coast Beach Bliss"
-            tabindex="0" role="button" aria-label="Play Mirissa coast cinema film">
-            <video src="assets/videos/mirissa-film.mp4" poster="assets/images/cinema/mirissa-cinema.jpg" muted loop playsinline preload="metadata"></video>
-            <div class="cinema-card__overlay"></div>
-            <div class="cinema-card__top">
-              <span class="cinema-pill">● Cinema Reel</span>
-              <span class="cinema-pill">5.94° N · Mirissa</span>
-            </div>
-            <div class="cinema-play" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><polygon points="7 4 20 12 7 20 7 4"/></svg>
-            </div>
-            <div class="cinema-card__bottom">
-              <h3 class="cinema-card__title">Mirissa Sunset Coast</h3>
-              <p class="cinema-card__sub">Coconut Tree Hill &amp; Indian Ocean blue whale horizon</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══════════════════════════════════════════════════
-         FEATURED TOURS (3D Spatial Cards)
-    ═══════════════════════════════════════════════════ -->
-    <section class="section" id="featured-tours" aria-labelledby="tours-heading" style="background: var(--deep-2);">
-      <div class="container">
-        <div class="section-header">
-          <p class="section-label reveal">Featured Tours</p>
-          <h2 class="section-title reveal reveal-delay-1" id="tours-heading">
-            Our Most Loved<br>
-            <em style="color:var(--gold); font-style:italic;">Experiences</em>
-          </h2>
-          <p class="section-subtitle reveal reveal-delay-2">
-            Hand-picked by our travel experts. Every tour is private, flexible, and designed around your pace.
-          </p>
-        </div>
-
-        <div class="tours-shelf reveal">
-          <!-- Tour Card 1 -->
-          <article class="tour-card tilt-3d" data-tilt-3d data-tilt-max="6" data-tour-id="sigiriya-yala-3d" data-category="safari,cultural">
-            <div class="tour-card__image">
-              <img src="assets/images/cinema/yala-cinema.jpg" alt="Sigiriya & Yala 3-Day Tour" width="400" height="300" loading="lazy">
-              <span class="tour-card__badge">Bestseller</span>
-              <button class="tour-card__wishlist" aria-label="Add Sigiriya & Yala tour to wishlist">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
-                </svg>
-              </button>
-            </div>
-            <div class="tour-card__body">
-              <h3 class="tour-card__title">Sigiriya &amp; Yala Safari Escape</h3>
-              <div class="tour-card__chips">
-                <span class="chip">3 Days</span>
-                <span class="chip">2–8 Guests</span>
-                <span class="chip chip--jungle">Safari</span>
-              </div>
-              <p class="tour-card__desc">
-                Climb the ancient Lion Rock, then track leopards through Yala's golden savannah.
-              </p>
-              <div class="tour-card__footer">
-                <a href="tour-details.html" class="btn btn--primary btn--sm">View Tour</a>
-                <button class="btn btn--ghost btn--sm btn--icon" data-open-booking="Sigiriya & Yala Safari Escape" aria-label="Quick book this tour">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
-                    <rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
-                  </svg>
-                </button>
-              </div>
-            </div>
-          </article>
-
-          <!-- Tour Card 2 -->
-          <article class="tour-card tilt-3d" data-tilt-3d data-tilt-max="6" data-tour-id="cultural-triangle" data-category="cultural">
-            <div class="tour-card__image">
-              <img src="assets/images/cinema/sigiriya-cinema.jpg" alt="Cultural Triangle Tour" width="400" height="300" loading="lazy">
-              <span class="tour-card__badge badge--jungle">Cultural</span>
-              <button class="tour-card__wishlist" aria-label="Add Cultural Triangle to wishlist">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
-                </svg>
-              </button>
-            </div>
-            <div class="tour-card__body">
-              <h3 class="tour-card__title">Cultural Triangle Discovery</h3>
-              <div class="tour-card__chips">
-                <span class="chip">5 Days</span>
-                <span class="chip">2–6 Guests</span>
-                <span class="chip chip--gold">Historical</span>
-              </div>
-              <p class="tour-card__desc">
-                Sigiriya, Dambulla Cave Temple, Polonnaruwa — walk through 2,500 years of civilization.
-              </p>
-              <div class="tour-card__footer">
-                <a href="tour-cultural-triangle.html" class="btn btn--primary btn--sm">View Tour</a>
-                <button class="btn btn--ghost btn--sm btn--icon" data-open-booking="Cultural Triangle Discovery" aria-label="Quick book this tour">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
-                    <rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
-                  </svg>
-                </button>
-              </div>
-            </div>
-          </article>
-
-          <!-- Tour Card 3 -->
-          <article class="tour-card tilt-3d" data-tilt-3d data-tilt-max="6" data-tour-id="ella-train-tea" data-category="adventure,scenic">
-            <div class="tour-card__image">
-              <img src="assets/images/cinema/ella-cinema.jpg" alt="Ella Highlands Train Journey" width="400" height="300" loading="lazy">
-              <span class="tour-card__badge" style="background:var(--terracotta); color:white;">Adventure</span>
-              <button class="tour-card__wishlist" aria-label="Add Ella Highlands to wishlist">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
-                </svg>
-              </button>
-            </div>
-            <div class="tour-card__body">
-              <h3 class="tour-card__title">Ella Highlands &amp; Train Journey</h3>
-              <div class="tour-card__chips">
-                <span class="chip">4 Days</span>
-                <span class="chip">2–4 Guests</span>
-                <span class="chip chip--jungle">Scenic</span>
-              </div>
-              <p class="tour-card__desc">
-                The world's most scenic train ride through emerald tea estates and waterfalls.
-              </p>
-              <div class="tour-card__footer">
-                <a href="tour-ella-train.html" class="btn btn--primary btn--sm">View Tour</a>
-                <button class="btn btn--ghost btn--sm btn--icon" data-open-booking="Ella Highlands & Train Journey" aria-label="Quick book this tour">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
-                    <rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
-                  </svg>
-                </button>
-              </div>
-            </div>
-          </article>
-
-          <!-- Tour Card 4 -->
-          <article class="tour-card tilt-3d" data-tilt-3d data-tilt-max="6" data-tour-id="south-coast-beach" data-category="beach">
-            <div class="tour-card__image">
-              <img src="assets/images/cinema/mirissa-cinema.jpg" alt="South Coast Beach Tour" width="400" height="300" loading="lazy">
-              <span class="tour-card__badge" style="background:var(--jungle); color:white;">Beach</span>
-              <button class="tour-card__wishlist" aria-label="Add South Coast Beach to wishlist">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
-                </svg>
-              </button>
-            </div>
-            <div class="tour-card__body">
-              <h3 class="tour-card__title">South Coast Beach Bliss</h3>
-              <div class="tour-card__chips">
-                <span class="chip">3 Days</span>
-                <span class="chip">2–10 Guests</span>
-                <span class="chip">Whale Watch</span>
-              </div>
-              <p class="tour-card__desc">
-                Dutch colonial history at Galle Fort, stilt fishermen, and blue whale watching off Mirissa.
-              </p>
-              <div class="tour-card__footer">
-                <a href="tour-south-coast.html" class="btn btn--primary btn--sm">View Tour</a>
-                <button class="btn btn--ghost btn--sm btn--icon" data-open-booking="South Coast Beach Bliss" aria-label="Quick book this tour">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
-                    <rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
-                  </svg>
-                </button>
-              </div>
-            </div>
-          </article>
-        </div>
-
-        <div style="text-align:center; margin-top:var(--space-10)">
-          <a href="tours.html" class="btn btn--secondary btn--pill reveal" data-magnetic>
-            Browse All Tours (25+)
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
-              <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
-            </svg>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══════════════════════════════════════════════════
-         TOP DESTINATIONS — 3D SPATIAL BENTO GALLERY
-    ═══════════════════════════════════════════════════ -->
-    <section class="section" id="destinations" aria-labelledby="dest-heading">
-      <div class="container">
-        <div class="section-header">
-          <p class="section-label reveal">Top Destinations</p>
-          <h2 class="section-title reveal reveal-delay-1" id="dest-heading">
-            Where Will Sri Lanka<br>
-            <em style="color:var(--gold); font-style:italic;">Take You?</em>
-          </h2>
-          <p class="section-subtitle reveal reveal-delay-2">
-            From ancient sky fortresses to turquoise bays, leopard jungles to misty tea peaks — every region holds its own magic.
-          </p>
-        </div>
-
-        <div class="bento-2027">
-          <article class="bento-card bento-span-6-tall tilt-3d reveal" data-tilt-3d data-tilt-max="5">
-            <img class="bento-card__img" src="assets/images/destinations/sigiriya.jpg" alt="Sigiriya Rock Fortress, Sri Lanka" loading="lazy">
-            <div class="bento-card__overlay"></div>
-            <span class="bento-card__gps">7.9570° N · UNESCO</span>
-            <div class="bento-card__content">
-              <h3 class="bento-card__title">Sigiriya Lion Rock</h3>
-              <p class="bento-card__desc">The 8th wonder of the ancient world — a 5th-century royal citadel rising 200m above emerald jungle.</p>
-              <a href="tours.html?dest=sigiriya" class="bento-card__link">Explore Sigiriya →</a>
-            </div>
-          </article>
-
-          <article class="bento-card bento-span-6 tilt-3d reveal reveal-delay-1" data-tilt-3d data-tilt-max="5">
-            <img class="bento-card__img" src="assets/images/cinema/ella-cinema.jpg" alt="Nine Arch Bridge Ella, Sri Lanka" loading="lazy">
-            <div class="bento-card__overlay"></div>
-            <span class="bento-card__gps">6.8667° N · HIGHLANDS</span>
-            <div class="bento-card__content">
-              <h3 class="bento-card__title">Ella &amp; Nine Arch Bridge</h3>
-              <p class="bento-card__desc">Mist-shrouded tea ridges, waterfalls &amp; the world’s most scenic rail voyage.</p>
-              <a href="tours.html?dest=ella" class="bento-card__link">Explore Ella →</a>
-            </div>
-          </article>
-
-          <article class="bento-card bento-span-3 tilt-3d reveal reveal-delay-2" data-tilt-3d data-tilt-max="6">
-            <img class="bento-card__img" src="assets/images/destinations/yala.jpg" alt="Yala National Park leopard" loading="lazy">
-            <div class="bento-card__overlay"></div>
-            <span class="bento-card__gps">6.3728° N · SAFARI</span>
-            <div class="bento-card__content">
-              <h3 class="bento-card__title">Yala Safari</h3>
-              <p class="bento-card__desc">World's highest density of wild leopards.</p>
-              <a href="tours.html?dest=yala" class="bento-card__link">Explore →</a>
-            </div>
-          </article>
-
-          <article class="bento-card bento-span-3 tilt-3d reveal reveal-delay-3" data-tilt-3d data-tilt-max="6">
-            <img class="bento-card__img" src="assets/images/destinations/mirissa.jpg" alt="Mirissa beach, Sri Lanka" loading="lazy">
-            <div class="bento-card__overlay"></div>
-            <span class="bento-card__gps">5.9483° N · COAST</span>
-            <div class="bento-card__content">
-              <h3 class="bento-card__title">Mirissa</h3>
-              <p class="bento-card__desc">Blue whales &amp; crescent palm sunsets.</p>
-              <a href="tours.html?dest=mirissa" class="bento-card__link">Explore →</a>
-            </div>
-          </article>
-
-          <article class="bento-card bento-span-6 tilt-3d reveal reveal-delay-4" data-tilt-3d data-tilt-max="5">
-            <img class="bento-card__img" src="assets/images/destinations/kandy.jpg" alt="Temple of the Tooth, Kandy" loading="lazy">
-            <div class="bento-card__overlay"></div>
-            <span class="bento-card__gps">7.2906° N · SACRED CAPITAL</span>
-            <div class="bento-card__content">
-              <h3 class="bento-card__title">Kandy Highlands</h3>
-              <p class="bento-card__desc">Sacred Temple of the Tooth Relic, royal botanical gardens &amp; cultural dance.</p>
-              <a href="tours.html?dest=kandy" class="bento-card__link">Explore Kandy →</a>
-            </div>
-          </article>
-
-          <article class="bento-card bento-span-6 tilt-3d reveal reveal-delay-5" data-tilt-3d data-tilt-max="5">
-            <img class="bento-card__img" src="assets/images/destinations/galle.jpg" alt="Galle Fort lighthouse, Sri Lanka" loading="lazy">
-            <div class="bento-card__overlay"></div>
-            <span class="bento-card__gps">6.0267° N · HERITAGE FORT</span>
-            <div class="bento-card__content">
-              <h3 class="bento-card__title">Galle Dutch Fort</h3>
-              <p class="bento-card__desc">16th-century oceanfront bastions, boutique cafés &amp; golden sunsets.</p>
-              <a href="tours.html?dest=galle" class="bento-card__link">Explore Galle →</a>
-            </div>
-          </article>
-        </div>
-
-        <div style="text-align:center; margin-top:var(--space-10)">
-          <a href="tours.html" class="btn btn--secondary btn--pill btn--lg reveal" data-magnetic>
-            View All Destinations
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
-              <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
-            </svg>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══════════════════════════════════════════════════
-         ONLY IN SRI LANKA — 7 Animated Scene Showcase
-    ═══════════════════════════════════════════════════ -->
-    <section class="section sl-moments" id="lanka-moments" aria-labelledby="moments-heading">
-      <style>
-        .sl-moments{background:var(--deep,#0d1b2a);overflow:hidden}
-        .sl-shelf{display:flex;gap:1.25rem;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding-bottom:1rem;scrollbar-width:none}
-        .sl-shelf::-webkit-scrollbar{display:none}
-        @media(min-width:1024px){.sl-shelf{display:grid;grid-template-columns:repeat(4,1fr);overflow-x:visible}}
-        @media(min-width:1280px){.sl-shelf{grid-template-columns:repeat(7,1fr)}}
-        .moment-card{flex:0 0 220px;scroll-snap-align:start;border-radius:20px;overflow:hidden;position:relative;cursor:pointer;border:1px solid rgba(201,150,58,0.22);transition:transform .35s cubic-bezier(.34,1.56,.64,1),box-shadow .35s ease}
-        .moment-card:hover{box-shadow:0 24px 60px rgba(0,0,0,.55),0 0 0 1px rgba(201,150,58,.5)}
-        .moment-scene{position:relative;width:100%;height:290px;overflow:hidden}
-        .moment-label{padding:1rem 1.1rem 1.2rem;background:linear-gradient(to top,rgba(13,27,42,1) 60%,transparent);position:absolute;bottom:0;left:0;right:0}
-        .moment-label h3{font-family:var(--font-display,'Playfair Display',serif);font-size:clamp(.88rem,2vw,1rem);color:var(--cream,#f5eed6);margin:0 0 3px;line-height:1.2}
-        .moment-label p{font-size:.68rem;color:var(--gold,#c9963a);letter-spacing:.08em;text-transform:uppercase;margin:0}
-        .sc-elephant{background:linear-gradient(180deg,#1a0a2e 0%,#7c3c00 35%,#c97a00 58%,#e8a020 72%,#d4701a 85%,#3d2a0a 100%)}
-        .sc-el-sun{position:absolute;top:16%;left:50%;transform:translateX(-50%);width:54px;height:54px;background:radial-gradient(circle,#fff8d0 0%,#f5c842 45%,transparent 70%);border-radius:50%;box-shadow:0 0 40px 16px rgba(245,180,50,.6);animation:elSun 3s ease-in-out infinite}
-        @keyframes elSun{0%,100%{box-shadow:0 0 40px 16px rgba(245,180,50,.6)}50%{box-shadow:0 0 60px 24px rgba(245,180,50,.9)}}
-        .sc-el-ground{position:absolute;bottom:0;left:0;right:0;height:38%;background:linear-gradient(to top,#1a1000,#2d1f00 50%,transparent)}
-        .sc-palm-l,.sc-palm-r{position:absolute;bottom:32%;transform-origin:bottom center;animation:palmSway2 4s ease-in-out infinite}
-        @keyframes palmSway2{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(4deg)}}
-        .sc-palm-r{animation-delay:-2s}
-        .sc-el-walk{position:absolute;bottom:27%;animation:elWalk 13s linear infinite}
-        @keyframes elWalk{from{left:-150px}to{left:calc(100% + 20px)}}
-        .el-lf{animation:elLeg 0.65s ease-in-out infinite alternate;transform-origin:50% 0}
-        .el-lb{animation:elLeg 0.65s ease-in-out infinite alternate-reverse;transform-origin:50% 0}
-        @keyframes elLeg{from{transform:rotate(-10deg)}to{transform:rotate(10deg)}}
-        .el-bd{animation:elBod 1.3s ease-in-out infinite}
-        @keyframes elBod{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
-        .el-bird{position:absolute;animation:elBird 9s linear infinite}
-        .el-bird:nth-of-type(2){animation-duration:13s;animation-delay:-5s;top:18%!important}
-        @keyframes elBird{from{left:calc(100% + 30px);transform:scaleX(-1)}to{left:-30px;transform:scaleX(-1)}}
-        .sc-tuktuk{background:linear-gradient(180deg,#0a1628 0%,#1a2d55 30%,#2a4a7a 55%,#e87010 75%,#c8501a 88%,#1a0800 100%)}
-        .tk-star{position:absolute;width:2px;height:2px;background:#fff;border-radius:50%;animation:tkSt 2s ease-in-out infinite}
-        @keyframes tkSt{0%,100%{opacity:.15}50%{opacity:.9}}
-        .tk-road{position:absolute;bottom:0;left:0;right:0;height:32%;background:#111}
-        .tk-line{position:absolute;top:50%;left:0;right:0;height:3px;background:repeating-linear-gradient(90deg,#f5c842 0 28px,transparent 28px 56px);transform:translateY(-50%);animation:tkLine .75s linear infinite}
-        @keyframes tkLine{from{background-position:0 0}to{background-position:56px 0}}
-        .tk-pole{position:absolute;bottom:32%;animation:tkPole 5.5s linear infinite}
-        .tk-pole:nth-of-type(2){animation-delay:-2.75s}
-        @keyframes tkPole{from{left:calc(100% + 10px)}to{left:-20px}}
-        .tk-vehicle{position:absolute;bottom:32%;animation:tkGo 4.5s linear infinite}
-        @keyframes tkGo{from{left:-90px}to{left:calc(100% + 20px)}}
-        .tk-wheel{animation:tkWhl .4s linear infinite;transform-origin:center}
-        @keyframes tkWhl{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
-        .tk-flag{animation:tkFlg .55s ease-in-out infinite alternate;transform-origin:left center}
-        @keyframes tkFlg{from{transform:skewX(-5deg) scaleX(.8)}to{transform:skewX(8deg) scaleX(1.1)}}
-        .sc-train{background:linear-gradient(180deg,#0d2010 0%,#1a4020 25%,#2d6030 45%,#5a8a3a 62%,#8ab050 75%,#c8d890 88%,#a0c068 100%)}
-        .tr-mist{position:absolute;top:28%;left:0;right:0;height:22%;background:linear-gradient(to bottom,transparent,rgba(255,255,255,.15),transparent);animation:trMst 6s ease-in-out infinite alternate}
-        @keyframes trMst{from{opacity:.4;transform:translateX(-5%)}to{opacity:.8;transform:translateX(5%)}}
-        .tr-tea{position:absolute;bottom:28%;left:0;right:0;height:18%;background:repeating-linear-gradient(100deg,#2a6030 0px 6px,#1a4020 6px 12px,#3a7040 12px 18px,#1a4020 18px 24px);opacity:.85}
-        .tr-track{position:absolute;bottom:22%;left:0;right:0;height:5px;background:#5a3a1a}
-        .tr-sleep{position:absolute;bottom:22%;left:0;right:0;height:5px;background:repeating-linear-gradient(90deg,#4a2a0a 0 4px,transparent 4px 20px);animation:trSlp .5s linear infinite}
-        @keyframes trSlp{from{background-position:0 0}to{background-position:24px 0}}
-        .tr-train{position:absolute;bottom:23%;animation:trGo 7.5s linear infinite}
-        @keyframes trGo{from{left:-240px}to{left:calc(100% + 20px)}}
-        .tr-smoke{position:absolute;border-radius:50%;background:rgba(255,255,255,.65);animation:trSmk var(--sd,2s) ease-out infinite;animation-delay:var(--sl,0s)}
-        @keyframes trSmk{0%{opacity:.8;transform:scale(.3) translateY(0)}100%{opacity:0;transform:scale(2.5) translateY(-40px) translateX(18px)}}
-        .tr-picker{position:absolute;bottom:28%;animation:trPk 11s linear infinite}
-        @keyframes trPk{from{left:calc(100% + 10px);transform:scaleX(-1)}to{left:-20px;transform:scaleX(-1)}}
-        .sc-whale{background:linear-gradient(180deg,#0a1628 0%,#0d2040 20%,#0a3060 45%,#0a4878 65%,#0d5a8a 80%,#0a6090 100%)}
-        .wh-surf{position:absolute;top:42%;left:0;right:0;height:4px;background:rgba(100,180,230,.5);animation:whSf 3s ease-in-out infinite}
-        @keyframes whSf{0%,100%{top:42%}50%{top:41.5%}}
-        .wh-wave{position:absolute;top:42%;left:0;right:0;height:20%;overflow:hidden;background:linear-gradient(to bottom,rgba(30,100,180,.7),transparent)}
-        .wh-wavepath{position:absolute;top:0;left:0;animation:whWv 3s linear infinite}
-        @keyframes whWv{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-        .wh-whale{position:absolute;left:8%;animation:whDv 7s ease-in-out infinite;transform-origin:50% 80%}
-        @keyframes whDv{0%{bottom:5%;transform:rotate(-15deg) translateX(-40px);opacity:0}15%{opacity:1}40%{bottom:37%;transform:rotate(10deg) translateX(0);opacity:1}60%{bottom:41%;transform:rotate(-5deg) translateX(18px);opacity:1}80%{bottom:12%;transform:rotate(-20deg) translateX(28px);opacity:.7}100%{bottom:5%;transform:rotate(-30deg) translateX(36px);opacity:0}}
-        .wh-fluke{position:absolute;right:10%;animation:whFl 7s ease-in-out infinite;animation-delay:3.5s}
-        @keyframes whFl{0%,40%,100%{opacity:0;bottom:37%}50%{opacity:1;bottom:41%;transform:rotate(-20deg)}65%{opacity:0;bottom:47%}}
-        .wh-gull{position:absolute;animation:whGl var(--gd,11s) linear infinite;animation-delay:var(--gl,0s)}
-        @keyframes whGl{from{left:-40px}to{left:calc(100% + 40px)}}
-        .sc-stilt{background:linear-gradient(180deg,#0a0a2e 0%,#1a1050 18%,#8a3010 38%,#d06020 52%,#e8901a 65%,#f0b030 78%,#c87010 90%,#3a1800 100%)}
-        .st-glow{position:absolute;top:44%;left:50%;transform:translateX(-50%);width:160px;height:40px;background:radial-gradient(ellipse,rgba(255,160,30,.8) 0%,transparent 70%);animation:stGl 4s ease-in-out infinite}
-        @keyframes stGl{0%,100%{opacity:.6}50%{opacity:1}}
-        .st-moon{position:absolute;top:8%;right:14%;width:36px;height:36px;background:radial-gradient(circle,#fff8d0 30%,#f5c842 60%,transparent 80%);border-radius:50%;box-shadow:0 0 20px 8px rgba(245,200,80,.4);animation:stMn 5s ease-in-out infinite}
-        @keyframes stMn{0%,100%{box-shadow:0 0 20px 8px rgba(245,200,80,.4)}50%{box-shadow:0 0 30px 14px rgba(245,200,80,.7)}}
-        .st-sea{position:absolute;bottom:0;left:0;right:0;height:40%;background:linear-gradient(180deg,rgba(180,100,10,.6) 0%,rgba(30,15,5,.9) 100%)}
-        .st-ripple{position:absolute;left:0;right:0;height:2px;background:rgba(240,160,30,.3);animation:stRp var(--rr,4s) ease-in-out infinite}
-        @keyframes stRp{0%,100%{transform:scaleX(.9) translateY(0);opacity:.3}50%{transform:scaleX(1.05) translateY(-2px);opacity:.7}}
-        .st-fisher{position:absolute;bottom:34%}
-        .st-rod{animation:stRd 3s ease-in-out infinite;transform-origin:50% 0}
-        @keyframes stRd{0%,100%{transform:rotate(-15deg)}50%{transform:rotate(10deg)}}
-        .st-star{position:absolute;width:2px;height:2px;background:#fff;border-radius:50%;animation:tkSt 2.5s ease-in-out infinite}
-        .sc-dancer{background:linear-gradient(180deg,#1a0028 0%,#3a0050 25%,#6a0070 48%,#c80030 65%,#e84020 80%,#2a0010 100%)}
-        .dn-spot{position:absolute;top:0;width:80px;clip-path:polygon(40% 0%,60% 0%,100% 100%,0% 100%);background:linear-gradient(180deg,rgba(255,220,80,.35) 0%,transparent 80%);animation:dnSpt var(--ds,6s) ease-in-out infinite alternate}
-        @keyframes dnSpt{from{transform:rotate(-12deg)}to{transform:rotate(12deg)}}
-        .dn-stage{position:absolute;bottom:0;left:0;right:0;height:20%;background:linear-gradient(to top,#1a0010,#3a0028 60%,transparent)}
-        .dn-dancer{position:absolute;bottom:18%;left:50%;transform:translateX(-50%);animation:dnDnc 1.2s ease-in-out infinite;transform-origin:bottom center}
-        @keyframes dnDnc{0%{transform:translateX(-50%) rotate(-3deg) scaleX(.97)}25%{transform:translateX(calc(-50% + 4px)) rotate(2deg) scaleX(1)}50%{transform:translateX(-50%) rotate(-2deg) scaleX(.98)}75%{transform:translateX(calc(-50% - 4px)) rotate(3deg) scaleX(1)}100%{transform:translateX(-50%) rotate(-3deg) scaleX(.97)}}
-        .dn-skirt{animation:dnSk .8s ease-in-out infinite alternate;transform-origin:top center}
-        @keyframes dnSk{from{transform:scaleX(.7) rotate(-10deg)}to{transform:scaleX(1.1) rotate(10deg)}}
-        .dn-ptcl{position:absolute;width:4px;height:4px;border-radius:50%;background:#f5c842;animation:dnPt var(--dp,2s) ease-out infinite;animation-delay:var(--dd,0s)}
-        @keyframes dnPt{0%{opacity:1;transform:translate(0,0) scale(1)}100%{opacity:0;transform:translate(var(--dx,20px),var(--dy,-40px)) scale(0)}}
-        .sc-sigiriya{background:linear-gradient(180deg,#0a1020 0%,#1a2040 20%,#2a4060 40%,#3a5878 58%,#6a8898 72%,#a0b8c8 82%,#3a5830 92%,#1a3018 100%)}
-        .sg-cloud{position:absolute;fill:rgba(255,255,255,.18);animation:sgCl var(--sgcd,20s) ease-in-out infinite alternate}
-        @keyframes sgCl{from{transform:translateX(-8px)}to{transform:translateX(8px)}}
-        .sg-mist{position:absolute;bottom:30%;left:0;right:0;height:14%;background:linear-gradient(to bottom,transparent,rgba(255,255,255,.2),transparent);animation:sgMs 8s ease-in-out infinite alternate}
-        @keyframes sgMs{from{opacity:.3;transform:translateX(-3%)}to{opacity:.7;transform:translateX(3%)}}
-        .sg-jungle{position:absolute;bottom:18%;left:0;right:0;fill:#0d1f0d}
-        .sg-bird{position:absolute;animation:sgBrd var(--sbd,9s) linear infinite;animation-delay:var(--sbdl,0s)}
-        @keyframes sgBrd{0%{left:35%;top:22%;transform:scale(.6)}25%{left:60%;top:18%;transform:scale(1)}50%{left:65%;top:25%;transform:scale(.8)}75%{left:40%;top:28%;transform:scale(1.1)}100%{left:35%;top:22%;transform:scale(.6)}}
-        .sg-flag{animation:sgFlg 1.5s ease-in-out infinite alternate;transform-origin:left center}
-        @keyframes sgFlg{from{transform:skewX(-8deg) scaleX(.7)}to{transform:skewX(5deg) scaleX(1.1)}}
-        .wf{animation:wfAn .38s ease-in-out infinite alternate;transform-origin:center}
-        .wf2{animation:wfAn .38s ease-in-out infinite alternate-reverse;transform-origin:center}
-        @keyframes wfAn{from{transform:scaleY(1)}to{transform:scaleY(.25)}}
-      </style>
-
-      <div class="container">
-        <div class="section-header">
-          <p class="section-label reveal">Only in Sri Lanka</p>
-          <h2 class="section-title reveal reveal-delay-1" id="moments-heading">
-            Seven Wonders<br>
-            <em style="color:var(--gold);font-style:italic">That Define the Island</em>
-          </h2>
-          <p class="section-subtitle reveal reveal-delay-2" style="max-width:600px;">
-            No two destinations look alike. These living, breathing moments make Sri Lanka impossible to forget.
-          </p>
-        </div>
-
-        <div class="sl-shelf reveal">
-          <!-- 1. WILD ELEPHANTS -->
-          <article class="moment-card tilt-3d" data-tilt-3d data-tilt-max="8" aria-label="Wild Elephants of Sri Lanka">
-            <div class="moment-scene sc-elephant">
-              <div class="sc-el-sun"></div>
-              <svg class="el-bird" style="position:absolute;top:26%" width="26" height="11" viewBox="0 0 26 11" fill="none"><path class="wf" d="M13 6 Q7 1 0 4" stroke="#1a0a2e" stroke-width="1.5" stroke-linecap="round"/><path class="wf2" d="M13 6 Q19 1 26 4" stroke="#1a0a2e" stroke-width="1.5" stroke-linecap="round"/></svg>
-              <svg class="el-bird" style="position:absolute;top:16%" width="19" height="8" viewBox="0 0 19 8" fill="none"><path class="wf" d="M9 5 Q4 1 0 3" stroke="#2a1000" stroke-width="1.3" stroke-linecap="round"/><path class="wf2" d="M9 5 Q14 1 19 3" stroke="#2a1000" stroke-width="1.3" stroke-linecap="round"/></svg>
-              <svg class="sc-palm-l" style="left:3%;width:48px" viewBox="0 0 48 120" fill="none"><rect x="21" y="42" width="6" height="78" rx="3" fill="#2d1a00"/><path d="M24,42 Q9,22 0,32 Q11,18 24,38" fill="#1a4010"/><path d="M24,42 Q14,10 28,8 Q20,24 24,40" fill="#204818"/><path d="M24,42 Q36,20 48,30 Q34,16 24,38" fill="#1a4010"/></svg>
-              <svg class="sc-palm-r" style="right:5%;width:40px" viewBox="0 0 40 110" fill="none"><rect x="17" y="46" width="6" height="64" rx="3" fill="#2d1a00"/><path d="M20,46 Q6,26 0,36 Q12,22 20,42" fill="#1a4010"/><path d="M20,46 Q14,14 28,12 Q20,30 20,44" fill="#204818"/><path d="M20,46 Q32,26 40,34 Q28,20 20,42" fill="#1a4010"/></svg>
-              <div class="sc-el-ground"></div>
-              <svg class="sc-el-walk" width="118" height="86" viewBox="0 0 118 88">
-                <g class="el-bd">
-                  <ellipse cx="56" cy="53" rx="33" ry="21" fill="#4a4a4a"/>
-                  <ellipse cx="88" cy="41" rx="19" ry="15" fill="#555"/>
-                  <ellipse cx="100" cy="35" rx="10" ry="13" fill="#5a5a5a"/>
-                  <ellipse cx="100" cy="35" rx="6" ry="9" fill="#4a4a4a"/>
-                  <circle cx="96" cy="33" r="3" fill="#111"/><circle cx="97" cy="32.2" r="1" fill="#fff"/>
-                  <path d="M96,54 Q106,60 108,72 Q110,81 102,83" stroke="#555" stroke-width="8" fill="none" stroke-linecap="round"/>
-                  <path d="M93,54 Q100,60 96,68" stroke="#e8e0c0" stroke-width="3" fill="none" stroke-linecap="round"/>
-                  <path d="M22,50 Q13,56 16,65" stroke="#4a4a4a" stroke-width="3" fill="none" stroke-linecap="round"/>
-                  <g class="el-lf"><rect x="74" y="70" width="10" height="20" rx="5" fill="#444"/><rect x="87" y="70" width="10" height="20" rx="5" fill="#444"/></g>
-                  <g class="el-lb"><rect x="37" y="70" width="10" height="20" rx="5" fill="#444"/><rect x="50" y="70" width="10" height="20" rx="5" fill="#444"/></g>
-                </g>
-              </svg>
-            </div>
-            <div class="moment-label"><h3>Wild Elephants</h3><p>Minneriya · Yala · Udawalawe</p></div>
-          </article>
-
-          <!-- 2. ICONIC TUK-TUK -->
-          <article class="moment-card tilt-3d" data-tilt-3d data-tilt-max="8" aria-label="Iconic Sri Lankan Tuk-tuk">
-            <div class="moment-scene sc-tuktuk">
-              <div class="tk-star" style="top:8%;left:18%;animation-delay:0s"></div>
-              <div class="tk-star" style="top:14%;left:54%;animation-delay:.7s"></div>
-              <div class="tk-star" style="top:6%;left:78%;animation-delay:1.3s"></div>
-              <div class="tk-star" style="top:20%;left:36%;animation-delay:.4s"></div>
-              <svg class="tk-pole" width="12" height="68" viewBox="0 0 12 68" style="left:78%"><rect x="5" y="10" width="3" height="58" fill="#888"/><ellipse cx="6" cy="10" rx="6" ry="3.5" fill="#aaa"/></svg>
-              <svg class="tk-pole" width="12" height="68" viewBox="0 0 12 68" style="left:18%;animation-delay:-2.75s"><rect x="5" y="10" width="3" height="58" fill="#888"/><ellipse cx="6" cy="10" rx="6" ry="3.5" fill="#aaa"/></svg>
-              <div class="tk-road"><div class="tk-line"></div></div>
-              <svg class="tk-vehicle" width="78" height="54" viewBox="0 0 78 54">
-                <path d="M7,29 Q7,9 23,9 L58,9 Q66,9 68,17 L68,29 Z" fill="#e63010"/>
-                <path d="M7,29 Q7,9 23,9 L32,9 L32,29 Z" fill="#c02008"/>
-                <path d="M49,9 L58,9 Q66,9 68,17 L68,29 L49,29 Z" fill="#c02008"/>
-                <g class="tk-flag"><polygon points="23,9 27,3 31,9" fill="#f5c842"/><polygon points="35,9 39,3 43,9" fill="#3a8c3a"/><polygon points="47,9 51,3 55,9" fill="#f5c842"/></g>
-                <rect x="7" y="29" width="61" height="17" rx="4" fill="#d02808"/>
-                <rect x="17" y="12" width="19" height="12" rx="3" fill="#88c8f0" opacity=".85"/>
-                <rect x="41" y="31" width="17" height="13" rx="2" fill="#b02208"/>
-                <line x1="7" y1="37" x2="68" y2="37" stroke="#ff6040" stroke-width="2" opacity=".5"/>
-                <g class="tk-wheel"><circle cx="21" cy="47" r="7" fill="#1a1a1a"/><circle cx="21" cy="47" r="3.5" fill="#555"/><line x1="21" y1="40" x2="21" y2="54" stroke="#888" stroke-width="1.5"/><line x1="14" y1="47" x2="28" y2="47" stroke="#888" stroke-width="1.5"/></g>
-                <g class="tk-wheel" style="animation-delay:-.1s"><circle cx="58" cy="47" r="7" fill="#1a1a1a"/><circle cx="58" cy="47" r="3.5" fill="#555"/><line x1="58" y1="40" x2="58" y2="54" stroke="#888" stroke-width="1.5"/><line x1="51" y1="47" x2="65" y2="47" stroke="#888" stroke-width="1.5"/></g>
-                <rect x="1" y="32" width="8" height="5" rx="2" fill="#f5c842"/>
-              </svg>
-            </div>
-            <div class="moment-label"><h3>Iconic Tuk-tuk</h3><p>The Soul of Sri Lankan Streets</p></div>
-          </article>
-
-          <!-- 3. CEYLON TEA TRAIN -->
-          <article class="moment-card tilt-3d" data-tilt-3d data-tilt-max="8" aria-label="Ceylon Tea Train Kandy to Ella">
-            <div class="moment-scene sc-train">
-              <div class="tr-mist"></div>
-              <svg style="position:absolute;bottom:28%;left:0;right:0;fill:#1a5020" viewBox="0 0 220 78" preserveAspectRatio="none" width="100%" height="78"><path d="M0,78 L0,48 Q28,18 52,38 Q78,4 108,28 Q138,8 162,33 Q188,13 220,26 L220,78 Z"/><path d="M0,78 L0,58 Q24,38 48,53 Q72,28 98,46 Q122,30 148,48 Q172,36 220,43 L220,78 Z" fill="#204828"/></svg>
-              <div class="tr-tea"></div><div class="tr-track"></div><div class="tr-sleep"></div>
-              <svg class="tr-train" width="228" height="50" viewBox="0 0 228 50">
-                <rect x="0" y="9" width="68" height="33" rx="4" fill="#1a3060"/><rect x="4" y="4" width="48" height="15" rx="3" fill="#1a3060"/>
-                <rect x="11" y="7" width="17" height="9" rx="2" fill="#88b8e0" opacity=".8"/>
-                <rect x="9" y="0" width="8" height="9" rx="2" fill="#0d2040"/>
-                <circle class="tr-smoke" style="--sd:1.8s;--sl:0s;width:13px;height:13px;left:13px;top:-9px"></circle>
-                <circle class="tr-smoke" style="--sd:1.8s;--sl:.6s;width:9px;height:9px;left:15px;top:-9px"></circle>
-                <circle cx="15" cy="42" r="7" fill="#0d1a30"/><circle cx="15" cy="42" r="3.5" fill="#2a4060" stroke="#f5c842" stroke-width="1"/>
-                <circle cx="34" cy="42" r="7" fill="#0d1a30"/><circle cx="34" cy="42" r="3.5" fill="#2a4060" stroke="#f5c842" stroke-width="1"/>
-                <circle cx="53" cy="42" r="7" fill="#0d1a30"/><circle cx="53" cy="42" r="3.5" fill="#2a4060" stroke="#f5c842" stroke-width="1"/>
-                <rect x="74" y="13" width="68" height="26" rx="3" fill="#c83020"/>
-                <rect x="80" y="17" width="17" height="14" rx="2" fill="#88b8e0" opacity=".7"/>
-                <rect x="101" y="17" width="17" height="14" rx="2" fill="#88b8e0" opacity=".7"/>
-                <circle cx="88" cy="40" r="5.5" fill="#0d1a30"/><circle cx="112" cy="40" r="5.5" fill="#0d1a30"/><circle cx="133" cy="40" r="5.5" fill="#0d1a30"/>
-                <rect x="148" y="13" width="68" height="26" rx="3" fill="#b82818"/>
-                <rect x="154" y="17" width="17" height="14" rx="2" fill="#88b8e0" opacity=".7"/>
-                <rect x="175" y="17" width="17" height="14" rx="2" fill="#88b8e0" opacity=".7"/>
-                <circle cx="162" cy="40" r="5.5" fill="#0d1a30"/><circle cx="186" cy="40" r="5.5" fill="#0d1a30"/><circle cx="208" cy="40" r="5.5" fill="#0d1a30"/>
-              </svg>
-              <svg class="tr-picker" width="17" height="28" viewBox="0 0 17 28" style="bottom:30%">
-                <ellipse cx="8" cy="5" rx="5" ry="5" fill="#3a2010"/><rect x="5" y="9" width="6" height="11" rx="3" fill="#2a5010"/>
-                <line x1="8" y1="10" x2="0" y2="6" stroke="#2a5010" stroke-width="3" stroke-linecap="round"/>
-                <line x1="8" y1="10" x2="17" y2="5" stroke="#2a5010" stroke-width="3" stroke-linecap="round"/>
-                <ellipse cx="8" cy="1" rx="7" ry="3" fill="#3a6020"/>
-              </svg>
-            </div>
-            <div class="moment-label"><h3>Ceylon Tea Train</h3><p>Kandy to Ella · World's Most Scenic</p></div>
-          </article>
-
-          <!-- 4. BLUE WHALE -->
-          <article class="moment-card tilt-3d" data-tilt-3d data-tilt-max="8" aria-label="Blue Whale Watching Mirissa">
-            <div class="moment-scene sc-whale">
-              <div class="wh-surf"></div>
-              <div class="wh-wave"><svg class="wh-wavepath" width="200%" height="38" viewBox="0 0 880 38" preserveAspectRatio="none"><path d="M0,19 Q55,4 110,19 Q165,34 220,19 Q275,4 330,19 Q385,34 440,19 Q495,4 550,19 Q605,34 660,19 Q715,4 770,19 Q825,34 880,19" fill="none" stroke="rgba(100,180,230,.5)" stroke-width="3"/></svg></div>
-              <svg class="wh-whale" width="158" height="58" viewBox="0 0 158 58">
-                <path d="M10,39 Q40,14 88,19 Q118,21 138,34 Q146,39 150,49 L128,44 Q108,29 78,31 Q48,29 20,47 Z" fill="#0a2a50"/>
-                <path d="M138,34 Q153,27 158,19 Q153,34 146,44 Z" fill="#0a2a50"/>
-                <path d="M73,19 Q70,7 66,1 M73,19 Q76,5 80,0" stroke="rgba(150,210,240,.8)" stroke-width="2" fill="none" stroke-linecap="round"/>
-                <ellipse cx="73" cy="19" rx="4" ry="2" fill="#0a4878"/>
-              </svg>
-              <svg class="wh-fluke" width="68" height="48" viewBox="0 0 68 48">
-                <path d="M19,9 Q0,29 5,47 Q19,29 34,37 Q49,29 64,47 Q69,29 49,9 Q39,19 34,17 Q29,19 19,9 Z" fill="#0a2a50"/>
-              </svg>
-              <svg style="position:absolute;left:22%;bottom:41%" width="78" height="28" viewBox="0 0 78 28"><ellipse cx="39" cy="10" rx="34" ry="7" fill="none" stroke="rgba(150,210,255,.5)" stroke-width="2" style="animation:whSf 3s ease-in-out infinite"/></svg>
-              <svg class="wh-gull" style="top:17%;--gd:12s;--gl:0s" width="22" height="9" viewBox="0 0 22 9" fill="none"><path class="wf" d="M11 6 Q5 1 0 4" stroke="white" stroke-width="1.4" stroke-linecap="round"/><path class="wf2" d="M11 6 Q17 1 22 4" stroke="white" stroke-width="1.4" stroke-linecap="round"/></svg>
-              <svg class="wh-gull" style="top:27%;--gd:17s;--gl:-7s" width="16" height="7" viewBox="0 0 16 7" fill="none"><path class="wf" d="M8 4 Q4 1 0 3" stroke="rgba(255,255,255,.7)" stroke-width="1.2" stroke-linecap="round"/><path class="wf2" d="M8 4 Q12 1 16 3" stroke="rgba(255,255,255,.7)" stroke-width="1.2" stroke-linecap="round"/></svg>
-            </div>
-            <div class="moment-label"><h3>Blue Whale Watching</h3><p>Mirissa · Largest Animal on Earth</p></div>
-          </article>
-
-          <!-- 5. STILT FISHERMEN -->
-          <article class="moment-card tilt-3d" data-tilt-3d data-tilt-max="8" aria-label="Stilt Fishermen of Koggala">
-            <div class="moment-scene sc-stilt">
-              <div class="st-glow"></div><div class="st-moon"></div>
-              <div class="st-star" style="top:5%;left:12%;animation-delay:.3s"></div>
-              <div class="st-star" style="top:11%;left:42%;animation-delay:1.1s"></div>
-              <div class="st-star" style="top:4%;left:70%;animation-delay:.7s"></div>
-              <div class="st-sea"></div>
-              <div class="st-ripple" style="bottom:30%;--rr:3.5s"></div>
-              <div class="st-ripple" style="bottom:24%;--rr:5s;animation-delay:-2s"></div>
-              <svg class="st-fisher" style="left:16%" width="24" height="100" viewBox="0 0 24 100">
-                <line x1="8" y1="0" x2="8" y2="100" stroke="#3a2010" stroke-width="3"/><line x1="16" y1="0" x2="16" y2="100" stroke="#3a2010" stroke-width="3"/>
-                <line x1="5" y1="54" x2="19" y2="54" stroke="#3a2010" stroke-width="2"/><ellipse cx="12" cy="38" rx="5" ry="5" fill="#1a0a00"/><rect x="8" y="42" width="8" height="13" rx="3" fill="#2a1800"/>
-                <g class="st-rod"><line x1="12" y1="44" x2="28" y2="20" stroke="#4a3010" stroke-width="2"/><line x1="28" y1="20" x2="32" y2="58" stroke="rgba(200,200,200,.45)" stroke-width="1"/></g>
-              </svg>
-              <svg class="st-fisher" style="left:44%" width="24" height="100" viewBox="0 0 24 100">
-                <line x1="8" y1="0" x2="8" y2="100" stroke="#3a2010" stroke-width="3"/><line x1="16" y1="0" x2="16" y2="100" stroke="#3a2010" stroke-width="3"/>
-                <line x1="5" y1="58" x2="19" y2="58" stroke="#3a2010" stroke-width="2"/><ellipse cx="12" cy="40" rx="5" ry="5" fill="#1a0a00"/><rect x="8" y="44" width="8" height="13" rx="3" fill="#2a1800"/>
-                <g class="st-rod" style="animation-delay:-1s"><line x1="12" y1="46" x2="-4" y2="22" stroke="#4a3010" stroke-width="2"/><line x1="-4" y1="22" x2="-8" y2="61" stroke="rgba(200,200,200,.45)" stroke-width="1"/></g>
-              </svg>
-              <svg class="st-fisher" style="left:70%" width="24" height="100" viewBox="0 0 24 100">
-                <line x1="8" y1="0" x2="8" y2="100" stroke="#3a2010" stroke-width="3"/><line x1="16" y1="0" x2="16" y2="100" stroke="#3a2010" stroke-width="3"/>
-                <ellipse cx="12" cy="34" rx="5" ry="5" fill="#1a0a00"/><rect x="8" y="38" width="8" height="13" rx="3" fill="#2a1800"/>
-                <g class="st-rod" style="animation-delay:-1.8s"><line x1="12" y1="40" x2="28" y2="16" stroke="#4a3010" stroke-width="2"/><line x1="28" y1="16" x2="32" y2="55" stroke="rgba(200,200,200,.45)" stroke-width="1"/></g>
-              </svg>
-            </div>
-            <div class="moment-label"><h3>Stilt Fishermen</h3><p>Koggala · Weligama · Ancient Tradition</p></div>
-          </article>
-
-          <!-- 6. KANDYAN DANCER -->
-          <article class="moment-card tilt-3d" data-tilt-3d data-tilt-max="8" aria-label="Traditional Kandyan Dancer">
-            <div class="moment-scene sc-dancer">
-              <div class="dn-spot" style="left:18%;height:58%;--ds:5s"></div>
-              <div class="dn-spot" style="left:54%;height:66%;--ds:7s;animation-delay:-2s;opacity:.7"></div>
-              <div class="dn-stage"></div>
-              <div class="dn-ptcl" style="left:42%;bottom:50%;--dp:2.2s;--dd:0s;--dx:-14px;--dy:-48px"></div>
-              <div class="dn-ptcl" style="left:58%;bottom:54%;--dp:1.8s;--dd:.5s;--dx:17px;--dy:-44px"></div>
-              <div class="dn-ptcl" style="left:37%;bottom:62%;--dp:2.5s;--dd:1s;--dx:-20px;--dy:-36px"></div>
-              <div class="dn-ptcl" style="left:63%;bottom:46%;--dp:2s;--dd:1.5s;--dx:11px;--dy:-52px"></div>
-              <svg class="dn-dancer" width="88" height="158" viewBox="0 0 88 158">
-                <path d="M31,19 Q44,1 57,19" fill="none" stroke="#f5c842" stroke-width="3"/>
-                <polygon points="44,1 41,17 47,17" fill="#f5c842"/><polygon points="34,7 31,19 37,17" fill="#f5c842"/><polygon points="54,7 57,19 51,17" fill="#f5c842"/><circle cx="44" cy="17" r="4" fill="#e84020"/>
-                <ellipse cx="44" cy="29" rx="12" ry="13" fill="#c8a060"/>
-                <ellipse cx="39" cy="27" rx="2.5" ry="2" fill="#1a0800"/><ellipse cx="49" cy="27" rx="2.5" ry="2" fill="#1a0800"/>
-                <path d="M39,35 Q44,39 49,35" stroke="#c06030" stroke-width="1.5" fill="none"/>
-                <path d="M34,41 Q44,47 54,41" stroke="#f5c842" stroke-width="2.5" fill="none"/>
-                <path d="M34,43 L27,88 L61,88 L54,43 Z" fill="#c83020"/><ellipse cx="44" cy="57" rx="8" ry="5" fill="#f5c842" opacity=".8"/><circle cx="44" cy="57" r="4" fill="#e84020"/>
-                <g class="dn-skirt"><path d="M27,88 Q9,108 14,138 L74,138 Q79,108 61,88 Z" fill="#c83020"/><path d="M27,88 Q4,113 7,143 L81,143 Q84,113 61,88 Z" fill="#a82018" opacity=".7"/><path d="M27,88 Q9,113 13,136 Q44,126 75,136 Q79,113 61,88" fill="none" stroke="#f5c842" stroke-width="2"/></g>
-                <path d="M34,49 Q17,39 9,54" stroke="#c8a060" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M54,49 Q71,39 79,54" stroke="#c8a060" stroke-width="8" fill="none" stroke-linecap="round"/>
-                <circle cx="9" cy="54" r="6" fill="#c8a060"/><circle cx="79" cy="54" r="6" fill="#c8a060"/>
-              </svg>
-            </div>
-            <div class="moment-label"><h3>Kandyan Dancer</h3><p>Kandy · 2500 Year Old Sacred Art</p></div>
-          </article>
-
-          <!-- 7. SIGIRIYA ROCK -->
-          <article class="moment-card tilt-3d" data-tilt-3d data-tilt-max="8" aria-label="Sigiriya Rock Fortress">
-            <div class="moment-scene sc-sigiriya">
-              <svg class="sg-cloud" style="top:26%;left:1%;--sgcd:18s" width="78" height="28" viewBox="0 0 78 28"><ellipse cx="39" cy="19" rx="39" ry="11"/><ellipse cx="24" cy="13" rx="21" ry="9"/><ellipse cx="54" cy="11" rx="17" ry="8"/></svg>
-              <svg class="sg-cloud" style="top:34%;right:0;--sgcd:25s;animation-direction:alternate-reverse" width="58" height="22" viewBox="0 0 58 22"><ellipse cx="29" cy="15" rx="29" ry="9"/><ellipse cx="17" cy="9" rx="15" ry="7"/><ellipse cx="43" cy="8" rx="13" ry="6"/></svg>
-              <div class="sg-mist"></div>
-              <svg class="sg-jungle" viewBox="0 0 220 58" preserveAspectRatio="none" width="100%" height="58"><path d="M0,58 L0,29 Q13,7 27,29 Q34,4 44,27 Q51,9 59,27 Q69,1 79,24 Q89,7 99,25 Q111,4 119,27 Q127,9 137,27 Q147,1 157,25 Q167,7 177,27 Q187,4 197,25 L220,19 L220,58 Z"/></svg>
-              <svg style="position:absolute;bottom:20%;left:50%;transform:translateX(-50%)" width="98" height="176" viewBox="0 0 98 176">
-                <path d="M19,176 L14,88 Q17,58 24,38 Q29,13 49,3 Q69,13 74,38 Q81,58 84,88 L79,176 Z" fill="#1c1c1c"/>
-                <path d="M19,176 L19,143 Q34,133 49,138 Q64,133 79,143 L79,176" fill="#2a1a0a"/>
-                <rect x="35" y="3" width="28" height="11" rx="2" fill="#2a2a2a"/>
-                <line x1="49" y1="-2" x2="49" y2="-18" stroke="#777" stroke-width="1.5"/>
-                <path class="sg-flag" d="M49,-18 L64,-14 L49,-10 Z" fill="#c83020"/>
-              </svg>
-              <svg class="sg-bird" style="--sbd:9s;--sbdl:0s" width="19" height="8" viewBox="0 0 19 8" fill="none"><path class="wf" d="M9 5 Q4 1 0 3" stroke="#555" stroke-width="1.4" stroke-linecap="round"/><path class="wf2" d="M9 5 Q14 1 19 3" stroke="#555" stroke-width="1.4" stroke-linecap="round"/></svg>
-            </div>
-            <div class="moment-label"><h3>Sigiriya Rock</h3><p>5th Century · 8th Wonder of the World</p></div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══════════════════════════════════════════════════
-         WHY CHOOSE US
-    ═══════════════════════════════════════════════════ -->
-    <section class="section why-us" id="why-us" aria-labelledby="why-heading">
-      <div class="container">
-        <div class="section-header text-center">
-          <p class="section-label reveal" style="justify-content:center;">Why ExploringLanka</p>
-          <h2 class="section-title reveal reveal-delay-1" id="why-heading">
-            12 Years of Crafting<br>
-            <em style="color:var(--gold); font-style:italic;">Unforgettable Journeys</em>
-          </h2>
-        </div>
-
-        <div class="why-us-grid">
-          <div class="stat-card tilt-3d reveal" data-tilt-3d data-tilt-max="7">
-            <span class="big-number">01</span>
-            <div class="stat-card__icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/>
-                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
-              </svg>
-            </div>
-            <div class="stat-card__number"><span data-target="2400" data-suffix="+">0</span></div>
-            <div class="stat-card__label">Happy Travelers</div>
-            <div class="stat-card__desc">From 65+ countries. Our reviews speak louder than words.</div>
-          </div>
-
-          <div class="stat-card tilt-3d reveal reveal-delay-1" data-tilt-3d data-tilt-max="7">
-            <span class="big-number">02</span>
-            <div class="stat-card__icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-                <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
-              </svg>
-            </div>
-            <div class="stat-card__number"><span data-target="12" data-suffix=" Yrs">0</span></div>
-            <div class="stat-card__label">Years of Experience</div>
-            <div class="stat-card__desc">Expert local knowledge built over a decade of exploration.</div>
-          </div>
-
-          <div class="stat-card tilt-3d reveal reveal-delay-2" data-tilt-3d data-tilt-max="7">
-            <span class="big-number">03</span>
-            <div class="stat-card__icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.77a16 16 0 0 0 6.72 6.72l.84-.84a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
-              </svg>
-            </div>
-            <div class="stat-card__number">24<span style="font-size:0.5em">hr</span></div>
-            <div class="stat-card__label">Response Guarantee</div>
-            <div class="stat-card__desc">Every inquiry answered within 24 hours. Usually much faster.</div>
-          </div>
-
-          <div class="stat-card tilt-3d reveal reveal-delay-3" data-tilt-3d data-tilt-max="7">
-            <span class="big-number">04</span>
-            <div class="stat-card__icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
-              </svg>
-            </div>
-            <div class="stat-card__number"><span data-target="98" data-suffix="%">0</span></div>
-            <div class="stat-card__label">5-Star Reviews</div>
-            <div class="stat-card__desc">Consistently rated excellent across TripAdvisor &amp; Google.</div>
-          </div>
-        </div>
-
-        <!-- Features Row -->
-        <div style="margin-top:var(--space-12)">
-          <div class="grid-3" style="gap:var(--space-6)">
-            <div class="reveal" style="display:flex;flex-direction:column;gap:var(--space-3)">
-              <div style="color:var(--gold)"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
-              <h3 style="font-family:var(--font-display);font-size:var(--text-lg);color:var(--cream)">100% Private Tours</h3>
-              <p style="font-size:var(--text-sm);color:var(--color-text-muted);line-height:var(--leading-loose)">
-                No shared vans. No waiting for others. Your itinerary, your pace, your guide — completely private.
-              </p>
-            </div>
-            <div class="reveal reveal-delay-1" style="display:flex;flex-direction:column;gap:var(--space-3)">
-              <div style="color:var(--gold)"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
-              <h3 style="font-family:var(--font-display);font-size:var(--text-lg);color:var(--cream)">Expert Local Guides</h3>
-              <p style="font-size:var(--text-sm);color:var(--color-text-muted);line-height:var(--leading-loose)">
-                Our guides are not just drivers — they're storytellers, naturalists, and passionate Sri Lankans.
-              </p>
-            </div>
-            <div class="reveal reveal-delay-2" style="display:flex;flex-direction:column;gap:var(--space-3)">
-              <div style="color:var(--gold)"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg></div>
-              <h3 style="font-family:var(--font-display);font-size:var(--text-lg);color:var(--cream)">Fully Customizable</h3>
-              <p style="font-size:var(--text-sm);color:var(--color-text-muted);line-height:var(--leading-loose)">
-                Every tour can be customized to your interests, budget, and travel dates. Start from scratch or modify ours.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══════════════════════════════════════════════════
-         TESTIMONIALS
-    ═══════════════════════════════════════════════════ -->
-    <section class="section" id="testimonials" aria-labelledby="testimonials-heading">
-      <div class="container">
-        <div class="section-header">
-          <p class="section-label reveal">Traveler Stories</p>
-          <h2 class="section-title reveal reveal-delay-1" id="testimonials-heading">
-            What Our Guests<br>
-            <em style="color:var(--gold); font-style:italic;">Say About Us</em>
-          </h2>
-        </div>
-
-        <div class="testimonials-carousel" id="testimonials-carousel">
-          <div class="testimonials-track">
-            <article class="testimonial-card" aria-label="Testimonial from Sarah, USA">
-              <span class="testimonial-card__quote-icon" aria-hidden="true">"</span>
-              <p class="testimonial-card__text">
-                "ExploringLanka turned our trip into something we still talk about every single day. Our guide Ruwan knew secret spots no guidebook mentions — ancient temples at sunrise with just us and the monks. Pure magic."
-              </p>
-              <div class="stars-gold" aria-label="5 out of 5 stars">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-              </div>
-              <div class="testimonial-card__author">
-                <img class="testimonial-card__avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80" alt="Sarah M." width="52" height="52" loading="lazy">
-                <div>
-                  <div class="testimonial-card__name">Sarah M.</div>
-                  <div class="testimonial-card__origin"><span>Austin, Texas</span></div>
-                </div>
-              </div>
-            </article>
-
-            <article class="testimonial-card" aria-label="Testimonial from James, UK">
-              <span class="testimonial-card__quote-icon" aria-hidden="true">"</span>
-              <p class="testimonial-card__text">
-                "Spotted a leopard on the first game drive in Yala. FIRST. DRIVE. Our naturalist guide positioned us perfectly. Honestly the best safari experience outside Africa. Absolutely world-class."
-              </p>
-              <div class="stars-gold" aria-label="5 out of 5 stars">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-              </div>
-              <div class="testimonial-card__author">
-                <img class="testimonial-card__avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="James R." width="52" height="52" loading="lazy">
-                <div>
-                  <div class="testimonial-card__name">James R.</div>
-                  <div class="testimonial-card__origin"><span>London, UK</span></div>
-                </div>
-              </div>
-            </article>
-
-            <article class="testimonial-card" aria-label="Testimonial from Yuki, Japan">
-              <span class="testimonial-card__quote-icon" aria-hidden="true">"</span>
-              <p class="testimonial-card__text">
-                "The train from Kandy to Ella is worth the entire trip alone. But having our driver waiting at Ella station with local food recommendations made everything seamless. This team thinks of everything."
-              </p>
-              <div class="stars-gold" aria-label="5 out of 5 stars">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-              </div>
-              <div class="testimonial-card__author">
-                <img class="testimonial-card__avatar" src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80" alt="Yuki T." width="52" height="52" loading="lazy">
-                <div>
-                  <div class="testimonial-card__name">Yuki T.</div>
-                  <div class="testimonial-card__origin"><span>Tokyo, Japan</span></div>
-                </div>
-              </div>
-            </article>
-
-            <article class="testimonial-card" aria-label="Testimonial from Priya, Australia">
-              <span class="testimonial-card__quote-icon" aria-hidden="true">"</span>
-              <p class="testimonial-card__text">
-                "We customized a 10-day tour and it was flawless from Colombo airport to the last goodbye. The accommodation choices were stellar — boutique eco-lodges we'd never have found ourselves. Cannot recommend enough."
-              </p>
-              <div class="stars-gold" aria-label="5 out of 5 stars">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-              </div>
-              <div class="testimonial-card__author">
-                <img class="testimonial-card__avatar" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&q=80" alt="Priya N." width="52" height="52" loading="lazy">
-                <div>
-                  <div class="testimonial-card__name">Priya N.</div>
-                  <div class="testimonial-card__origin"><span>Melbourne, Australia</span></div>
-                </div>
-              </div>
-            </article>
-          </div>
-
-          <div class="carousel-controls">
-            <button class="carousel-btn" id="testimonials-prev" aria-label="Previous testimonial">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
-            </button>
-            <div class="carousel-dots" role="tablist" aria-label="Testimonial navigation">
-              <button class="carousel-dot is-active" role="tab" aria-label="Testimonial 1" aria-selected="true"></button>
-              <button class="carousel-dot" role="tab" aria-label="Testimonial 2" aria-selected="false"></button>
-              <button class="carousel-dot" role="tab" aria-label="Testimonial 3" aria-selected="false"></button>
-              <button class="carousel-dot" role="tab" aria-label="Testimonial 4" aria-selected="false"></button>
-            </div>
-            <button class="carousel-btn" id="testimonials-next" aria-label="Next testimonial">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
-            </button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══════════════════════════════════════════════════
-         CTA BANNER
-    ═══════════════════════════════════════════════════ -->
-    <section class="section section--sm" aria-label="Book your custom Sri Lanka tour">
-      <div class="container">
-        <div class="cta-banner tilt-3d reveal" data-tilt-3d data-tilt-max="4">
-          <div style="position:relative;z-index:2">
-            <p class="section-label" style="justify-content:center;margin-bottom:var(--space-4)">Ready to Explore?</p>
-            <h2 style="font-family:var(--font-display);font-size:clamp(1.8rem,4vw,3.5rem);color:var(--cream);line-height:1.15;margin-bottom:var(--space-4)">
-              Your Dream Sri Lanka Trip<br>
-              <em style="color:var(--gold)">Starts With One Message</em>
+          <div class="ed-reveal">
+            <span class="ed-eyebrow">Private Concierge</span>
+            <h2 class="ed-heading" id="concierge-heading">
+              Effortless From <em>Arrival to Farewell</em>
             </h2>
-            <p style="font-size:var(--text-md);color:var(--color-text-muted);margin-bottom:var(--space-8);max-width:52ch;margin-inline:auto;line-height:var(--leading-loose)">
-              Tell us your dates, your dream, your budget. We'll craft a personalized itinerary within 24 hours. No obligation. No hard sell. Just good travel.
+            <p class="ed-lead">
+              Every journey is privately orchestrated with no shared vans, no fixed bus schedules, and 24/7 local concierge support.
             </p>
-            <div style="display:flex;flex-wrap:wrap;gap:var(--space-4);justify-content:center;align-items:center">
-              <a href="custom-tour.html" class="btn btn--primary btn--lg btn--pill" data-magnetic>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
-                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
-                </svg>
-                Build My Custom Tour
-              </a>
-              <a href="https://wa.me/94779892268?text=Hi%20ExploringLanka!%20I'd%20like%20to%20plan%20a%20trip%20to%20Sri%20Lanka."
-                class="btn btn--whatsapp btn--lg btn--pill" data-magnetic
-                target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
-                </svg>
-                WhatsApp Us Now
-              </a>
+
+            <div class="ed-pillars">
+              <div class="ed-pillar">
+                <h3>Expert Local Chauffeur-Guides</h3>
+                <p>Dedicated, SLTDA-licensed guides who know hidden viewpoints, naturalist trails, and Sri Lankan storytelling intimately.</p>
+              </div>
+              <div class="ed-pillar">
+                <h3>Tailored Pace &amp; Boutique Stays</h3>
+                <p>Every itinerary adapts around your dates, interests, and preferred sanctuaries—crafted within 24 hours.</p>
+              </div>
+              <div class="ed-pillar">
+                <h3>Private Fleet &amp; CMB Airport Transfers</h3>
+                <p>Door-to-door air-conditioned sedans, KDH vans, and executive coaches greeting you directly at Colombo airport.</p>
+              </div>
+            </div>
+
+            <div style="display:flex;flex-wrap:wrap;gap:24px;margin-top:28px;align-items:center;">
+              <a href="custom-tour.html" class="ed-btn ed-btn--dark">Design Custom Tour</a>
+              <a href="transfers.html" class="ed-link-line">Explore Private Fleet →</a>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-  </main><!-- /#main-content -->
+    <!-- ═══════════════════════════════════════════════════
+         7. GUEST VOICES (OBSIDIAN)
+    ═══════════════════════════════════════════════════ -->
+    <section class="ed-section ed-section--obsidian" id="testimonials" aria-labelledby="voices-heading">
+      <div class="ed-container">
+        <div class="ed-voices ed-reveal">
+          <span class="ed-eyebrow" id="voices-heading">Guest Reflections</span>
 
-  <!-- Footer -->
+          <div class="ed-voice-slide is-active">
+            <blockquote class="ed-voice__quote">
+              “ExploringLanka turned our trip into something we still talk about every single day. Our guide Ruwan knew secret temples at sunrise with just us and the monks. Pure magic.”
+            </blockquote>
+            <div class="ed-voice__author">Sarah M. · Austin, Texas</div>
+          </div>
+
+          <div class="ed-voice-slide">
+            <blockquote class="ed-voice__quote">
+              “Spotted a leopard on the very first game drive in Yala. Our naturalist positioned us perfectly—easily the finest wildlife experience outside Africa.”
+            </blockquote>
+            <div class="ed-voice__author">James R. · London, United Kingdom</div>
+          </div>
+
+          <div class="ed-voice-slide">
+            <blockquote class="ed-voice__quote">
+              “The highland train from Kandy to Ella was unforgettable, and having our chauffeur waiting seamlessly at the station with local tea stops made everything effortless.”
+            </blockquote>
+            <div class="ed-voice__author">Yuki T. · Tokyo, Japan</div>
+          </div>
+
+          <div class="ed-voice-slide">
+            <blockquote class="ed-voice__quote">
+              “Ten days across Sri Lanka without a single flaw. Every boutique eco-lodge and coastal sanctuary felt hand-selected just for us.”
+            </blockquote>
+            <div class="ed-voice__author">Priya N. · Melbourne, Australia</div>
+          </div>
+
+          <div class="ed-voice__controls">
+            <button type="button" class="ed-voice__nav" id="voice-prev" aria-label="Previous guest reflection">←</button>
+            <span id="voice-counter" style="font-size:0.72rem;letter-spacing:0.2em;color:var(--ed-muted-dark);">01 / 04</span>
+            <button type="button" class="ed-voice__nav" id="voice-next" aria-label="Next guest reflection">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════
+         8. TRAVELER GUIDE / FAQ (WARM IVORY)
+    ═══════════════════════════════════════════════════ -->
+    <section class="ed-section ed-section--ivory" id="travel-faq" aria-labelledby="faq-heading">
+      <div class="ed-container ed-container--narrow">
+        <div class="ed-reveal" style="margin-bottom:40px;">
+          <span class="ed-eyebrow">Essential Knowledge</span>
+          <h2 class="ed-heading" id="faq-heading" style="margin-bottom:0;">
+            Sri Lanka Travel <em>Questions</em>
+          </h2>
+        </div>
+
+        <div class="accordion ed-reveal" id="home-faq-accordion">
+          <div class="accordion__item is-open">
+            <button type="button" class="accordion__trigger" aria-expanded="true">
+              <span>When is the best time to visit Sri Lanka?</span>
+              <svg class="accordion__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="accordion__body">
+              <div class="accordion__content">
+                Sri Lanka is a year-round destination thanks to two opposing monsoons. December to April is ideal for the south and west coasts (Galle, Mirissa, Yala) and the Cultural Triangle, while May to September offers sunny weather along the east coast (Trincomalee, Arugam Bay) and great elephant gatherings in Minneriya.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <button type="button" class="accordion__trigger" aria-expanded="false">
+              <span>Are all ExploringLanka tours 100% private?</span>
+              <svg class="accordion__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="accordion__body">
+              <div class="accordion__content">
+                Yes. Every ExploringLanka itinerary includes a dedicated air-conditioned vehicle and an English-speaking local chauffeur-guide exclusively for your group—no shared vans or rigid schedules.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <button type="button" class="accordion__trigger" aria-expanded="false">
+              <span>Do you offer Bandaranaike International Airport (CMB) pickups?</span>
+              <svg class="accordion__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="accordion__body">
+              <div class="accordion__content">
+                Yes. We provide 24/7 private airport meet-and-greet transfers from Colombo Bandaranaike International Airport (CMB) directly to Negombo, Colombo, Sigiriya, Kandy, Galle, or any destination across Sri Lanka.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <button type="button" class="accordion__trigger" aria-expanded="false">
+              <span>Which safari park is best for spotting wild leopards in Sri Lanka?</span>
+              <svg class="accordion__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="accordion__body">
+              <div class="accordion__content">
+                Yala National Park holds one of the highest densities of wild leopards in the world, especially during early-morning and golden-hour private 4x4 game drives. For large wild elephant herds, Udawalawe and Minneriya National Parks are unbeatable.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <button type="button" class="accordion__trigger" aria-expanded="false">
+              <span>How quickly will I receive a custom tour itinerary?</span>
+              <svg class="accordion__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="accordion__body">
+              <div class="accordion__content">
+                Submit your dates and travel style via our website or WhatsApp and our Sri Lanka travel specialists will send a tailored, no-obligation itinerary within 24 hours.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════
+         9. ATMOSPHERIC CLOSING INVITATION (OBSIDIAN)
+    ═══════════════════════════════════════════════════ -->
+    <section class="ed-closing" aria-label="Begin your Sri Lanka journey">
+      <img class="ed-closing__bg" src="assets/images/cinema/boutique-villa.webp" alt="" loading="lazy" aria-hidden="true">
+      <div class="ed-container ed-closing__inner ed-reveal">
+        <span class="ed-eyebrow">Private Inquiries</span>
+        <h2 class="ed-heading" style="margin-bottom:20px;">
+          Your Sri Lanka Story<br><em>Begins Here</em>
+        </h2>
+        <p class="ed-lead" style="margin-inline:auto;margin-bottom:36px;">
+          Share your travel dates and pace. Our island specialists will prepare a bespoke itinerary within 24 hours—with zero obligation.
+        </p>
+        <div style="display:flex;flex-wrap:wrap;gap:18px;justify-content:center;align-items:center;">
+          <a href="custom-tour.html" class="ed-btn ed-btn--ivory">Design Custom Tour</a>
+          <a href="https://wa.me/94779892268?text=Hi%20ExploringLanka!%20I'd%20like%20to%20plan%20a%20private%20trip%20to%20Sri%20Lanka."
+             class="ed-btn ed-btn--hairline-light" target="_blank" rel="noopener noreferrer">
+            WhatsApp Concierge
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
   <div id="footer-placeholder"></div>
 
   <!-- Cinema Theater Modal -->
@@ -1362,10 +695,10 @@
       </div>
       <div class="cinema-modal__footer">
         <div>
-          <h3 id="cinema-modal-title" style="font-family:var(--font-display);font-size:1.3rem;color:var(--cream);margin-bottom:4px;">Sri Lanka Cinema</h3>
-          <p id="cinema-modal-sub" style="font-size:0.84rem;color:var(--color-text-muted);max-width:58ch;"></p>
+          <h3 id="cinema-modal-title" style="font-family:var(--ed-serif);font-size:1.55rem;color:var(--cream);margin-bottom:4px;">Sri Lanka Cinema</h3>
+          <p id="cinema-modal-sub" style="font-size:0.84rem;color:var(--ed-muted-dark);max-width:58ch;"></p>
         </div>
-        <button type="button" class="btn btn--primary btn--sm btn--pill" id="cinema-modal-book">Plan This Experience →</button>
+        <button type="button" class="ed-btn ed-btn--ivory" id="cinema-modal-book">Inquire This Journey →</button>
       </div>
     </div>
   </div>
@@ -1377,7 +710,7 @@
 
       <div class="modal__header">
         <h2 class="modal__title" id="booking-modal-title">
-          Book Your Tour
+          Plan Your Journey
           <span id="booking-tour-name" style="display:block;font-size:var(--text-sm);color:var(--gold);font-family:var(--font-body);font-weight:400;margin-top:2px;"></span>
         </h2>
         <button class="modal__close" id="booking-modal-close" aria-label="Close booking modal">
@@ -1408,7 +741,7 @@
             </div>
           </div>
           <div class="form-group">
-            <label class="form-label" for="booking-tour-select">Tour Package</label>
+            <label class="form-label" for="booking-tour-select">Journey Collection</label>
             <select class="form-select" id="booking-tour-select" aria-required="true">
               <option value="">Choose a tour...</option>
               <option>Sigiriya &amp; Yala Safari Escape (3 Days)</option>
@@ -1481,8 +814,8 @@
             <p style="font-size:var(--text-sm);color:var(--color-text-muted);margin-bottom:var(--space-4)">Summary</p>
             <div style="display:flex;flex-direction:column;gap:var(--space-3)">
               <div style="display:flex;justify-content:space-between;font-size:var(--text-sm)">
-                <span style="color:var(--color-text-muted)">Tour</span>
-                <span style="color:var(--cream)">Selected package</span>
+                <span style="color:var(--color-text-muted)">Journey</span>
+                <span style="color:var(--cream)">Selected itinerary</span>
               </div>
               <div style="display:flex;justify-content:space-between;font-size:var(--text-sm)">
                 <span style="color:var(--color-text-muted)">Guests</span>
@@ -1495,7 +828,7 @@
             </div>
           </div>
           <p style="font-size:var(--text-sm);color:var(--color-text-muted);line-height:var(--leading-loose);margin-bottom:var(--space-4)">
-            By submitting, you'll receive a personalized quote within 24 hours. No payment required at this stage. We'll confirm availability and provide a detailed itinerary.
+            By submitting, you'll receive a personalized itinerary within 24 hours. No obligation.
           </p>
         </div>
       </div>
@@ -1506,12 +839,12 @@
           <button class="btn btn--primary btn--full" id="booking-next" style="display:flex">Continue →</button>
           <button class="btn btn--primary btn--full" id="booking-submit" style="display:none">Send My Request</button>
         </div>
-        <a href="https://wa.me/94779892268?text=Hi!%20I%20want%20to%20book%20a%20tour."
-          class="btn btn--whatsapp btn--full btn--sm" target="_blank" rel="noopener noreferrer" aria-label="Book via WhatsApp instead">
+        <a href="https://wa.me/94779892268?text=Hi!%20I%20want%20to%20plan%20a%20private%20Sri%20Lanka%20tour."
+          class="btn btn--whatsapp btn--full btn--sm" target="_blank" rel="noopener noreferrer" aria-label="Inquire via WhatsApp instead">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
             <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
           </svg>
-          Or book via WhatsApp instead
+          Inquire via WhatsApp instead
         </a>
       </div>
     </div>
@@ -1532,6 +865,6 @@
   </script>
   <script src="js/components.js"></script>
   <script src="js/script.js"></script>
-  <script src="js/spatial-3d.js"></script>
+  <script src="js/editorial-luxury.js"></script>
 </body>
 </html>

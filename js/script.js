@@ -11,6 +11,14 @@
   ═══════════════════════════════════════════════════════════ */
 
   (function initLoader() {
+    if (
+      sessionStorage.getItem('el_seen_loader') === '1' ||
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    ) {
+      return;
+    }
+    sessionStorage.setItem('el_seen_loader', '1');
+
     // Build the loader HTML
     const loader = document.createElement('div');
     loader.id = 'el-loader';
@@ -87,8 +95,8 @@
 
     document.body.appendChild(loader);
 
-    // Dismiss — wait for both window.load AND a minimum display time
-    const MIN_TIME = 1400; // ms — enough for animation to play through
+    // Dismiss — wait for DOM ready / load with snappy 250ms minimum for fast LCP
+    const MIN_TIME = 250;
     const startTime = Date.now();
 
     let didDismiss = false;
@@ -160,14 +168,19 @@
 
  window.initNavbar = function initNavbar() {
  const navbar = document.getElementById('main-navbar');
- if (!navbar) return;
+ const mobileTopbar = document.getElementById('mobile-topbar');
+ if (!navbar && !mobileTopbar) return;
+ if (navbar?.dataset.bound === '1') return;
+ if (navbar) navbar.dataset.bound = '1';
 
  let ticking = false;
 
  function handleScroll() {
  if (!ticking) {
  requestAnimationFrame(() => {
- navbar.classList.toggle('is-scrolled', window.scrollY > 50);
+ const scrolled = window.scrollY > 36;
+ navbar?.classList.toggle('is-scrolled', window.scrollY > 50);
+ mobileTopbar?.classList.toggle('is-scrolled', scrolled);
  ticking = false;
  });
  ticking = true;
@@ -188,6 +201,43 @@
  if (mobileBookBtn) {
  mobileBookBtn.addEventListener('click', () => openBookingModal());
  }
+
+ // Mobile Slide-Over Drawer
+ const menuBtn = document.getElementById('mobile-menu-btn');
+ const drawer = document.getElementById('mobile-drawer');
+ const backdrop = document.getElementById('mobile-drawer-backdrop');
+ const closeBtn = document.getElementById('mobile-drawer-close');
+ const drawerBookBtn = document.getElementById('mobile-drawer-book-btn');
+
+ function openDrawer() {
+ if (!drawer) return;
+ drawer.classList.add('is-open');
+ backdrop?.classList.add('is-open');
+ drawer.setAttribute('aria-hidden', 'false');
+ menuBtn?.setAttribute('aria-expanded', 'true');
+ document.body.style.overflow = 'hidden';
+ }
+
+ function closeDrawer() {
+ if (!drawer) return;
+ drawer.classList.remove('is-open');
+ backdrop?.classList.remove('is-open');
+ drawer.setAttribute('aria-hidden', 'true');
+ menuBtn?.setAttribute('aria-expanded', 'false');
+ document.body.style.overflow = '';
+ }
+
+ menuBtn?.addEventListener('click', openDrawer);
+ closeBtn?.addEventListener('click', closeDrawer);
+ backdrop?.addEventListener('click', closeDrawer);
+ drawer?.querySelectorAll('a').forEach(link => link.addEventListener('click', closeDrawer));
+ drawerBookBtn?.addEventListener('click', () => {
+ closeDrawer();
+ openBookingModal();
+ });
+ document.addEventListener('keydown', (e) => {
+ if (e.key === 'Escape' && drawer?.classList.contains('is-open')) closeDrawer();
+ });
  };
 
  /* 
@@ -496,12 +546,23 @@
  });
  });
 
- // Check URL params
+ // Check URL params (?filter= or ?q=)
  const urlParams = new URLSearchParams(window.location.search);
  const filterParam = urlParams.get('filter');
+ const queryParam = (urlParams.get('q') || '').trim().toLowerCase();
  if (filterParam) {
  const matchTag = tags.find(t => t.dataset.filter === filterParam);
  if (matchTag) matchTag.click();
+ } else if (queryParam) {
+ const searchCats = tags.find(t => t.dataset.filter === queryParam);
+ if (searchCats) {
+ searchCats.click();
+ } else {
+ cards.forEach(card => {
+ const text = (card.textContent + ' ' + (card.dataset.category || '') + ' ' + (card.dataset.tourId || '')).toLowerCase();
+ card.style.display = text.includes(queryParam) ? '' : 'none';
+ });
+ }
  }
  }
 
@@ -692,7 +753,10 @@
 
  window.openBookingModal = function openBookingModal(tourName = '') {
  const backdrop = document.getElementById('booking-modal-backdrop');
- if (!backdrop) return;
+ if (!backdrop) {
+ window.location.href = 'custom-tour.html';
+ return;
+ }
 
  const tourNameEl = document.getElementById('booking-tour-name');
  if (tourNameEl && tourName) tourNameEl.textContent = tourName;
@@ -817,7 +881,7 @@
  trigger.setAttribute('aria-expanded', String(!isOpen));
  });
 
- trigger.setAttribute('aria-expanded', 'false');
+ trigger.setAttribute('aria-expanded', String(item.classList.contains('is-open')));
  });
  }
 

@@ -88,8 +88,8 @@
  <li><a href="about.html#team" class="footer__link">Meet the Team</a></li>
  <li><a href="contact.html" class="footer__link">Contact Us</a></li>
  <li><a href="about.html#trust" class="footer__link">Trust & Safety</a></li>
- <li><a href="#" class="footer__link">Privacy Policy</a></li>
- <li><a href="#" class="footer__link">Terms & Conditions</a></li>
+ <li><a href="privacy-policy.html" class="footer__link">Privacy Policy</a></li>
+ <li><a href="terms.html" class="footer__link">Terms & Conditions</a></li>
  </ul>
 
  <!-- Newsletter -->
@@ -151,8 +151,8 @@
  Crafted with ♥ in Sri Lanka 
  </p>
  <div class="footer__bottom-links">
- <a href="#" class="footer__bottom-link">Privacy</a>
- <a href="#" class="footer__bottom-link">Terms</a>
+ <a href="privacy-policy.html" class="footer__bottom-link">Privacy</a>
+ <a href="terms.html" class="footer__bottom-link">Terms</a>
  <a href="sitemap.xml" class="footer__bottom-link">Sitemap</a>
  </div>
  </div>
@@ -166,9 +166,9 @@
 <style>
 /* Footer-specific styles */
 .site-footer {
- background: var(--deep-2);
+ background: var(--footer-bg, var(--deep-2));
  border-top: 1px solid var(--color-border);
- margin-top: var(--space-24);
+ margin-top: var(--footer-mt, var(--space-24));
 }
 
 .footer__top {
@@ -254,7 +254,7 @@
 
 .footer__newsletter-input {
  flex: 1;
- background: var(--deep-3);
+ background: var(--footer-input-bg, var(--deep-3));
  border: none;
  outline: none;
  color: var(--cream);

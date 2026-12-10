@@ -7,55 +7,68 @@
   <meta name="keywords" content="ExploringLanka 404, page not found">
   <meta name="author" content="ExploringLanka">
   <meta name="robots" content="noindex, follow">
-  <link rel="canonical" href="https://exploringlanka.com/404">
+  <meta name="theme-color" content="#0A0A0C">
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://exploringlanka.com/404">
+  <meta property="og:url" content="https://www.exploringlanka.com/404">
   <meta property="og:title" content="404 — Page Not Found · ExploringLanka">
   <meta property="og:description" content="Page not found — ExploringLanka Sri Lanka private tours.">
-  <meta property="og:image" content="https://exploringlanka.com/assets/images/hero-1.png">
+  <meta property="og:image" content="https://www.exploringlanka.com/assets/images/hero-1.png">
   <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="ExploringLanka">
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:url" content="https://exploringlanka.com/404">
+  <meta name="twitter:url" content="https://www.exploringlanka.com/404">
   <meta name="twitter:title" content="404 — Page Not Found · ExploringLanka">
   <meta name="twitter:description" content="Page not found — ExploringLanka Sri Lanka private tours.">
-  <meta name="twitter:image" content="https://exploringlanka.com/assets/images/hero-1.png">
+  <meta name="twitter:image" content="https://www.exploringlanka.com/assets/images/hero-1.png">
+
+  <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/images/favicon-48x48.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
 
   <title>404 — Page Not Found · ExploringLanka</title>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;1,400;1,700;1,800&family=DM+Sans:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,700;1,400;1,700&display=swap">
- <link rel="stylesheet" href="css/tokens.css">
- <link rel="stylesheet" href="css/layout.css">
- <link rel="stylesheet" href="css/animations.css">
- <link rel="stylesheet" href="css/components.css">
- <style>
- body { background: var(--deep); color: var(--cream); font-family: var(--font-body); overflow-x: hidden; display: flex; flex-direction: column; min-height: 100dvh; }
- .not-found { flex: 1; display: flex; align-items: center; justify-content: center; padding: var(--space-20) var(--space-5); text-align: center; position: relative; overflow: hidden; }
- .not-found::before { content: '404'; position: absolute; font-family: var(--font-display); font-size: clamp(8rem, 30vw, 20rem); font-weight: 800; color: rgba(201,150,58,0.04); line-height: 1; pointer-events: none; user-select: none; top: 50%; left: 50%; transform: translate(-50%,-50%); white-space: nowrap; }
- </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { overflow-x: hidden; scroll-behavior: smooth; }
+    body { background: #0A0A0C; color: #F6F2EA; font-family: 'Plus Jakarta Sans', 'DM Sans', system-ui, sans-serif; overflow-x: hidden; }
+  </style>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/editorial-luxury.css">
 </head>
-<body>
- <div id="navbar-placeholder"></div>
- <main id="main-content" class="not-found">
- <div style="position:relative;z-index:1;max-width:600px">
- <p class="section-label" style="justify-content:center">Lost in the Jungle</p>
- <h1 style="font-family:var(--font-display);font-size:clamp(2.5rem,8vw,5rem);color:var(--cream);line-height:1.1;margin-bottom:var(--space-4)">
- This Page<br><em style="color:var(--gold);font-style:italic">Wandered Off</em>
- </h1>
- <p style="color:var(--color-text-muted);font-size:var(--text-lg);line-height:var(--leading-loose);margin-bottom:var(--space-10)">
- Even the best explorers sometimes take a wrong turn. Let us guide you back to somewhere beautiful.
- </p>
- <div class="flex gap-4 justify-center flex-wrap">
- <a href="index.html" class="btn btn--primary btn--lg btn--pill">← Back to Home</a>
- <a href="tours.html" class="btn btn--secondary btn--lg btn--pill">Explore Tours</a>
- </div>
- </div>
- </main>
- <div id="footer-placeholder"></div>
- <script src="js/components.js"></script>
- <script src="js/script.js"></script>
+<body class="theme-editorial">
+  <div class="ed-scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <div id="navbar-placeholder"></div>
+
+  <main id="main-content" class="ed-404">
+    <div class="ed-404__watermark" aria-hidden="true">404</div>
+    <div style="position:relative;z-index:2;max-width:620px">
+      <span class="ed-eyebrow">Uncharted Territory</span>
+      <h1 class="ed-heading" style="color:#FAF7F0;">
+        This Page<br><em>Wandered Off</em>
+      </h1>
+      <p class="ed-lead" style="margin-inline:auto;margin-bottom:36px;">
+        Even the finest explorers sometimes take an unmapped turn. Allow us to guide you back to the collection.
+      </p>
+      <div class="flex gap-4 justify-center flex-wrap">
+        <a href="index.html" class="ed-btn ed-btn--ivory">Return Home</a>
+        <a href="tours.html" class="ed-btn ed-btn--hairline-light">Explore Journeys</a>
+      </div>
+    </div>
+  </main>
+
+  <div id="footer-placeholder"></div>
+  <script src="js/components.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/editorial-luxury.js" defer></script>
 </body>
 </html>
